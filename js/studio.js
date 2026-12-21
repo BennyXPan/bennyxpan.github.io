@@ -23,31 +23,14 @@
     }));
   }
 
+  // The standalone build is loaded only on the Trace detail page.
   studios.trace = root => {
-    const notes = [
-      ['01 · 店铺运营','我现在得一张张点下载，十几张图就要点十几次。','一次下载多张图片，打包为一个 ZIP 文件。'],
-      ['02 · 视觉设计师','有些是测试废片，别把整页都发给客户。','默认只导出勾选的图片，提交前显示所选数量。'],
-      ['03 · 品牌负责人','文件名都叫图片，我还得对着货号重新整理。','允许输入货号，按货号和序号命名文件。'],
-      ['04 · 兼职店主','我用手机发单张图，解压反而不方便。','只选一张时直接下载原图，跳过打包。']
-    ];
-    const q = panel(root, '拾证 / 商品图导出', `<h2>访谈摘录</h2>
-      ${notes.map(([who,quote], i) => `<label class="entry choice">
-      <input type="checkbox" value="${i}" ${i < 2 ? 'checked':''}><span><small>${who}</small>${quote}</span></label>`).join('')}`,
-      `<h2>需求草稿</h2><div aria-live="polite"><strong></strong><div class="rules"></div></div>
-      <button class="primary">导出需求草稿</button>`);
-    let spec = '';
-    function update() {
-      const selected = Array.from(root.querySelectorAll(':checked'), input => notes[input.value]);
-      const rules = selected.map(([who,,rule]) => `[${who.slice(0,2)}] ${rule}`);
-      q('strong').textContent = selected.length ? `${selected.length} 条验收条件` : '请先勾选左侧访谈摘录';
-      q('button').disabled = !selected.length;
-      lines(q('.rules'), rules);
-      spec = ['# 商品图导出 · 需求草稿', '模拟访谈练习', '## 验收条件', ...rules,
-        '## 访谈依据', ...selected.map(([who, quote]) => who + '　' + quote)].join('\n\n');
-    }
-    root.onchange = update;
-    q('button').onclick = () => download('拾证-需求草稿',spec);
-    update();
+    root.classList.add('trace-app');
+    const entry=document.createElement('script');
+    entry.src='js/trace.js';
+    entry.onload=()=>window.mountTrace(root);
+    entry.onerror=()=>{root.textContent='加载失败，请刷新页面重试。';};
+    document.head.append(entry);
   };
 
   studios.echo = root => {

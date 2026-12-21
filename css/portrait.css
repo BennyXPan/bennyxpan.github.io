@@ -1,0 +1,66 @@
+.portrait{grid-template-columns:1.12fr 1fr;padding-block:clamp(42px,6vw,120px) clamp(64px,8vw,145px)}
+.portrait h1{font-size:clamp(48px,5.5vw,95px);line-height:1.24}
+.portrait h1 span,.home-work h2 span{font-size:.52em;color:#a6a29e;letter-spacing:-.05em;display:inline-block;white-space:nowrap}
+.portrait .role{margin-block:12px 26px}
+.portrait .bio-text,.career p,.case-notes p,.home-work p:not(.section-label){font-size:clamp(16px,1.26vw,21px);line-height:1.95;color:#b9b7b4;text-wrap:pretty}
+.portrait .actions .pill{margin-top:0}
+.portrait .actions,.home-work .actions,.feature .actions,.last-note .actions{gap:20px 34px;margin-top:32px;flex-wrap:wrap}
+.portrait .sculpture{justify-self:center}
+.portrait,.home-work,.feature,.career-steps article,.feature-label{scroll-margin-top:30px}
+.home-work{display:grid;grid-template-columns:1.1fr 1fr;gap:9%;align-items:center;margin-bottom:clamp(70px,10vw,165px)}
+.home-work h2{font-size:clamp(38px,4.4vw,78px);font-weight:400;letter-spacing:-.02em;margin:20px 0}
+.home-work img{width:100%;height:auto;aspect-ratio:1.25;object-fit:cover;object-position:center 52%}
+.home-work p:not(.section-label){max-width:29em}
+.career.split{grid-template-columns:23% 1fr}
+.career-steps article{display:grid;grid-template-columns:24% 1fr;align-items:baseline;gap:15px}
+.career-steps article+article{margin-top:42px;padding-top:42px;border-top:1px solid var(--line)}
+.career-steps article>span,.feature-label>span{color:#d1bfa9;font-size:clamp(13px,1.08vw,18px);letter-spacing:.015em}
+.career h3,.case-notes h3,.last-note h3{font-size:clamp(22px,1.9vw,32px);font-weight:450;line-height:1.5;letter-spacing:-.025em}
+.career p,.case-notes p{margin-top:14px;max-width:40em}
+.career .text-link{margin-top:12px;color:#edd5bb}
+.feature{border-top:1px solid var(--line);padding-block:clamp(60px,7vw,130px)}
+.feature-label,.feature figcaption{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.feature-label>span{letter-spacing:.13em}
+.feature h2{font-size:clamp(38px,4.7vw,82px);font-weight:400;letter-spacing:-.04em;line-height:1.25;margin:45px 0 24px}
+.feature .standfirst{color:#bfbcb8;font-size:clamp(18px,1.6vw,26px);max-width:32em;line-height:1.8;text-wrap:pretty}
+.feature-visual{display:grid;grid-template-columns:4fr 3fr;gap:clamp(12px,2vw,40px);margin-top:48px}
+.feature-visual img{width:100%;height:auto}
+.feature figcaption,.feature .caption{color:#989693;font-size:clamp(14px,1.05vw,19px);margin-top:16px}
+.feature figcaption span{color:#eee}
+.feature .caption{font-size:13px}
+.case-notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5%;margin-top:clamp(40px,5vw,80px)}
+.case-notes h3{font-size:clamp(21px,1.7vw,30px)}
+.last-note h3{font-size:clamp(24px,2.6vw,46px)}
+@media(max-width:950px){
+  .career.split{grid-template-columns:1fr;gap:32px}
+  .portrait h1 span{display:block;margin-top:6px}
+  .case-notes{grid-template-columns:1fr;gap:25px}
+  .case-notes p{max-width:none;margin-top:7px}
+  .home-work{gap:32px}
+  .home-work img{aspect-ratio:3/4}
+}
+@media(max-width:760px),(max-aspect-ratio:4/5){
+  .portrait{display:flex;position:relative;padding-block:48px 60px}
+  .portrait h1{font-size:clamp(42px,9vw,68px);margin-top:31px}
+  .portrait .sculpture{position:absolute;right:-4vw;top:50px;width:40%;max-width:190px}
+  .portrait .role{margin:36px 0 18px;font-size:18px}
+  .portrait .bio-text{max-width:none}
+  .career-steps article,.home-work{grid-template-columns:1fr}
+  .career-steps article+article{margin-top:28px;padding-top:28px}
+  .career-steps article{gap:9px}
+  .career h3,.case-notes h3{font-size:21px}
+  .career p{margin-top:10px}
+  .home-work img{aspect-ratio:1.3}
+  .home-work h2{margin:12px 0}
+  .feature h2{font-size:clamp(26px,7.7vw,46px);margin:28px 0 18px}
+  .feature-visual{margin-top:26px}
+  .feature figcaption{display:block;font-size:13px;line-height:1.7;margin-top:10px}
+  .feature figcaption span{display:block}
+  .feature .standfirst{font-size:17px}
+  .feature .actions,.portrait .actions,.home-work .actions,.last-note .actions{gap:14px 22px;flex-wrap:wrap}
+}
+@media(max-width:510px){
+  .feature-visual{grid-template-columns:1fr;gap:24px}
+  .feature figcaption{display:flex;gap:6px}
+  .feature-visual figure:nth-child(2) img{aspect-ratio:1;object-fit:cover}
+}

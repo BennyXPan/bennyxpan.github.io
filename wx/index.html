@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ask Benny · 微信公众号</title>
+  <meta name="description" content="在微信里浏览 Ask Benny 的历史文章。">
+  <link rel="canonical" href="https://bennykb0824-prog.github.io/wechat/">
+  <noscript><meta http-equiv="refresh" content="0;url=/wechat/"></noscript>
+  <style>
+    body{margin:0;min-height:100vh;display:grid;place-content:center;text-align:center;background:#050505;color:#fafafa;font:16px/1.6 system-ui,sans-serif}
+    a{color:#e8d5bd;text-underline-offset:4px}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Ask Benny</h1>
+    <p><a id="articles" href="https://mp.weixin.qq.com/mp/profile_ext?action=home&amp;__biz=MzY4NzUzMDg4Ng==#wechat_redirect">在微信内查看全部文章</a></p>
+    <p><a id="qr" href="/wechat/">查看公众号二维码</a></p>
+  </main>
+  <script>
+    // Outside WeChat the profile URL only shows a notice to open it in the app.
+    const target = /MicroMessenger/i.test(navigator.userAgent) ? 'articles' : 'qr';
+    location.replace(document.getElementById(target).href);
+  </script>
+</body>
+</html>

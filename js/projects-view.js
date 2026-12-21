@@ -55,7 +55,7 @@
       ref.append(active.code ? '上游源码（MIT）  ' : '方向参考  ',source);
       if (active.code || active.sourceLines) {
         const implementation = element('a','work-source',active.code ? '二次开发源码 ↗' : '查看原型代码 ↗');
-        implementation.href = active.code || 'https://github.com/bennykb0824-prog/bennykb0824-prog.github.io/blob/main/js/studio.js#' + active.sourceLines;
+        implementation.href = active.code || 'https://github.com/BennyXPan/bennyxpan.github.io/blob/main/js/studio.js#' + active.sourceLines;
         ref.append('　',implementation);
       }
       const next = list.slice(list.indexOf(active) + 1).find(p => p.reference) || list.find(p => p.reference);

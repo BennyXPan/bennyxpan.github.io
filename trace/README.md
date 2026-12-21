@@ -1,8 +1,8 @@
 # 拾证 · 需求评审台
 
-[在线使用](https://bennykb0824-prog.github.io/projects.html?id=trace) · [上游 PM Agent Team](https://github.com/PLA-yi/PM_Agent_Team/tree/826fff1323be9aad2a159786f3a3217ca0086d9d) · [MIT 许可](LICENSE.upstream)
+[在线使用](https://bennyxpan.github.io/projects.html?id=trace) · [上游 PM Agent Team](https://github.com/PLA-yi/PM_Agent_Team/tree/826fff1323be9aad2a159786f3a3217ca0086d9d) · [MIT 许可](LICENSE.upstream)
 
-基于 PLA-yi 的 [ReportPreview.tsx](https://github.com/PLA-yi/PM_Agent_Team/blob/826fff1323be9aad2a159786f3a3217ca0086d9d/web/src/components/ReportPreview.tsx) 做的浏览器端二次开发。保留了 RICE 排序表、Kano 类型、评审卡、评分条和 Markdown 下载函数。可以对比[原样引入的片段](https://github.com/bennykb0824-prog/bennykb0824-prog.github.io/blob/f1038de1260911a01bb58ec4e2c068b142f77a1d/trace/src/ReportPreview.tsx)和[改造后的组件](src/ReportPreview.tsx)。
+基于 PLA-yi 的 [ReportPreview.tsx](https://github.com/PLA-yi/PM_Agent_Team/blob/826fff1323be9aad2a159786f3a3217ca0086d9d/web/src/components/ReportPreview.tsx) 做的浏览器端二次开发。保留了 RICE 排序表、Kano 类型、评审卡、评分条和 Markdown 下载函数。可以对比[原样引入的片段](https://github.com/BennyXPan/bennyxpan.github.io/blob/f1038de1260911a01bb58ec4e2c068b142f77a1d/trace/src/ReportPreview.tsx)和[改造后的组件](src/ReportPreview.tsx)。
 
 ## 改了什么
 

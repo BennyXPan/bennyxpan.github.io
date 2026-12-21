@@ -5,14 +5,14 @@ window.projects = [
     id: 'yingwu', name: 'Yingwu', title: '映物 · 商品图 Agent',
     cover: 'assets/works/yingwu.svg', status: '已上线',
     summary: '上传一张商品照片，选择画幅和场景，生成多版商品图并对比下载。',
-    link: 'https://bennykb0824-prog.github.io/yingwu-product-agent/'
+    link: 'https://bennyxpan.github.io/yingwu-product-agent/'
   },
   {
     id: 'trace', name: 'Trace', title: '拾证 · 需求评审台',
     cover: 'assets/works/trace.svg', accent: '#c9b4fb', status: '开源二次开发',
     summary: '把访谈原话写进需求，调节成本和影响，比较优先级并导出评审单。',
     reference: 'PLA-yi/PM_Agent_Team',
-    code: 'https://github.com/bennykb0824-prog/bennykb0824-prog.github.io/tree/main/trace',
+    code: 'https://github.com/BennyXPan/bennyxpan.github.io/tree/main/trace',
     note: '试着把第一条需求的投入从 3 人月调到 6 人月，再看看排序。也可以新建清单，填入自己的访谈记录。',
     rationale: '在评审会上，团队可能同意“批量导出”很重要，却对应该投入多少时间意见不一。我把原话、验收条件和估算参数放在一起。讨论过程中能直接调整估算，观察排序的变化，也能回到原话检查判断依据。',
     scope: '基于 PLA-yi 的 PM Agent Team 报告组件二次开发，保留需求排序、Kano 分类、评审卡和 Markdown 导出。新增访谈录入、实时 RICE 计算、缺项检查与逐条编辑。当前版本在浏览器本地运行，不调用原项目的多智能体后端。'

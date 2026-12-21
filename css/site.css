@@ -206,6 +206,7 @@ canvas{position:absolute;inset:0;width:100%;height:100%}
   .contact-scene img{position:absolute;inset:0;object-fit:contain}
   .contacts > div{padding:12px 0;grid-template-columns:15% 1fr 40px}
   .contacts dd{font-size:clamp(15px,4.7vw,24px)}
+  .contacts a[href^="mailto:"]{font-size:min(1em,4.35vw)}
   .contacts dd:last-child button{width:40px}
   .projects-main{padding-block:40px 60px}
   .project-cover{min-height:400px}

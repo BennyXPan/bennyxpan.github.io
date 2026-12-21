@@ -46,18 +46,25 @@
       article.classList.add('lab-case');
       article.style.setProperty('--tone', active.accent);
       const demo = element('section','studio');
-      demo.setAttribute('aria-label', active.title + '交互原型');
+      demo.setAttribute('aria-label', active.title + (active.status || '交互原型'));
       const source = element('a','work-source',active.reference + ' ↗');
       source.href = 'https://github.com/' + active.reference;
       source.target = '_blank';
       source.rel = 'noopener noreferrer';
       const ref = element('p','');
-      ref.append('方向参考  ',source);
+      ref.append(active.code ? '上游源码（MIT）  ' : '方向参考  ',source);
+      if (active.code || active.sourceLines) {
+        const implementation = element('a','work-source',active.code ? '二次开发源码 ↗' : '查看原型代码 ↗');
+        implementation.href = active.code || 'https://github.com/bennykb0824-prog/bennykb0824-prog.github.io/blob/main/js/studio.js#' + active.sourceLines;
+        ref.append('　',implementation);
+      }
       const next = list.slice(list.indexOf(active) + 1).find(p => p.reference) || list.find(p => p.reference);
-      const more = element('a','text-link','下一个原型 · ' + next.title + ' →');
+      const more = element('a','text-link','下一个作品 · ' + next.title + ' →');
       more.href = 'projects.html?id=' + encodeURIComponent(next.id);
       article.append(element('p','lab-intro',active.note), demo);
-      body.append(element('h2','','设计思路'),element('p','',active.rationale),ref, more);
+      body.append(element('h2','','设计思路'),element('p','',active.rationale));
+      if (active.scope) body.append(element('h2','','参考与实现'),element('p','',active.scope));
+      body.append(ref, more);
       window.studios[active.id](demo);
     } else {
       if (active.summary) body.append(element('p','',active.summary));

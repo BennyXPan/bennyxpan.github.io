@@ -1,6 +1,14 @@
-function RequirementTable({ requirements }: { requirements: any[] }) {
-  // 按 RICE 排序
-  const sorted = [...requirements].sort((a, b) => (b.rice_score ?? 0) - (a.rice_score ?? 0));
+/*! Derived from PLA-yi/PM_Agent_Team, copyright (c) 2026 PLA-yi, MIT. See trace/LICENSE.upstream. */
+import type { Requirement, ReviewResult } from "./types";
+import { byPriority } from "./scoring.mjs";
+
+export function RequirementTable({ requirements, selected, onSelect }: {
+  requirements: Requirement[];
+  selected: string;
+  onSelect: (id: string) => void;
+}) {
+  const sorted = byPriority(requirements) as Requirement[];
+  const label = { basic: "基本", performance: "期望", excitement: "魅力", indifferent: "无差异" };
   const kanoColor: Record<string, string> = {
     basic: "bg-rose-100 text-rose-700",
     performance: "bg-blue-100 text-blue-700",
@@ -8,7 +16,7 @@ function RequirementTable({ requirements }: { requirements: any[] }) {
     indifferent: "bg-zinc-100 text-zinc-600",
   };
   return (
-    <div className="mb-6">
+    <div className="priority">
       <div className="flex items-center justify-between mb-3">
         <h3 className="text-xs font-semibold text-ink uppercase tracking-wider">需求清单 · 按 RICE 排序</h3>
         <span className="text-xs text-muted2 mono">{sorted.length} 条</span>
@@ -21,7 +29,7 @@ function RequirementTable({ requirements }: { requirements: any[] }) {
               <th className="text-left px-3 py-2 font-semibold">需求</th>
               <th className="text-right px-3 py-2 font-semibold w-16">RICE</th>
               <th className="text-center px-3 py-2 font-semibold w-20">Kano</th>
-              <th className="text-center px-3 py-2 font-semibold w-12">来源</th>
+              <th className="text-center px-3 py-2 font-semibold w-12">依据</th>
             </tr>
           </thead>
           <tbody>
@@ -30,10 +38,10 @@ function RequirementTable({ requirements }: { requirements: any[] }) {
               const isP0 = (r.rice_score ?? 0) >= 60;
               const isP1 = (r.rice_score ?? 0) >= 30 && (r.rice_score ?? 0) < 60;
               return (
-                <tr key={r.id ?? i} className="border-t border-border hover:bg-bg2/40">
+                <tr key={r.id ?? i} data-current={selected === r.id}>
                   <td className="px-3 py-2 mono text-muted2">{r.id ?? `R${i+1}`}</td>
                   <td className="px-3 py-2">
-                    <div className="text-ink leading-snug">{r.title}</div>
+                    <button className="select-need" aria-pressed={selected === r.id} onClick={() => onSelect(r.id)}>{r.title}</button>
                     {r.jtbd && <div className="text-[10px] text-muted2 mt-0.5 italic">{r.jtbd}</div>}
                   </td>
                   <td className="px-3 py-2 text-right tabular-nums">
@@ -44,12 +52,12 @@ function RequirementTable({ requirements }: { requirements: any[] }) {
                   <td className="px-3 py-2 text-center">
                     {r.kano_type && (
                       <span className={`inline-block px-1.5 py-0.5 rounded text-[10px] font-medium ${kanoColor[r.kano_type] ?? "bg-zinc-100"}`}>
-                        {r.kano_type}
+                        {label[r.kano_type]}
                       </span>
                     )}
                   </td>
                   <td className="px-3 py-2 text-center text-[10px] text-muted2 mono">
-                    {r.source === "user_voice" ? "🎙" : r.source === "market_gap" ? "📊" : "💡"}
+                    {r.quote.trim() ? "有原话" : "待补充"}
                   </td>
                 </tr>
               );
@@ -61,7 +69,7 @@ function RequirementTable({ requirements }: { requirements: any[] }) {
   );
 }
 
-function ReviewCard({ review }: { review: ReviewResult }) {
+export function ReviewCard({ review }: { review: ReviewResult }) {
   const verdictColor: Record<string, string> = {
     accept: "text-success",
     revise: "text-warn",
@@ -77,9 +85,9 @@ function ReviewCard({ review }: { review: ReviewResult }) {
     score >= 8 ? "text-success" : score >= 6 ? "text-warn" : "text-danger";
 
   return (
-    <div className="mb-6 p-4 rounded-lg border border-border bg-bg2/50">
+    <div className="quality">
       <div className="flex items-baseline gap-3">
-        <span className="text-xs text-muted2 uppercase tracking-wider font-semibold">Reviewer</span>
+        <span className="text-xs text-muted2 uppercase tracking-wider font-semibold">记录完整度</span>
         <span className={`text-2xl font-semibold tabular-nums ${scoreColor}`}>
           {score.toFixed(1)}
         </span>
@@ -87,7 +95,7 @@ function ReviewCard({ review }: { review: ReviewResult }) {
         <span
           className={`ml-auto px-2 py-0.5 text-xs font-semibold uppercase tracking-wider rounded ${verdictBg[review.verdict] ?? "bg-bg2"} ${verdictColor[review.verdict] ?? "text-muted"}`}
         >
-          {review.verdict}
+          {({ accept: "可评审", revise: "待补充", reject: "缺少依据" })[review.verdict]}
         </span>
         {review.iteration > 1 && (
           <span className="ios-chip mono">iter {review.iteration}</span>
@@ -95,16 +103,16 @@ function ReviewCard({ review }: { review: ReviewResult }) {
       </div>
 
       <div className="mt-3 grid grid-cols-3 gap-3 text-xs">
-        <ScoreBar label="Fact" value={review.fact_score} />
-        <ScoreBar label="Coverage" value={review.coverage_score} />
-        <ScoreBar label="Citation" value={review.citation_score} />
+        <ScoreBar label="原话" value={review.fact_score} />
+        <ScoreBar label="验收条件" value={review.coverage_score} />
+        <ScoreBar label="来源" value={review.citation_score} />
       </div>
 
       {(review.strengths?.length > 0 || review.issues?.length > 0) && (
         <div className="mt-3 grid grid-cols-2 gap-3 text-xs">
           {review.strengths?.length > 0 && (
             <div>
-              <div className="text-muted2 mb-1 uppercase tracking-wider text-[10px] font-semibold">Strengths</div>
+              <div className="text-muted2 mb-1 uppercase tracking-wider text-[10px] font-semibold">已完成</div>
               <ul className="space-y-0.5 text-ink2">
                 {review.strengths.map((s, i) => (
                   <li key={i}>+ {s}</li>
@@ -114,7 +122,7 @@ function ReviewCard({ review }: { review: ReviewResult }) {
           )}
           {review.issues?.length > 0 && (
             <div>
-              <div className="text-muted2 mb-1 uppercase tracking-wider text-[10px] font-semibold">Issues</div>
+              <div className="text-muted2 mb-1 uppercase tracking-wider text-[10px] font-semibold">待补充</div>
               <ul className="space-y-0.5 text-ink2">
                 {review.issues.map((s, i) => (
                   <li key={i}>− {s}</li>
@@ -145,12 +153,12 @@ function ScoreBar({ label, value }: { label: string; value: number }) {
   );
 }
 
-function downloadMarkdown(r: Report) {
+export function downloadMarkdown(r: {title: string; markdown: string}) {
   const blob = new Blob([r.markdown], { type: "text/markdown" });
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
   a.href = url;
   a.download = (r.title || "report").replace(/[/\\?%*:|"<>]/g, "_") + ".md";
   a.click();
-  URL.revokeObjectURL(url);
+  setTimeout(() => URL.revokeObjectURL(url), 10000);
 }

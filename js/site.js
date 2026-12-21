@@ -48,6 +48,32 @@
 
   const movie = document.querySelector('.door');
   if (movie) {
+    // doorway.mp4 tracks forward for ten seconds. Anchor the threshold as the shot
+    // moves and compensate for its increase in size, including seeks and looping.
+    function frame(seconds) {
+      const t = Math.min(1, Math.max(0, seconds / 10));
+      const zoom = 1 / (1 + .19*t + .20*t*t);
+      const floor = 78 + 1.8*t + t*t;
+      movie.style.transform = 'translateX(-50%) scale('+zoom+') translateY(-'+floor+'%)';
+    }
+    const hasVideoFrames = 'requestVideoFrameCallback' in movie;
+    let pending;
+    function track(_, data) {
+      frame(data?.mediaTime ?? movie.currentTime);
+      pending = hasVideoFrames ? movie.requestVideoFrameCallback(track) : requestAnimationFrame(track);
+    }
+    function stopTracking() {
+      if (pending === undefined) return;
+      if (hasVideoFrames) movie.cancelVideoFrameCallback(pending);
+      else cancelAnimationFrame(pending);
+      pending = undefined;
+    }
+    movie.addEventListener('playing', () => {
+      stopTracking();
+      track();
+    });
+    movie.addEventListener('pause', stopTracking);
+    movie.addEventListener('seeked', () => frame(movie.currentTime));
     let visible = true;
     const update = () => {
       if (!visible || reduced.matches || document.hidden) movie.pause();

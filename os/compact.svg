@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="404" height="282" viewBox="0 0 404 282"><title>BennyPan OS · 潘新宙的个人工作台</title><style>
+   text{font-family:Menlo,Consolas,"Liberation Mono",monospace;fill:#24334c}
+   .bg{fill:#fafcfe}.bar{fill:#f1f5f9}.rule{stroke:#ccd6e0}
+   .title{fill:#52637a;text-anchor:middle}.prompt{fill:#2a5ccc;font-weight:600}
+   .green{fill:#157453;font-weight:600}.cta{font-weight:600;fill:#fff;text-anchor:middle}
+   .name{font-weight:700}.copy,.name,.cta{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+   @media(prefers-color-scheme:dark){.bg{fill:#111a28}.bar{fill:#192438}.rule{stroke:#35465c}text{fill:#ebefff}.title{fill:#b1c3dc}.prompt{fill:#8cb7ff}.green{fill:#65deb1}}
+  </style>
+  <clipPath id="edge"><rect width="404" height="282" rx="15"/></clipPath>
+  <g clip-path="url(#edge)"><rect class="bg" width="100%" height="100%"/><rect class="bar" width="100%" height="36"/>
+   <path class="rule" d="M0 36H404"/><circle cx="16" cy="18" r="5" fill="#ff675f"/><circle cx="32" cy="18" r="5" fill="#f8bc46"/><circle cx="48" cy="18" r="5" fill="#35c75a"/><text x="208" y="22" class="title" font-size="13">BennyPan — zsh</text><text x="20" y="66" class="" font-size="16"><tspan class="prompt">BennyPan@studio ~ % </tspan>whoami</text><text x="20" y="96" class="name" font-size="22">潘新宙  ·  AI Product Manager</text><text x="20" y="135" class="" font-size="16"><tspan class="prompt">BennyPan@studio ~ % </tspan>cat about.md</text><text x="20" y="162" class="copy" font-size="15.5">六年多 UI/UX 设计经验，用原型验证产品想法。</text><text x="20" y="190" class="" font-size="15"><tspan class="green">[ OK ]</tspan> 3 products  ·  3 tools</text><text x="20" y="245" class="prompt" font-size="16">% open BennyPan.os</text><rect x="218" y="216" width="164" height="46" rx="9" fill="#315fd4"/><text x="300" y="245" class="cta" font-size="18">进入工作台　↗</text></g><rect class="rule" fill="none" x="1" y="1" width="402" height="280" rx="14" stroke-width="1.6"/></svg>

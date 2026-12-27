@@ -1,6 +1,6 @@
 # 潘新宙 · BennyPan
 
-[个人网站](https://bennyxpan.github.io/) · [作品目录](https://bennyxpan.github.io/projects.html) · [关于我](https://bennyxpan.github.io/about.html)
+[BennyPan OS](https://bennyxpan.github.io/os/) · [个人网站](https://bennyxpan.github.io/) · [作品目录](https://bennyxpan.github.io/projects.html) · [关于我](https://bennyxpan.github.io/about.html)
 
 这里收录了六个可在浏览器中操作的公开示例。无需登录或启动本地服务。请使用示例材料，避免在共用设备上保存私人信息。
 
@@ -20,3 +20,10 @@
 ## 来源
 
 定稿的组件决策逻辑移植自 [Agent Workshop](https://github.com/hubooooooo/agent-workshop)，工作流程参考 [Idea to Launch Kit](https://github.com/hubooooooo/idea-to-launch-kit)。许可随 [定稿](work/draftline/THIRD_PARTY.txt)、[云帆](work/yunfan/)、[开稿](work/kaigao/LUCIDE-LICENSE.txt) 和 [游稿](work/playdraft/ACORN-LICENSE.txt) 一并保留。网站的 Manrope 字体使用 [SIL Open Font License](assets/Manrope-OFL.txt)。
+
+
+## BennyPan OS
+
+[启动终端](https://bennyxpan.github.io/os/) 支持直接按 Enter 进入。[工作台](https://bennyxpan.github.io/os/#about) 可以切换产品、工具、笔记和联系方式。用左右方向键翻项目，或按 `/` 输入 `open notes` 等导航命令。底栏只识别站内导航，不运行系统命令。
+
+工作台的终端入口与侧栏布局参考 [HiWhaleW](https://hiwhalew.github.io/)。页面、图标和交互使用本站代码实现，项目演示与个人网站共用。

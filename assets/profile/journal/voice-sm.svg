@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="88" viewBox="60 598 340 88" role="img">
+<title>AI 味，是从哪一个字开始的</title>
+<style>
+  text{font-family:Menlo,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei",monospace}
+  .sans{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+  .boot{opacity:0}
+  @media(prefers-reduced-motion:no-preference){
+    .boot{animation:leave .18s 4.8s backwards}
+    .desktop{animation:arrive .22s 4.96s backwards}
+    .line{animation:arrive .14s backwards}
+    @keyframes leave{from{opacity:1}to{opacity:0}}
+    @keyframes arrive{from{opacity:0}to{opacity:1}}
+  }
+</style>
+<rect x="0" y="0" width="400" height="758" rx="0" fill="#f0f4f7" stroke="none"/>
+<g class="boot"><rect x="0" y="0" width="400" height="758" rx="0" fill="#fbfcfd" stroke="none"/><g class="line" style="animation-delay:2870ms"><text x="12" y="595" font-size="16" fill="#2c60d6" font-weight="600" class="" text-anchor="start" textLength="182.4" lengthAdjust="spacingAndGlyphs">BennyPan@studio ~ %</text><text x="204.0" y="595" font-size="16" fill="#192639" font-weight="400" class="" text-anchor="start" textLength="105.6" lengthAdjust="spacingAndGlyphs">echo $FOCUS</text></g><g class="line" style="animation-delay:3100ms"><rect x="12" y="610" width="279" height="26" rx="4" fill="#fff3d9" stroke="none"/><text x="20" y="629" font-size="16" fill="#875600" font-weight="650" class="" text-anchor="start">AI 智能体 × 创作工具 × 人机交互</text></g><g class="line" style="animation-delay:3400ms"><text x="12" y="676" font-size="16" fill="#2c60d6" font-weight="600" class="" text-anchor="start" textLength="182.4" lengthAdjust="spacingAndGlyphs">BennyPan@studio ~ %</text><text x="204.0" y="676" font-size="16" fill="#192639" font-weight="400" class="" text-anchor="start" textLength="153.6" lengthAdjust="spacingAndGlyphs">open BennyPan.os</text></g></g>
+<g class="desktop"><rect x="61" y="43" width="332" height="657" rx="13" fill="#e5ebf2" stroke="none"/><rect x="61" y="39" width="332" height="657" rx="12" fill="#fff" stroke="#d4dfe9"/><rect x="62" y="40" width="330" height="39" rx="11" fill="#f8fafc" stroke="none"/><rect x="62" y="69" width="330" height="10" rx="0" fill="#f8fafc" stroke="none"/><path d="M61 79H393" fill="none" stroke="#d4dfe9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/><g transform="translate(19 630.0) scale(1.0000)"><path d="M3 5h18v14H3ZM3 6l9 7 9-7" fill="none" stroke="#53657c" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/></g><path d="M80 599H374" fill="none" stroke="#d4dfe9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/><text x="80" y="629.0" font-size="16" fill="#53657c" font-weight="400" class="sans" text-anchor="start">AI 写作</text><text x="80" y="664.0" font-size="20" fill="#192639" font-weight="550" class="sans" text-anchor="start">AI 味，是从哪一个字开始的</text><g transform="translate(354 632.0) scale(0.9167)"><path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="#53657c" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/></g></g>
+</svg>

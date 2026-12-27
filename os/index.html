@@ -3,11 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="description" content="潘新宙 BennyPan 的项目作品。打开六个可交互的 AI 产品与设计工具，阅读关于产品取舍的笔记。">
+  <meta name="description" content="潘新宙 BennyPan 的项目作品。打开六个可交互的 AI 产品与设计工具，阅读 Ask Benny 的公众号精选文章。">
   <title>BennyPan OS · 潘新宙</title>
   <link rel="icon" href="computer.svg">
-  <link rel="stylesheet" href="os.css?v=studio2">
-  <script defer src="os.js?v=studio2"></script>
+  <link rel="stylesheet" href="os.css?v=journal1">
+  <script defer src="articles/articles.js?v=1"></script>
+  <script defer src="os.js?v=journal1"></script>
 </head>
 <body>
   <noscript><p><a href="../projects.html">浏览六个项目</a></p></noscript>
@@ -46,7 +47,7 @@
         <a href="#about" aria-label="个人介绍 About"><i data-icon="user"></i>About</a>
         <a href="#product" aria-label="产品 Product"><i data-icon="folder"></i>Product</a>
         <a href="#tool" aria-label="工具 Tool"><i data-icon="tools"></i>Tool</a>
-        <a href="#notes" aria-label="笔记 Notes"><i data-icon="pen"></i>Notes</a>
+        <a href="#notes" aria-label="公众号文章 Articles"><i data-icon="pen"></i>Articles</a>
         <a href="#contact" aria-label="联系 Contact"><i data-icon="mail"></i>Contact</a>
       </nav>
       <main class="window" aria-label="个人作品集">
@@ -57,46 +58,23 @@
             <ol class="project-list" role="list"></ol>
           </section>
           <section id="about" class="page" hidden aria-labelledby="name">
-            <div class="bio">
-              <figure><img alt="潘新宙" src="bennypan.jpg" width="192" height="192"><figcaption>BP · AI PM</figcaption></figure>
-              <div class="eyebrow">Hello, I'm BennyPan</div>
-              <h1 id="name">潘新宙</h1>
-              <p class="role">AI Product Manager</p>
-              <h2>让团队亲手试一遍，<br>再决定产品怎么做。</h2>
-              <p class="experience"><i data-icon="tick"></i>暨南大学 · 视觉传达设计</p>
-              <p class="signature" lang="en">Now is the only reality.</p>
-              <div class="bio-links"><a class="primary" href="#projects">查看全部项目 <i data-icon="right"></i></a><a class="sub" href="../wx/">Ask Benny <i data-icon="external"></i></a></div>
-            </div>
-            <div class="approach">
-              <h2 class="divider" lang="en">Product decision system</h2>
-              <div class="flow">
-                <div class="center"><i data-icon="target"></i><strong>原型验证</strong><small>Try &amp; compare</small></div>
-                <button class="route" data-demo="draftline" aria-pressed="false">
-                  <span><i data-icon="message"></i><span><small>Input 01</small>一句需求</span></span>
-                  <span><i data-icon="list"></i><span><small>Output 01</small>验收清单</span></span>
-                </button>
-                <button class="route" data-demo="kaigao" aria-pressed="true">
-                  <span><i data-icon="people"></i><span><small>Input 02</small>流程分歧</span></span>
-                  <span><i data-icon="split"></i><span><small>Output 02</small>方案对比</span></span>
-                </button>
-                <button class="route" data-demo="localize" aria-pressed="false">
-                  <span><i data-icon="image"></i><span><small>Input 03</small>成图误差</span></span>
-                  <span><i data-icon="check"></i><span><small>Output 03</small>复核报告</span></span>
-                </button>
+            <div class="identity">
+              <img src="bennypan.jpg" width="88" height="88" alt="">
+              <div>
+                <h1 id="name">潘新宙 <span>BennyPan</span></h1>
+                <p class="role">AI Product Manager</p>
               </div>
-              <div class="insight" aria-live="polite"><p></p><a class="sub" href="#tool/kaigao"></a></div>
+              <a class="sub all-projects" href="#projects">全部项目 <i data-icon="right"></i></a>
             </div>
+            <div class="features" aria-label="公众号文章"></div>
           </section>
-          <section id="deck" class="page" hidden aria-label="项目卡片">
-            <div id="cards"></div>
-            <button class="prev slide" aria-label="上一项"><i data-icon="left"></i></button>
-            <button class="next slide" aria-label="下一项"><i data-icon="right"></i></button>
-            <div class="pagination"></div>
-            <p id="selection" class="sr" role="status"></p>
+          <section id="deck" class="page" hidden aria-labelledby="group-title">
+            <h1 id="group-title"></h1>
+            <div id="work-list"></div>
           </section>
-          <section id="notes" class="page" hidden aria-label="产品笔记">
-            <div class="note-list"><h1>产品笔记</h1><div id="entries"></div></div>
-            <article id="reading"></article>
+          <section id="notes" class="page" hidden aria-label="公众号文章">
+            <div class="features"></div>
+            <article id="reading" hidden></article>
           </section>
           <section id="contact" class="page" hidden aria-label="联系我">
             <div><div class="eyebrow">Contact / BennyPan</div><h1>联系我</h1>
@@ -106,7 +84,6 @@
             <div class="address">
               <a href="mailto:bennykb0824@gmail.com"><i data-icon="mail"></i><span><small>Email</small>bennykb0824@gmail.com</span><i data-icon="external"></i></a>
               <a href="../wx/"><i data-icon="message"></i><span><small>微信公众号</small>Ask Benny</span><i data-icon="external"></i></a>
-              <a href="https://www.ui.cn/detail/663659.html?nopop=1"><i data-icon="pen"></i><span><small>UI 中国</small>查看设计作品</span><i data-icon="external"></i></a>
               <a href="https://github.com/BennyXPan"><i data-icon="code"></i><span><small>GitHub</small>BennyXPan</span><i data-icon="external"></i></a>
               <a href="../contact.html"><i data-icon="user"></i><span><small>更多联系方式</small>微信和电话</span><i data-icon="external"></i></a>
             </div>

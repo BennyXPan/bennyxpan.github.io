@@ -7,20 +7,20 @@ import base64
 from html import escape
 from pathlib import Path
 import re
+import json
 from xml.etree import ElementTree
 
 site = Path(__file__).resolve().parents[1]
-out = site / 'assets/profile/studio'
+out = site / 'assets/profile/journal'
 out.mkdir(parents=True, exist_ok=True)
 portrait = base64.b64encode((site / 'os/bennypan.jpg').read_bytes()).decode('ascii')
 icons = dict(re.findall(r"(\w+):'([Mm][^']+)'", (site / 'os/os.js').read_text()))
 home = 'https://bennyxpan.github.io/'
 blue, ink, sub, edge = '#2c60d6', '#192639', '#53657c', '#d4dfe9'
-green, gold = '#168362', '#ac7114'
+green = '#168362'
 sheets = """<style>
   text{font-family:Menlo,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei",monospace}
   .sans{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
-  .pen{font-family:"Bradley Hand","Segoe Print","Comic Sans MS",cursive;font-style:italic}
   .boot{opacity:0}
   @media(prefers-reduced-motion:no-preference){
     .boot{animation:leave .18s 4.8s backwards}
@@ -108,116 +108,77 @@ def console():
     return rows
 
 
-def photo(x, y, side, top):
-    return (path(f'M{x+side/2} {top}V{y+8}', '#8896aa', 1.3) +
-            rect(x-2, y+3, side+4, side+24, 5, '#e8edf4') +
-            rect(x, y, side, side+22, 4, '#fff', edge) +
-            f'<image x="{x+5}" y="{y+5}" width="{side-10}" height="{side-10}" href="data:image/jpeg;base64,{portrait}"/>' +
-            text(x+side/2, y+side+13, 'BP · AI PM', 11, sub, anchor='middle') +
-            path(f'M{x+side/2+7} {y-1}l-8 6q-5 4-7 0q-2-3 3-6l8-6', '#69788b', 2.3))
-
-
-def graph():
-    rows = []
-    if mobile:
-        a, b, cw, cx, cy, ch, gap = 24, 272, 104, 200, 588, 53, 68
-        head = 467
-    else:
-        a, b, cw, cx, cy, ch, gap = 513, 824, 141, 739, 275, 65, 87
-        head = 124
-    center_w = 86 if mobile else 106
-    half = center_w//2
-    bar = 114 if mobile else 126
-    rows.append((head-20, head+4, path(f'M{a} {head-5}H{cx-bar}M{cx+bar} {head-5}H{b+cw}') +
-                 text(cx, head, 'PRODUCT DECISION SYSTEM', 14 if mobile else 15, sub, 500, anchor='middle')))
-    for i, (entry, result, lead, end, color, tint) in enumerate([
-        ('一句需求', '验收清单', 'message', 'list', blue, '#edf3ff'),
-        ('流程分歧', '方案对比', 'people', 'split', green, '#e7f9f2'),
-        ('成图误差', '复核报告', 'image', 'check', gold, '#fff4db')
-    ]):
-        y = cy + (i-1)*gap
-        html = ''
-        for left, label, key, kind in [(a, entry, lead, 'INPUT'), (b, result, end, 'OUTPUT')]:
-            html += rect(left, y-ch/2+3, cw, ch, 10, '#f0f4f8')
-            html += rect(left, y-ch/2, cw, ch, 10, '#fff', '#90d4be' if i==1 else edge)
-            px = left+ (cw/2 if mobile else 54)
-            align = 'middle' if mobile else 'start'
-            if not mobile:
-                html += dot(left+26, y, 17, tint) + icon(key, left+16, y-10, 20, color)
-            html += text(px, y-5, f'{kind} 0{i+1}', 11, sub, anchor=align)
-            html += text(px, y+15, label, 16 if mobile else 17, ink, 600, 'sans', align)
-        for x1, x2 in [(a+cw, cx-half-3), (cx+half, b-3)]:
-            html += path(f'M{x1} {y}H{x2}', color, 1, '2 3')
-            html += path(f'M{x2-5} {y-5}l5 5-5 5', color, 1.6)
-        rows.append((y-ch/2-2, y+ch/2+5, html))
-    center = (rect(cx-half, cy-half, center_w, center_w, 16, '#fffbf2', '#f3cb80') +
-              icon('target', cx-14, cy-32, 28, gold) +
-              text(cx, cy+19, '原型验证', 16 if mobile else 18, ink, 650, 'sans', 'middle'))
-    if not mobile:
-        center += text(cx, cy+38, 'TRY & COMPARE', 10, '#805109', anchor='middle')
-    rows.append((cy-half-2, cy+half+2, center))
-    return rows
-
 def desktop():
-    rows = []
     left = 60 if mobile else 150
-    top, bar, bottom = (39, 76, 697) if mobile else (47, 88, 577)
+    top, bar, bottom = (39, 79, 696) if mobile else (47, 88, 577)
     last = w-(7 if mobile else 13)
-    cx = (left+last)/2
-    rows.append((0, top, text(14, top-13, 'BennyPan OS', 18 if mobile else 22, ink, 500)
-                 + path(f'M{142 if mobile else 175} 10v{20 if mobile else 24}', '#2bb881', 2)
-                 + text(last, top-14, 'ABOUT', 13, anchor='end')))
-    rows.append((top-1, bottom+7, rect(left+1, top+4, last-left-1, bottom-top, 13, '#e5ebf2') +
-                 rect(left+1, top, last-left-1, bottom-top, 12, '#fff', edge) +
-                 rect(left+2, top+1, last-left-3, bar-top-1, 11, '#f8fafc') +
-                 rect(left+2, bar-10, last-left-3, 10, 0, '#f8fafc') +
-                 path(f'M{left+1} {bar}H{last}') + path(f'M10 {top}V{430 if mobile else bottom}', '#c4d1df', 1, '3 3')))
-    rows.append((top, bar, dots(left+17 if mobile else left+22, (bar+top)/2, 4 if mobile else 5) +
-                 text(cx+9, (bar+top)/2+5, '~/portfolio/about', 13 if mobile else 15, sub, anchor='middle') +
-                 path(f'M{last-27} {(bar+top)/2}h13', sub, 1.5)))
-    if not mobile:
-        rows.append((bar, bottom, path(f'M483 {bar}V{bottom}')))
+    mid = (left+last)/2
+    rows = [
+        (0, top, text(14, top-13, 'BennyPan OS', 18 if mobile else 22, ink, 500)
+         + path(f'M{142 if mobile else 175} 10v{20 if mobile else 24}', '#2bb881', 2)
+         + text(last, top-14, 'ABOUT', 13, anchor='end')),
+        (top-1, bottom+7, rect(left+1, top+4, last-left-1, bottom-top, 13, '#e5ebf2')
+         + rect(left+1, top, last-left-1, bottom-top, 12, '#fff', edge)
+         + rect(left+2, top+1, last-left-3, bar-top-1, 11, '#f8fafc')
+         + rect(left+2, bar-10, last-left-3, 10, 0, '#f8fafc')
+         + path(f'M{left+1} {bar}H{last}')),
+        (top, bar, dots(left+17 if mobile else left+22, (bar+top)/2, 4 if mobile else 5)
+         + text(mid+9, (bar+top)/2+5, '~/portfolio/about', 13 if mobile else 15, sub, anchor='middle')
+         + path(f'M{last-27} {(bar+top)/2}h13', sub, 1.5)),
+    ]
+
     for i, (label, key) in enumerate([('ABOUT', 'user'), ('PRODUCT', 'folder'), ('TOOL', 'tools'),
-                                      ('NOTES', 'pen'), ('CONTACT', 'mail')]):
-        y = ([132, 216, 283, 349, 409] if mobile else [176, 262, 352, 442, 527])[i]
-        color = blue if i==0 else ink
-        x = 33 if mobile else 46
+                                      ('ARTICLES', 'pen'), ('CONTACT', 'mail')]):
+        y = (bounds[i+1] + bounds[i+2]) / 2
+        color = blue if i == 0 else sub
+        x = 31 if mobile else 44
         button = ''
         if not i:
-            button += rect(x-20, y-20, 40, 40, 11, '#e4eeff', '#c4d8fa') + path(f'M10 {y-17}v34', blue, 3)
+            button += rect(x-20, y-20, 40, 40, 11, '#e4eeff', '#c4d8fa')
         button += icon(key, x-12, y-12, 24, color)
         if not mobile:
-            button += text(75, y+5, label, 14, color, 550)
+            button += text(74, y+5, label, 14, color, 550 if not i else 400)
         rows.append((y-22, y+22, button))
-    x = 79 if mobile else 184
-    ys = [109, 154, 183, 199, 225, 251, 282, 313] if mobile else [146, 201, 241, 260, 293, 325, 356, 390]
-    rows.append((ys[0]-18, ys[0]+4, text(x, ys[0], "HELLO, I'M BENNYPAN", 12 if mobile else 14, sub, 500)))
-    rows.append((ys[1]-54, ys[1]+12, text(x-2, ys[1], '潘新宙', 41 if mobile else 52, ink, 720, 'sans')))
-    rows.append((top, 226, photo(298, 98, 72, top) if mobile else photo(399, 113, 86, top)))
-    rows.append((ys[2]-22, ys[2]+5, text(x, ys[2], 'AI Product Manager', 17 if mobile else 20, blue, 500)))
-    rows.append((ys[3]-3, ys[3]+3, path(f'M{x} {ys[3]}h26', blue, 3)))
-    for y, words in zip(ys[4:6], ['让团队亲手试一遍，', '再决定产品怎么做。']):
-        rows.append((y-25, y+6, text(x, y, words, 21 if mobile else 23, ink, 600, 'sans')))
-    rows.append((ys[6]-16, ys[6]+5, dot(x+7, ys[6]-5, 7, green) + icon('tick', x+1, ys[6]-11, 12, '#fff') +
-                 text(x+23, ys[6], '暨南大学 · 视觉传达设计', 15, sub, 400, 'sans')))
-    rows.append((ys[7]-27, ys[7]+6, text(x, ys[7], 'Now is the only reality.', 23 if mobile else 25,
-                 blue, 600, 'pen', width=245 if mobile else 260)))
-    y = 333 if mobile else 420
-    rows.append((y-11, y+55, path(f'M{x} {y-10}H{375 if mobile else 451}') +
-                 rect(x, y, 168, 48, 8, blue) + text(x+15, y+31, '查看全部项目', 18, '#fff', 600, 'sans') +
-                 icon('right', x+134, y+12, 23, '#fff')))
-    link = 415 if mobile else 516
-    rows.append((link-18, link+5, text(x, link, 'Ask Benny', 16 if mobile else 18, blue, 500) +
-                 icon('external', x+(90 if mobile else 105), link-16, 19, blue)))
-    if mobile:
-        rows.append((437, 690, path('M61 437H392') + rect(10, 438, 380, 258, 12, '#fff', edge)))
-    else:
-        rows.append((419, 481, dot(606, 452, 8, green) + icon('tick', 599, 445, 14, '#fff') +
-                    text(627, 458, '用同一份排班，比较两种预约流程。', 16, sub, 400, 'sans')))
-    center = 306 if mobile else 741
-    rows.append((link-20, link+6, text(center-10, link, '查看开稿', 16, blue, 600, 'sans', 'middle')
-                 + icon('right', center+32, link-16, 20, blue)))
-    rows += graph()
+
+    start, end = (80, 374) if mobile else (210, 926)
+    size = 52 if mobile else 80
+    cy = 161 if mobile else 180
+    tx = start + size + (12 if mobile else 24)
+    rows.append((cy-size/2, cy+size/2,
+                 f'<defs><clipPath id="avatar">{dot(start+size/2, cy, size/2, ink)}</clipPath></defs>'
+                 f'<image x="{start}" y="{cy-size/2}" width="{size}" height="{size}" '
+                 f'clip-path="url(#avatar)" href="data:image/jpeg;base64,{portrait}"/>'
+                 + text(tx, cy-2, '潘新宙', 25 if mobile else 36, ink, 680, 'sans')
+                 + ('' if mobile else text(tx+122, cy-3, 'BennyPan', 24, ink, 500, 'sans'))
+                 + text(tx, cy+(22 if mobile else 29), 'AI 产品经理' if mobile else 'AI Product Manager',
+                        17 if mobile else 19, sub)))
+    rows.append((cy-19, cy+18, text(end-27, cy+7, '全部项目', 16 if mobile else 19, blue, 550, 'sans', 'end')
+                 + icon('right', end-19, cy-9, 21, blue)))
+
+    y = 296 if mobile else 286
+    rows.append((y-28, y+8, text(start, y, 'Ask Benny', 21 if mobile else 24, ink, 650, 'sans')
+                 + text(start+(118 if mobile else 144), y, '公众号精选', 15 if mobile else 17, sub, cls='sans')
+                 + text(end-22, y, '全部文章', 15 if mobile else 17, blue, 500, 'sans', 'end')
+                 + icon('external', end-17, y-15, 18, blue)))
+
+    for i, post in enumerate(posts):
+        y1, y2 = bounds[3+i:5+i]
+        y = (y1+y2)/2
+        label = text(start, y-17 if mobile else y+6, post['kind'], 16 if mobile else 17, sub, cls='sans')
+        title = post['title'].replace('给AI', '给 AI ')
+        if mobile:
+            # Break at a natural clause on narrow displays.
+            parts = {'rag': ['给 AI 一堆资料，', '为什么它还是答错？'],
+                     'attention': ['AI 怎么知道“苹果”', '是手机还是水果'],
+                     'voice': [title]}[post['id']]
+            label = text(start, y-(28 if len(parts)>1 else 13), post['kind'], 16, sub, cls='sans')
+            lines = ''.join(text(start, y+(4 if len(parts)>1 else 22)+j*28,
+                                 line, 20, ink, 550, 'sans') for j, line in enumerate(parts))
+        else:
+            lines = text(start+154, y+8, title, 22, ink, 550, 'sans')
+        rows.append((y1, y2, path(f'M{start} {y1+1}H{end}', edge)
+                     + label + lines + icon('right', end-20, y-10, 22, sub)))
+
     y = h-31 if mobile else h-36
     bottom_bar = (rect(9, y-23, w-18, 45, 9, '#f8fafc', edge) +
                   text(24, y+5, 'bp@studio', 14 if mobile else 16, green, 500) +
@@ -229,23 +190,34 @@ def desktop():
     return rows
 
 
-# Each row totals 100%. Keep the same link order on both screens.
+# Each row totals 100%. Keep each article a separate, accessible native link.
+source = (site / 'os/articles/articles.js').read_text(encoding='utf-8')
+posts = json.loads(source.split('=', 1)[1].strip().rstrip(';'))
+assert len(posts) == 3
+
+
+def article(i):
+    post = posts[i]
+    return (post['id'], 85, 'os/#notes/'+post['id'], post['title'])
+
+
 grid = [
     [('title', 100, 'os/#about', 'BennyPan OS · 个人桌面')],
-    [('about', 15, 'os/#about', '个人介绍'), ('name', 85, 'os/#about', '潘新宙 BennyPan · AI 产品经理')],
-    [('product', 15, 'os/#product', '产品 · 云帆、拾忆、游稿'), ('intro', 85, 'os/#about', '让团队亲手试一遍，再决定产品怎么做。')],
-    [('tool', 15, 'os/#tool', '工具 · 商品图翻译、定稿、开稿'), ('design', 85, 'os/#about', '产品决策与原型验证')],
-    [('notes', 15, 'os/#notes', '产品笔记'), ('projects', 85, 'os/#projects', '查看全部六个项目')],
-    [('contact', 15, 'os/#contact', '联系方式'), ('wechat', 35, 'wx/', '公众号 Ask Benny'),
-     ('kaigao', 50, 'os/#tool/kaigao', '查看开稿的两种预约方案')],
+    [('about', 15, 'os/#about', '个人介绍'), ('name', 55, 'os/#about', '潘新宙 BennyPan · AI 产品经理'),
+     ('projects', 30, 'os/#projects', '全部项目')],
+    [('product', 15, 'os/#product', '产品 · 云帆、拾忆、游稿'), ('wechat', 85, 'wx/', 'Ask Benny · 公众号全部文章')],
+    [('tool', 15, 'os/#tool', '工具 · 商品图翻译、定稿、开稿'), article(0)],
+    [('notes', 15, 'os/#notes', '公众号精选'), article(1)],
+    [('contact', 15, 'os/#contact', '联系方式'), article(2)],
     [('shell', 100, 'os/#about', 'BennyPan OS · 交互版桌面')],
 ]
+
 
 
 def slice_art(name, label, x, top, right, bottom):
     def layer(rows):
         return ''.join(markup for low, high, markup in rows
-                       if low < bottom and high > top and not ('<image ' in markup and (right < 280 or x >= 500)))
+                       if low < bottom and high > top and ('<image ' not in markup or name == 'name'))
 
     sw, sh = right-x, bottom-top
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{sw}" height="{sh}" viewBox="{x} {top} {sw} {sh}" role="img">
@@ -262,7 +234,7 @@ def slice_art(name, label, x, top, right, bottom):
 
 for mobile in (False, True):
     w, h = (400, 758) if mobile else (1000, 664)
-    bounds = [0, 77, 195, 257, 324, 387, 433, h] if mobile else [0, 134, 217, 307, 397, 489, 582, h]
+    bounds = [0, 80, 228, 324, 463, 598, 686, h] if mobile else [0, 110, 243, 307, 397, 489, 582, h]
     first, second = console(), desktop()
     for line, top, bottom in zip(grid, bounds, bounds[1:]):
         x = 0
@@ -272,7 +244,7 @@ for mobile in (False, True):
             x = right
         assert x == w
 
-base = home + 'assets/profile/studio/'
+base = home + 'assets/profile/journal/'
 media = '(max-width: 650px), (min-width: 768px) and (max-width: 1050px)'
 content = ''
 for line in grid:

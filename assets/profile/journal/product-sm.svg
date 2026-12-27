@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="96" viewBox="0 228 60 96" role="img">
+<title>产品 · 云帆、拾忆、游稿</title>
+<style>
+  text{font-family:Menlo,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei",monospace}
+  .sans{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+  .boot{opacity:0}
+  @media(prefers-reduced-motion:no-preference){
+    .boot{animation:leave .18s 4.8s backwards}
+    .desktop{animation:arrive .22s 4.96s backwards}
+    .line{animation:arrive .14s backwards}
+    @keyframes leave{from{opacity:1}to{opacity:0}}
+    @keyframes arrive{from{opacity:0}to{opacity:1}}
+  }
+</style>
+<rect x="0" y="0" width="400" height="758" rx="0" fill="#f0f4f7" stroke="none"/>
+<g class="boot"><rect x="0" y="0" width="400" height="758" rx="0" fill="#fbfcfd" stroke="none"/><g class="line" style="animation-delay:870ms"><text x="12" y="248" font-size="16" fill="#53657c" font-weight="400" class="" text-anchor="start">[</text><text x="21" y="248" font-size="16" fill="#168362" font-weight="700" class="" text-anchor="start">OK</text><text x="42" y="248" font-size="16" fill="#53657c" font-weight="400" class="" text-anchor="start">]</text><text x="66" y="248" font-size="15" fill="#53657c" font-weight="400" class="" text-anchor="start">载入工具　定稿 · 开稿 · 商品图翻译</text></g><g class="line" style="animation-delay:1020ms"><text x="12" y="282" font-size="16" fill="#53657c" font-weight="400" class="" text-anchor="start">[</text><text x="21" y="282" font-size="16" fill="#168362" font-weight="700" class="" text-anchor="start">OK</text><text x="42" y="282" font-size="16" fill="#53657c" font-weight="400" class="" text-anchor="start">]</text><text x="66" y="282" font-size="15" fill="#53657c" font-weight="400" class="" text-anchor="start">连接公众号 Ask Benny</text></g><g class="line" style="animation-delay:1170ms"><text x="12" y="313" font-size="16" fill="#53657c" font-weight="400" class="" text-anchor="start">[</text><text x="21" y="313" font-size="16" fill="#168362" font-weight="700" class="" text-anchor="start">OK</text><text x="42" y="313" font-size="16" fill="#53657c" font-weight="400" class="" text-anchor="start">]</text><text x="66" y="313" font-size="15" fill="#53657c" font-weight="400" class="" text-anchor="start">启动 BennyPan OS</text></g></g>
+<g class="desktop"><rect x="61" y="43" width="332" height="657" rx="13" fill="#e5ebf2" stroke="none"/><rect x="61" y="39" width="332" height="657" rx="12" fill="#fff" stroke="#d4dfe9"/><rect x="62" y="40" width="330" height="39" rx="11" fill="#f8fafc" stroke="none"/><rect x="62" y="69" width="330" height="10" rx="0" fill="#f8fafc" stroke="none"/><path d="M61 79H393" fill="none" stroke="#d4dfe9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/><g transform="translate(19 264.0) scale(1.0000)"><path d="M3 19 2 5h7l3 3h8v3M3 19l3-8h16l-3 8Z" fill="none" stroke="#53657c" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/></g><text x="80" y="296" font-size="21" fill="#192639" font-weight="650" class="sans" text-anchor="start">Ask Benny</text><text x="198" y="296" font-size="15" fill="#53657c" font-weight="400" class="sans" text-anchor="start">公众号精选</text><text x="352" y="296" font-size="15" fill="#2c60d6" font-weight="500" class="sans" text-anchor="end">全部文章</text><g transform="translate(357 281) scale(0.7500)"><path d="M5 19 19 5M6 5h13v13" fill="none" stroke="#2c60d6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/></g></g>
+</svg>

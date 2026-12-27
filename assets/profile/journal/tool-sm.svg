@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="139" viewBox="0 324 60 139" role="img">
+<title>工具 · 商品图翻译、定稿、开稿</title>
+<style>
+  text{font-family:Menlo,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei",monospace}
+  .sans{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+  .boot{opacity:0}
+  @media(prefers-reduced-motion:no-preference){
+    .boot{animation:leave .18s 4.8s backwards}
+    .desktop{animation:arrive .22s 4.96s backwards}
+    .line{animation:arrive .14s backwards}
+    @keyframes leave{from{opacity:1}to{opacity:0}}
+    @keyframes arrive{from{opacity:0}to{opacity:1}}
+  }
+</style>
+<rect x="0" y="0" width="400" height="758" rx="0" fill="#f0f4f7" stroke="none"/>
+<g class="boot"><rect x="0" y="0" width="400" height="758" rx="0" fill="#fbfcfd" stroke="none"/><g class="line" style="animation-delay:1350ms"><text x="12" y="345" font-size="16" fill="#2c60d6" font-weight="600" class="" text-anchor="start" textLength="144.0" lengthAdjust="spacingAndGlyphs">login: BennyPan</text></g><g class="line" style="animation-delay:1560ms"><text x="12" y="377" font-size="16" fill="#2c60d6" font-weight="600" class="" text-anchor="start" textLength="182.4" lengthAdjust="spacingAndGlyphs">BennyPan@studio ~ %</text><text x="204.0" y="377" font-size="16" fill="#192639" font-weight="400" class="" text-anchor="start" textLength="57.599999999999994" lengthAdjust="spacingAndGlyphs">whoami</text></g><g class="line" style="animation-delay:1770ms"><text x="12" y="409" font-size="16" fill="#192639" font-weight="400" class="" text-anchor="start">潘新宙 · AI Product Manager</text></g><g class="line" style="animation-delay:2020ms"><text x="12" y="453" font-size="16" fill="#2c60d6" font-weight="600" class="" text-anchor="start" textLength="182.4" lengthAdjust="spacingAndGlyphs">BennyPan@studio ~ %</text><text x="204.0" y="453" font-size="16" fill="#192639" font-weight="400" class="" text-anchor="start" textLength="115.19999999999999" lengthAdjust="spacingAndGlyphs">cat about.md</text></g></g>
+<g class="desktop"><rect x="61" y="43" width="332" height="657" rx="13" fill="#e5ebf2" stroke="none"/><rect x="61" y="39" width="332" height="657" rx="12" fill="#fff" stroke="#d4dfe9"/><rect x="62" y="40" width="330" height="39" rx="11" fill="#f8fafc" stroke="none"/><rect x="62" y="69" width="330" height="10" rx="0" fill="#f8fafc" stroke="none"/><path d="M61 79H393" fill="none" stroke="#d4dfe9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/><g transform="translate(19 381.5) scale(1.0000)"><path d="M10 7a6 6 0 0 0 7 7l5-5-1 5-4 4-5-1-5 5a3 3 0 0 1-4-4l5-5-1-5 4-4 5-1Z" fill="none" stroke="#53657c" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/></g><path d="M80 325H374" fill="none" stroke="#d4dfe9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/><text x="80" y="365.5" font-size="16" fill="#53657c" font-weight="400" class="sans" text-anchor="start">检索增强生成</text><text x="80" y="397.5" font-size="20" fill="#192639" font-weight="550" class="sans" text-anchor="start">给 AI 一堆资料，</text><text x="80" y="425.5" font-size="20" fill="#192639" font-weight="550" class="sans" text-anchor="start">为什么它还是答错？</text><g transform="translate(354 383.5) scale(0.9167)"><path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="#53657c" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/></g></g>
+</svg>

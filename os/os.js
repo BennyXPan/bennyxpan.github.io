@@ -9,14 +9,7 @@ const symbols = {
   pen:'M12 4H5q-2 0-2 2v13q0 2 2 2h13q2 0 2-2v-7M17 3l4 4-10 10-5 1 1-5Z M15 5l4 4',
   mail:'M3 5h18v14H3ZM3 6l9 7 9-7',
   external:'M5 19 19 5M6 5h13v13',
-  target:'M21 11a9 9 0 1 1-8-8M17 11a5 5 0 1 1-4-4m-1 5 9-9m-4 4V3m0 4h4',
   message:'M4 4h16q1 0 1 2v10q0 2-2 2H9l-6 4V6q0-2 1-2ZM8 9h8m-8 4h5',
-  list:'M10 6h11m-11 6h11m-11 6h11M3 5l1 1 2-3m-3 9 1 1 2-3m-3 9 1 1 2-3',
-  people:'M15 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M3 20q0-6 8-6t8 6M18 5q5 3 0 6m1 3q3 1 3 5',
-  split:'M4 12h4c4 0 3-6 7-6h5m-4-4 4 4-4 4M8 12c4 0 3 6 7 6h5m-4-4 4 4-4 4',
-  image:'M3 4h18v16H3zM3 17l5-5 4 4 4-5 5 5M11 9a1 1 0 1 1-2 0 1 1 0 1 1 2 0',
-  tick:'M4 12l5 5L20 6',
-  check:'M9 3H5v18h14V3h-4M9 2h6v4H9ZM8 13l3 3 5-6',
   right:'M4 12h16m-7-7 7 7-7 7', left:'M20 12H4m7-7-7 7 7 7',
   code:'M7 6l-6 6 6 6m10-12 6 6-6 6M14 3l-4 18',terminal:'M4 6l6 6-6 6m9 0h7'
 }
@@ -35,31 +28,10 @@ const projects = {
     ['kaigao','开稿','原型决策','医生约满，换医生还是换时间？在同一份排班里试试两套预约流程，再写下你的选择。','基于 20 条试跑记录，新输入按关键词分析。']
   ]
 }
-const decisions = {
-  draftline:'「支持导出」还缺哪些验收条件？',
-  kaigao:'用同一份排班，比较两种预约流程。',
-  localize:'商品图多了一个零，在哪一步能发现？'
-}
-const notes = [
-  ['prototype','开稿','医生约满了，该换人还是换时间？','同一句「能选医生和时间」，可以做出两种完全不同的预约体验。','我让两版原型共用一份排班。第一版保留就诊时间，推荐其他医生。第二版保留医生，列出最近的可约日期。','如果是复诊，用户可能更愿意见熟悉病情的医生。我把这个差别放进可以点的流程里，让团队先各走一遍，再讨论默认选项。','kaigao'],
-  ['aigc','商品图翻译','翻译对了，为什么还要拦下这张图？','这只水杯装得下 350 mL 的水。译稿里的数字没错，排版后的图片却写着 3500 mL。','我把原始规格、翻译结果和最终成图放在同一个复核步骤里。数字或单位不一致时，先指出差异，再让运营决定用哪张图。','买家只会看到最后发布的那张图。现在复核报告里也能看到换图的原因。','localize'],
-  ['ux','云帆','查一次报销进度，真正想知道什么？','「审批中」只告诉我还没结束。下一步找谁，还要在聊天记录里翻。','我把申请内容、已完成的节点和当前处理人放在同一张单据里。先给出现在停在哪一步，再按需展开全过程。','验收时，我会让第一次用产品的人回答两个问题。钱报到哪了？如果今天要跟进，应该联系谁？','yunfan'],
-  ['product','拾忆','收藏之后，还能找到原来的依据吗？','搜「水杯规格」，我想知道准确的数字，也想知道这个数字从哪里来。','拾忆把命中词附近的原文直接放进搜索结果。点进去能回到完整笔记，确认容量对应的是哪一款水杯。','我把收藏和待办分开。值得重读的片段加星，需要跟进的事情单独打勾。','shiyi']
-]
-const names = {projects:'选择项目',about:'关于我',product:'产品',tool:'工具',notes:'产品笔记',contact:'联系我'}
+const names = {projects:'全部项目',about:'个人桌面',product:'产品',tool:'工具',notes:'公众号文章',contact:'联系我'}
 const pane = $('#pane')
-let page = '',current = 0
+let page = ''
 const num = n => String(n+1).padStart(2,'0')
-function selectDecision(route) {
-  const id = route.dataset.demo
-  $$('.route').forEach(row => row.setAttribute('aria-pressed',row===route))
-  $('.insight p').textContent = decisions[id]
-  const link = $('.insight a')
-  link.href = '#tool/'+id
-  link.innerHTML = '查看'+projects.tool.find(item=>item[0]===id)[1]+icon('right')
-}
-$$('.route').forEach(button => button.onclick = ()=>selectDecision(button))
-selectDecision($('.route[aria-pressed=true]'))
 
 function buildPicker() {
   const list = $('.project-list')
@@ -78,58 +50,40 @@ function buildPicker() {
     </a></li>`).join('')
 }
 
-function makeDeck() {
-  $('#cards').innerHTML = projects[page].map(([slug,name,type,body,scope],i)=>`
-    <article class="card">
-      <a class="cover" href="../work/${slug}/" aria-label="体验${name}"><img src="../assets/previews/${slug}.jpg" width="1460" height="920" alt="${name}界面"></a>
-      <div class="card-copy"><small>${page} · ${num(i)} / ${type}</small>
-        <h1>${name}</h1><p>${body}</p><p class="scope">${scope}</p>
-        <a class="sub" href="../work/${slug}/">在线体验 ${icon('external')}</a>
-      </div>
-      <button type="button" class="pick" tabindex="-1" aria-label="切换到${name}"></button>
-    </article>`).join('')
-  $('.pagination').innerHTML = projects[page].map(([slug,name])=>`<a href="#${page}/${slug}">${name}</a>`).join('')
+function showGroup(slug) {
+  $('#group-title').textContent=names[page]
+  $('#work-list').innerHTML=projects[page].map(([id,name,type,body,scope])=>
+    `<a class="work-row" href="../work/${id}/"${id===slug?' aria-current="true"':''}>
+      <div><strong>${name}</strong><span>${type}</span>${icon('external')}</div>
+      <p>${body}</p><small>${scope}</small>
+    </a>`).join('')
 }
-function showCard(id) {
-  const items = projects[page]
-  current = Math.max(0,items.findIndex(item=>item[0]===id))
-  $$('.card').forEach((c,i)=>{
-    const offset = i-current
-    c.style.setProperty('--offset',offset)
-    c.style.setProperty('--step',Math.abs(offset))
-    c.querySelector('.cover').inert = !!offset
-    c.querySelector('.card-copy').inert = !!offset
-    c.querySelector('.pick').hidden = !offset
-    c.querySelector('.pick').onclick = ()=>{location.hash=page+'/'+items[i][0]}
-    c.classList.toggle('active',!offset)
-  })
-  $$('.pagination a').forEach((a,i)=>a.setAttribute('aria-current',i===current?'true':'false'))
-  $('#selection').textContent = items[current][1]+'，第 '+(current+1)+' 项，共 '+items.length+' 项'
-}
-function moveCard(dir) {
-  const items = projects[page]
-  location.hash = page+'/'+items[(current+dir+items.length)%items.length][0]
-}
-$('.prev').onclick = ()=>moveCard(-1)
-$('.next').onclick = ()=>moveCard(1)
-let start
-$('#cards').addEventListener('touchstart',event=>{start=event.touches[0]},{passive:true})
-$('#cards').addEventListener('touchend',event=>{
-  if(!start)return
-  const end=event.changedTouches[0],dx=end.clientX-start.clientX
-  if(Math.abs(dx)>50 && Math.abs(dx)>1.5*Math.abs(end.clientY-start.clientY))moveCard(dx<0?1:-1)
-  start=null
-},{passive:true})
 
-$('#entries').innerHTML = notes.map(([slug,label,title],i)=>
-  `<a href="#notes/${slug}"><small>${num(i)} / ${label}</small>${title}</a>`).join('')
-function readNote(id) {
-  const [key,label,title,lead,detail,closing,slug]=notes.find(n=>n[0]===id)||notes[0]
-  $$('#entries a').forEach(link=>link.setAttribute('aria-current',link.hash==='#notes/'+key?'true':'false'))
-  $('#reading').innerHTML = `<small>Design notes / ${label}</small><h2>${title}</h2>
-  <p>${lead}</p><p>${detail}</p><p>${closing}</p>
-  <a class="sub" href="../work/${slug}/">体验${label} ${icon('external')}</a>`
+// Both the desktop and the article index use the same three local editions.
+const channelLink = `<a href="../wx/" class="sub">全部文章 ${icon('external')}</a>`
+for (const block of $$('.features')) {
+  const tag = block.closest('#about') ? 'h2' : 'h1'
+  block.innerHTML = `<header><${tag}>Ask Benny <span>公众号精选</span></${tag}>${channelLink}</header>
+    <ul>${articles.map(post=>`<li><a class="article-row" href="#notes/${post.id}">
+    <span>${post.kind}</span><strong>${post.title}</strong>${icon('right')}</a></li>`).join('')}</ul>`
 }
+
+function readArticle(slug) {
+  const post=articles.find(item=>item.id===slug)
+  const view=$('#reading')
+  $('#notes .features').hidden=!!post
+  view.hidden=!post
+  if (!post) { view.replaceChildren();return }
+  document.title=post.title+' · Ask Benny'
+  $('#path').textContent='~/articles/'+post.id
+  const next=articles[(articles.indexOf(post)+1)%articles.length]
+  view.innerHTML=`<header><a href="#notes" class="sub">${icon('left')} 公众号精选</a>${channelLink}</header>
+    <h1>${post.title}</h1>
+    <p class="byline">潘新宙　·　Ask Benny　·　${post.kind}</p>
+    <div class="prose">${post.body}</div>
+    <a class="next-post" href="#notes/${next.id}"><span>下一篇</span>${next.title}${icon('right')}</a>`
+}
+
 const input=$('#command')
 function help(show,message='输入命令并回车，或直接选择') {
   $('#help').setAttribute('aria-expanded',show)
@@ -142,6 +96,7 @@ document.addEventListener('pointerdown',e=>{if(!e.target.closest('footer'))help(
 $('#terminal').onsubmit = e=>{
   e.preventDefault()
   const cmd=input.value.toLowerCase().trim().replace(/^open\s+/,'')
+  if(cmd==='articles'){input.value='';input.blur();help(false);location.hash='notes';return}
   if(cmd==='portfolio'){input.value='';input.blur();help(false);location.hash='about';return}
   const target=$$('nav a, #commands a').find(a=>a.hash==='#'+cmd||a.getAttribute('aria-label')?.split(' ')[0]===cmd)
   if(target){input.value='';input.blur();help(false);location.hash=target.hash;return}
@@ -170,9 +125,6 @@ window.addEventListener('keydown', e=>{
     return
   }
   if(e.key==='/'){e.preventDefault();input.focus();help(true)}
-  if(projects[page]&&['ArrowLeft','ArrowRight'].includes(e.key)){
-    e.preventDefault();moveCard(e.key==='ArrowLeft'?-1:1)
-  }
 })
 function render(auto = false) {
   clearTimeout(bootTimer)
@@ -189,21 +141,18 @@ function render(auto = false) {
     bootTimer=setTimeout(finishBoot,5000)
     return
   }
-  $('#path').textContent='~/portfolio/'+page
+  $('#path').textContent='~/portfolio/'+(page==='notes'?'articles':page)
   input.placeholder='open '+(page==='about'?'portfolio':page)
   $$('nav a').forEach(a=>a.setAttribute('aria-current',a.hash==='#'+page?'page':'false'))
   $$('.page').forEach(el=>el.hidden=el.id!==(projects[page]?'deck':page))
   if(page==='projects')buildPicker()
-  if(projects[page]){
-    if(prev!==page)makeDeck()
-    showCard(slug)
-  }
-  if(page==='notes')readNote(slug)
+  if(projects[page])showGroup(slug)
+  if(page==='notes')readArticle(slug)
   pane.scrollTop=0
   if(auto)window.scrollTo(0,0)
-  if(!auto && prev!==page){
+  if(!auto && (prev!==page || page==='notes')){
     window.scrollTo(0,0)
-    if(!prev || document.activeElement===document.body)pane.focus({preventScroll:true})
+    if(!prev || document.activeElement===document.body || document.activeElement.closest('[hidden]'))pane.focus({preventScroll:true})
   }
 }
 window.addEventListener('hashchange',()=>render())

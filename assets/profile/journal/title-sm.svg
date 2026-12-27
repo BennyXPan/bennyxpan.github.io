@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="80" viewBox="0 0 400 80" role="img">
+<title>BennyPan OS · 个人桌面</title>
+<style>
+  text{font-family:Menlo,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei",monospace}
+  .sans{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+  .boot{opacity:0}
+  @media(prefers-reduced-motion:no-preference){
+    .boot{animation:leave .18s 4.8s backwards}
+    .desktop{animation:arrive .22s 4.96s backwards}
+    .line{animation:arrive .14s backwards}
+    @keyframes leave{from{opacity:1}to{opacity:0}}
+    @keyframes arrive{from{opacity:0}to{opacity:1}}
+  }
+</style>
+<rect x="0" y="0" width="400" height="758" rx="0" fill="#f0f4f7" stroke="none"/>
+<g class="boot"><rect x="0" y="0" width="400" height="758" rx="0" fill="#fbfcfd" stroke="none"/><rect x="0" y="0" width="400" height="41" rx="0" fill="#f4f7f9" stroke="none"/><path d="M0 41H400" fill="none" stroke="#d4dfe9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/><circle cx="16.0" cy="20" r="5" fill="#ff665f"/><circle cx="32.5" cy="20" r="5" fill="#fbb832"/><circle cx="49.0" cy="20" r="5" fill="#37bf59"/><text x="222.0" y="25" font-size="13" fill="#53657c" font-weight="400" class="" text-anchor="middle">BennyPan@studio — zsh — 100×30</text><g class="line" style="animation-delay:0ms"><text x="12" y="68" font-size="16" fill="#53657c" font-weight="600" class="" text-anchor="start">BennyPan OS v2.0.0 — Clear Light</text></g></g>
+<g class="desktop"><text x="14" y="26" font-size="18" fill="#192639" font-weight="500" class="" text-anchor="start">BennyPan OS</text><path d="M142 10v20" fill="none" stroke="#2bb881" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/><text x="393" y="25" font-size="13" fill="#53657c" font-weight="400" class="" text-anchor="end">ABOUT</text><rect x="61" y="43" width="332" height="657" rx="13" fill="#e5ebf2" stroke="none"/><rect x="61" y="39" width="332" height="657" rx="12" fill="#fff" stroke="#d4dfe9"/><rect x="62" y="40" width="330" height="39" rx="11" fill="#f8fafc" stroke="none"/><rect x="62" y="69" width="330" height="10" rx="0" fill="#f8fafc" stroke="none"/><path d="M61 79H393" fill="none" stroke="#d4dfe9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/><circle cx="77.0" cy="59.0" r="4" fill="#ff665f"/><circle cx="90.2" cy="59.0" r="4" fill="#fbb832"/><circle cx="103.4" cy="59.0" r="4" fill="#37bf59"/><text x="235.5" y="64.0" font-size="13" fill="#53657c" font-weight="400" class="" text-anchor="middle">~/portfolio/about</text><path d="M366 59.0h13" fill="none" stroke="#53657c" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/></g>
+</svg>

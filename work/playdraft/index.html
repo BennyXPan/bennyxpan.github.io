@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>游稿 Playdraft · 游戏创作体验</title><link rel="stylesheet" href="style.css"><script type="module" src="studio.js"></script></head>
+<body><header><div class="brand"><svg width="33" height="32" viewBox="0 0 32 32" aria-hidden="true"><path fill="#b8f354" d="M2 8h4V4h20v4h4v19h-6v-4H8v4H2z"/><path fill="#181b1e" d="M9 10h3v3h3v3h-3v3H9v-3H6v-3h3zm10 5h3v3h-3zm4-4h3v3h-3z"/></svg>游稿 <span>Playdraft</span></div><a href="../../projects.html">全部作品 ↗</a></header>
+<main><div class="top"><div><p class="tag">PLAYDRAFT　/　试玩工坊</p><h1>改一条规则，再玩一局。</h1></div><p>公开示例版使用五份已有游戏草稿。<br>修改会在浏览器里实时生效，无需连接模型。</p></div>
+<nav aria-label="选择游戏草稿" id="list"></nav>
+<section>
+<div class="game"><div class="bar"><strong id="name"></strong><span id="phase" aria-live="polite">待开始</span></div>
+<canvas width="1152" height="648" tabindex="0" aria-label="游戏试玩，按回车开始，按 P 暂停"></canvas>
+<div class="bottom"><button id="start" class="accent">开始试玩</button><button id="restart">重开</button><button id="audio" aria-pressed="false">音效关</button></div>
+<p id="how"></p></div>
+<aside><div class="bar"><b>创作草稿</b><span id="num"></span></div><div class="panel">
+<small>原始创意</small><p id="prompt"></p><hr><div class="bar"><b>改编规则</b><button id="reset">恢复默认</button></div>
+<label for="range"><span id="label"></span><output id="val"></output></label><input id="range" type="range" step="1">
+<p id="target"></p><button id="apply" class="accent">应用并试玩</button><button id="undo" disabled>撤销改编</button></div></aside>
+</section></main>
+</body></html>

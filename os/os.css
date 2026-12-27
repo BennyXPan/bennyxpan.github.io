@@ -31,10 +31,6 @@ small,.eyebrow,.divider,.ready,figcaption{text-transform:uppercase;letter-spacin
 .titlebar{position:relative;min-height:48px;display:grid;place-items:center;background:var(--bar);color:var(--sub);border-bottom:1px solid var(--line);font-size:13px;letter-spacing:.025em}
 .lights{position:absolute;left:21px;border-radius:50%;width:12px;height:12px;background:#fb685f;box-shadow:21px 0 #fcbd42,42px 0 #3fc567}
 .caret{height:1em;width:.42em;display:inline-block;vertical-align:-.12em;margin-left:.38em;background:#38af83}
-#boot{min-height:100vh;min-height:100svh;padding:18px;display:grid;place-items:center}
-#launch{display:block;width:min(100%,1060px,calc((100svh - 36px)*1.354));border-radius:16px;box-shadow:var(--shadow)}
-#launch img{display:block;width:100%;height:auto}
-#launch:hover{box-shadow:0 12px 40px #254d9225}
 #desktop{width:min(100%,1800px);margin:auto;display:flex;flex-direction:column;padding:0 var(--gap) max(14px,env(safe-area-inset-bottom));height:100vh;height:100dvh;min-height:630px}
 .top{display:flex;align-items:center;justify-content:space-between;min-height:clamp(54px,7.4vh,86px);padding:0 6px}
 .brand{font-size:clamp(19px,1.5vw,26px);letter-spacing:.04em}
@@ -49,14 +45,10 @@ nav a:hover i,nav a[aria-current=page] i{background:var(--tint);border-color:col
 nav a[aria-current=page]{color:var(--blue);font-weight:600}
 nav a[aria-current=page]:before{content:"";position:absolute;left:-1px;height:80%;width:3px;background:var(--blue);border-radius:4px}
 .window{min-width:0;flex:1;overflow:hidden;display:flex;flex-direction:column;border-radius:var(--round);border:1px solid var(--frame);background:var(--paper);box-shadow:var(--shadow)}
-#size{position:absolute;right:6px;top:1px;width:44px;height:44px;display:grid;place-items:center;border-radius:10px;font-size:15px}
-#size:hover,#help:hover{background:var(--tint);color:var(--blue)}
+#help:hover{background:var(--tint);color:var(--blue)}
 #pane{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;outline:none}
 #pane:focus-visible{box-shadow:inset 0 0 0 2px var(--blue)}
 .page{min-height:100%}
-.big .top,.big footer,.big nav{display:none}
-#desktop.big{padding:0}
-.big .window{border-radius:0}
 #about{display:grid;grid-template-columns:36% 64%}
 .bio,.approach{display:flex;flex-direction:column;justify-content:center;position:relative}
 .bio{border-right:1px solid var(--line);padding:clamp(36px,4vh,88px) 8% clamp(36px,4vh,88px) 12%}
@@ -172,7 +164,7 @@ footer{margin-top:14px;position:relative}
  #reading{padding:32px 6%}#contact{padding:6%}
 }
 @media(max-width:760px){
- #desktop,#desktop.big{width:100%;height:auto;min-height:100svh;padding:0 10px max(12px,env(safe-area-inset-bottom))}
+ #desktop{width:100%;height:auto;min-height:100svh;padding:0 10px max(12px,env(safe-area-inset-bottom))}
  .desk{flex-direction:column;gap:10px}.window{border-radius:14px;display:block}#pane{overflow:visible}
  .top{min-height:52px;padding:0 5px}.brand{font-size:18px}
  nav{justify-content:space-around;gap:0;position:sticky;top:0;background:var(--base);padding:5px 0;z-index:8}
@@ -191,7 +183,7 @@ footer{margin-top:14px;position:relative}
  .route>span:before{width:20%}.route>span:after{left:calc(120% - 7px);width:5px;height:5px}
  .route>span+span:before{left:-20%}.route>span+span:after{left:-8px}
  .insight{flex-direction:column;font-size:14px}
- #size,.ready{display:none}
+ .ready{display:none}
  #projects,#about,#contact,#notes{scroll-margin-top:175px}
  footer{margin-top:10px}#terminal{font-size:13px;gap:7px;padding:0 5px 0 13px}
  #command{font-size:16px}
@@ -211,8 +203,6 @@ footer{margin-top:14px;position:relative}
  #contact{padding:30px 6%}#contact>div:first-child{padding:0 0 15px}
  #contact h1{font-size:40px}#contact p{margin:12px 0 20px}.address a{gap:9px;font-size:15px}
  .address i:first-child{width:35px;height:35px;font-size:14px}
- #boot{padding:10px}
- #launch{width:min(100%,610px)}
 
 }
 @media(max-width:365px){
@@ -252,7 +242,6 @@ footer{margin-top:14px;position:relative}
 .project-label>svg{margin-left:auto;color:var(--sub);width:17px;height:17px}
 .project-link:hover,.project-link:focus-visible{border-color:var(--blue);box-shadow:0 7px 24px #1a4fbd17}
 .project-link:is(:hover,:focus-visible) :is(strong,svg){color:var(--blue)}
-.big .project-cover{height:min(25svh,245px)}
 @media(min-width:761px) and (max-width:960px){
   #projects{padding:18px;gap:18px}
   .project-label{padding:10px;gap:7px}
@@ -280,9 +269,36 @@ footer{margin-top:14px;position:relative}
   .project-label strong{font-size:14px}
   .project-label img{width:23px;height:23px}
 }
-@media(max-width:680px){
-  #launch{width:min(100%,470px,calc((100svh - 22px)*.543))}
+
+
+/* The picker sets the dimensions from the first frame. The log just covers it. */
+#pane{position:relative}
+#pane:has(#boot:not([hidden])){background:var(--bar)}
+#boot:not([hidden]) + #projects{visibility:hidden}
+#boot{
+  position:absolute;inset:0;overflow:auto;z-index:1;
+  color:var(--sub);background:var(--bar);
+  padding:clamp(16px,3.4vh,40px) clamp(14px,3vw,56px);
+  font:clamp(15px,min(1.42vw,2.35vh),22px)/1.68 var(--mono)
 }
-@media(max-width:680px) and (max-height:575px){
-  #launch{width:min(100%,375px)}
+#boot>*{display:block;animation:boot-line .14s ease-out var(--at,0ms) backwards}
+#boot strong{color:var(--ink)}
+#boot .prompt{font-weight:600;color:var(--blue)}
+#boot .command-line{margin-top:.75em}
+#boot b{display:inline-block;width:20em;font-weight:400}
+#boot b:before{content:"[ OK ] ";font-weight:600;color:var(--green);white-space:pre}
+#boot p.prompt{margin-top:.32em}
+#boot:not([hidden]){animation:boot-out .17s 3.65s ease-in forwards}
+@keyframes boot-line{from{opacity:0}to{opacity:1}}
+@keyframes boot-out{from{opacity:1}to{opacity:0}}
+@media(max-width:760px){
+  #boot{font-size:clamp(14px,3.7vw,17px);line-height:1.8;padding:18px 12px}
+  #boot b{width:53%}
+  #boot p:has(b){display:flex;font-size:clamp(12px,3.45vw,16px)}
+  #boot b:before{content:"[OK] "}
+  #boot .command-line{margin-top:.85em}
+}
+@media(max-width:365px){
+  #boot{padding:14px 9px;font-size:13px}
+  #boot b{width:50%}
 }

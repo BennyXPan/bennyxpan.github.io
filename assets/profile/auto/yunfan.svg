@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="176" viewBox="0 0 480 176" role="img">
+<title>云帆 Work · 办公助手</title>
+<style>
+  text{font-family:Menlo,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei",monospace;fill:#35445a}
+  .top{fill:#56677d;text-anchor:middle}
+  .ok{fill:#167458;font-weight:700}
+  .log{fill:#566579}
+  .strong{font-weight:600;fill:#263751}
+  .prompt{fill:#2d5dc7;font-weight:600}
+  .label{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#17263e;font-weight:650}
+  .boot{opacity:0}
+  @media(prefers-reduced-motion:no-preference){
+    .boot{animation:leave .17s 3.65s backwards}
+    .item{animation:arrive .2s 3.79s backwards}
+    .line{animation:arrive .14s backwards}
+    @keyframes leave{from{opacity:1}to{opacity:0}}
+    @keyframes arrive{from{opacity:0}to{opacity:1}}
+  }
+</style>
+<g transform="translate(0 0)"><path d="M1 0V514Q1 527 14 527H946Q959 527 959 514V0" fill="#fafbfc" stroke="#d1dae5" stroke-width="2"/></g><g class="boot"><g class="line" style="animation-delay:-200ms"><text x="40" y="38" font-size="21" class="strong">BennyPan OS v1.0.0 — Clear Light</text></g>
+<g class="line" style="animation-delay:125ms"><text x="40" y="72" font-size="20" class="log">[</text><text x="59" y="72" font-size="20" class="ok">OK</text><text x="92" y="72" font-size="20" class="log">]</text><text x="117" y="72" font-size="20" class="log">挂载 /research</text></g>
+<g class="line" style="animation-delay:285ms"><text x="40" y="102" font-size="20" class="log">[</text><text x="59" y="102" font-size="20" class="ok">OK</text><text x="92" y="102" font-size="20" class="log">]</text><text x="117" y="102" font-size="20" class="log">挂载 /design</text></g>
+<g class="line" style="animation-delay:445ms"><text x="40" y="132" font-size="20" class="log">[</text><text x="59" y="132" font-size="20" class="ok">OK</text><text x="92" y="132" font-size="20" class="log">]</text><text x="117" y="132" font-size="20" class="log">挂载 /prototype</text></g>
+<g class="line" style="animation-delay:605ms"><text x="40" y="162" font-size="20" class="log">[</text><text x="59" y="162" font-size="20" class="ok">OK</text><text x="92" y="162" font-size="20" class="log">]</text><text x="117" y="162" font-size="20" class="log">载入产品</text></g></g>
+<g class="item"><rect x="21" y="17" width="450" height="150" rx="13" fill="#ffffff" stroke="#d6dfeb" stroke-width="1.4"/><rect x="22" y="18" width="448" height="148" rx="12" fill="#eaf3ff" opacity=".35"/><svg xmlns="http://www.w3.org/2000/svg" x="37" y="47" width="84" height="84" viewBox="0 0 36 36">
+  <defs><linearGradient id="cover" x2="0" y2="1"><stop stop-color="#7cc7ff"/><stop offset="1" stop-color="#2373ce"/></linearGradient></defs>
+  <path fill="#2373ce" d="M2 9q0-3 3-3h9l4 4h13q3 0 3 3v14q0 3-3 3H5q-3 0-3-3Z"/>
+  <rect x="2" y="11" width="32" height="19" rx="3" fill="url(#cover)"/>
+  <path d="M11 21 17 16 11 11 M20 21 H26" transform="translate(1.8 5.4) scale(.9)" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg><text x="139" y="82" font-size="26" class="label">云帆 Work</text><text x="139" y="119" font-size="20" class="log">查询单据和审批进度</text><path d="M0 14 14 0M2 0H14V12" fill="none" stroke="#49699d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(437 38)"/></g>
+</svg>

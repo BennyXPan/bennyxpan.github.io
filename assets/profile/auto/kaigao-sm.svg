@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="162" viewBox="0 0 192 162" role="img">
+<title>开稿 · 原型决策</title>
+<style>
+  text{font-family:Menlo,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei",monospace;fill:#35445a}
+  .top{fill:#56677d;text-anchor:middle}
+  .ok{fill:#167458;font-weight:700}
+  .log{fill:#566579}
+  .strong{font-weight:600;fill:#263751}
+  .prompt{fill:#2d5dc7;font-weight:600}
+  .label{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#17263e;font-weight:650}
+  .boot{opacity:0}
+  @media(prefers-reduced-motion:no-preference){
+    .boot{animation:leave .17s 3.65s backwards}
+    .item{animation:arrive .2s 3.79s backwards}
+    .line{animation:arrive .14s backwards}
+    @keyframes leave{from{opacity:1}to{opacity:0}}
+    @keyframes arrive{from{opacity:0}to{opacity:1}}
+  }
+</style>
+<g transform="translate(-192 -324)"><path d="M1 0V472Q1 485 14 485H370Q383 485 383 472V0" fill="#fafbfc" stroke="#d1dae5" stroke-width="2"/></g><g class="boot"><g class="line" style="animation-delay:2000ms"><text x="6.0" y="35" font-size="15" class="strong">e</text></g>
+<g class="line" style="animation-delay:2023ms"><text x="15.2" y="35" font-size="15" class="strong">c</text></g>
+<g class="line" style="animation-delay:2046ms"><text x="24.4" y="35" font-size="15" class="strong">h</text></g>
+<g class="line" style="animation-delay:2069ms"><text x="33.6" y="35" font-size="15" class="strong">o</text></g>
+<g class="line" style="animation-delay:2115ms"><text x="52.0" y="35" font-size="15" class="strong">$</text></g>
+<g class="line" style="animation-delay:2138ms"><text x="61.2" y="35" font-size="15" class="strong">F</text></g>
+<g class="line" style="animation-delay:2161ms"><text x="70.4" y="35" font-size="15" class="strong">O</text></g>
+<g class="line" style="animation-delay:2184ms"><text x="79.6" y="35" font-size="15" class="strong">C</text></g>
+<g class="line" style="animation-delay:2207ms"><text x="88.8" y="35" font-size="15" class="strong">U</text></g>
+<g class="line" style="animation-delay:2230ms"><text x="98.0" y="35" font-size="15" class="strong">S</text></g>
+<g class="line" style="animation-delay:2330ms"><text x="4" y="69" font-size="16" class="log">× 人机交互</text></g>
+<g class="line" style="animation-delay:2710ms"><text x="6.0" y="112" font-size="15" class="strong">l</text></g>
+<g class="line" style="animation-delay:2733ms"><text x="15.2" y="112" font-size="15" class="strong">s</text></g>
+<g class="line" style="animation-delay:2779ms"><text x="33.6" y="112" font-size="15" class="strong">~</text></g>
+<g class="line" style="animation-delay:2802ms"><text x="42.8" y="112" font-size="15" class="strong">/</text></g>
+<g class="line" style="animation-delay:2825ms"><text x="52.0" y="112" font-size="15" class="strong">p</text></g>
+<g class="line" style="animation-delay:2848ms"><text x="61.2" y="112" font-size="15" class="strong">r</text></g>
+<g class="line" style="animation-delay:2871ms"><text x="70.4" y="112" font-size="15" class="strong">o</text></g>
+<g class="line" style="animation-delay:2894ms"><text x="79.6" y="112" font-size="15" class="strong">j</text></g>
+<g class="line" style="animation-delay:2917ms"><text x="88.8" y="112" font-size="15" class="strong">e</text></g>
+<g class="line" style="animation-delay:2940ms"><text x="98.0" y="112" font-size="15" class="strong">c</text></g>
+<g class="line" style="animation-delay:2963ms"><text x="107.2" y="112" font-size="15" class="strong">t</text></g>
+<g class="line" style="animation-delay:2986ms"><text x="116.4" y="112" font-size="15" class="strong">s</text></g></g>
+<g class="item"><rect x="6" y="6" width="175" height="146" rx="13" fill="#ffffff" stroke="#d6dfeb" stroke-width="1.4"/><rect x="7" y="7" width="173" height="144" rx="12" fill="#ffebf2" opacity=".35"/><svg xmlns="http://www.w3.org/2000/svg" x="15" y="17" width="56" height="56" viewBox="0 0 36 36">
+  <defs><linearGradient id="cover" x2="0" y2="1"><stop stop-color="#ff9eae"/><stop offset="1" stop-color="#cc426e"/></linearGradient></defs>
+  <path fill="#cc426e" d="M2 9q0-3 3-3h9l4 4h13q3 0 3 3v14q0 3-3 3H5q-3 0-3-3Z"/>
+  <rect x="2" y="11" width="32" height="19" rx="3" fill="url(#cover)"/>
+  <path d="M11 13 H25 M11 17 H22 M11 21 H17" transform="translate(1.8 5.4) scale(.9)" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg><text x="20" y="100" font-size="18" class="label">开稿</text><text x="20" y="129" font-size="15" class="log">原型决策</text><path d="M0 14 14 0M2 0H14V12" fill="none" stroke="#49699d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(147 27)"/></g>
+</svg>

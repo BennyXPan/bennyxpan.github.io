@@ -9,8 +9,6 @@ const symbols = {
   pen:'M12 4H5q-2 0-2 2v13q0 2 2 2h13q2 0 2-2v-7M17 3l4 4-10 10-5 1 1-5Z M15 5l4 4',
   mail:'M3 5h18v14H3ZM3 6l9 7 9-7',
   external:'M5 19 19 5M6 5h13v13',
-  expand:'M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6',
-  shrink:'M4 10h6V4m4 0v6h6M4 14h6v6m4 0v-6h6',
   target:'M21 11a9 9 0 1 1-8-8M17 11a5 5 0 1 1-4-4m-1 5 9-9m-4 4V3m0 4h4',
   message:'M4 4h16q1 0 1 2v10q0 2-2 2H9l-6 4V6q0-2 1-2ZM8 9h8m-8 4h5',
   list:'M10 6h11m-11 6h11m-11 6h11M3 5l1 1 2-3m-3 9 1 1 2-3m-3 9 1 1 2-3',
@@ -147,25 +145,24 @@ $('#terminal').onsubmit = e=>{
   help(true, (!cmd||cmd==='help')?'选择要打开的页面':'没有这个命令，请从下面选择')
   input.select()
 }
-function resizeWindow(big){
-  $('#desktop').classList.toggle('big',big)
-  const b=$('#size')
-  b.title = big?'还原窗口':'放大窗口'
-  b.setAttribute('aria-label',b.title)
-  b.innerHTML=icon(big?'shrink':'expand')
+const boot = $('#boot')
+let bootTimer
+function finishBoot() {
+  if (page) return
+  history.replaceState(history.state,'','#projects')
+  render(true)
 }
-$('#size').onclick=()=>resizeWindow(!$('#desktop').classList.contains('big'))
 window.addEventListener('keydown', e=>{
   if(e.ctrlKey||e.altKey||e.metaKey||e.isComposing)return
   if(e.key==='Escape'){
     if(!$('#commands').hidden){help(false);$('#help').focus()}
     else if(document.activeElement===input)input.blur()
-    else resizeWindow(false)
+    else if(!page)finishBoot()
     return
   }
   if(e.target===input)return
   if(!page){
-    if(e.key==='Enter'&&!e.target.closest('a,button')){e.preventDefault();location.hash='projects'}
+    if(e.key==='Enter'&&!e.target.closest('a,button')){e.preventDefault();finishBoot()}
     return
   }
   if(e.key==='/'){e.preventDefault();input.focus();help(true)}
@@ -173,15 +170,28 @@ window.addEventListener('keydown', e=>{
     e.preventDefault();moveCard(e.key==='ArrowLeft'?-1:1)
   }
 })
-function render() {
+function render(auto = false) {
+  clearTimeout(bootTimer)
   const [key,slug]=location.hash.slice(1).split('/')
   const prev=page
   page=Object.hasOwn(names,key)?key:''
-  $('#boot').hidden=!!page
-  $('#desktop').hidden=!page
+  boot.hidden=!!page
+  $('#desktop').hidden=false
   document.title=page?names[page]+' · BennyPan OS':'BennyPan OS · 潘新宙'
   help(false)
-  if(!page){resizeWindow(false);window.scrollTo(0,0);return}
+  if(!page){
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches){finishBoot();return}
+    buildPicker()
+    $$('.page').forEach(el=>el.hidden=el.id!=='projects')
+    $$('nav a').forEach(a=>a.removeAttribute('aria-current'))
+    $('#path').textContent='BennyPan@studio — zsh'
+    input.placeholder='ls ~/projects'
+    pane.scrollTop=0
+    boot.scrollTop=0
+    window.scrollTo(0,0)
+    bootTimer=setTimeout(finishBoot,3820)
+    return
+  }
   $('#path').textContent='~/portfolio/'+page
   input.placeholder='open '+page
   $$('nav a').forEach(a=>a.setAttribute('aria-current',a.hash==='#'+page?'page':'false'))
@@ -193,12 +203,10 @@ function render() {
   }
   if(page==='notes')readNote(slug)
   pane.scrollTop=0
-  if(prev!==page){
+  if(!auto && prev!==page){
     window.scrollTo(0,0)
     if(!prev || document.activeElement===document.body)pane.focus({preventScroll:true})
   }
 }
-const mobile=matchMedia('(max-width:760px)')
-mobile.addEventListener('change',event=>{if(event.matches)resizeWindow(false)})
-window.addEventListener('hashchange',render)
+window.addEventListener('hashchange',()=>render())
 render()

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="82" viewBox="0 582 1000 82" role="img">
+<title>BennyPan OS · 交互版桌面</title>
+<style>
+  text{font-family:Menlo,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei",monospace}
+  .sans{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+  .pen{font-family:"Bradley Hand","Segoe Print","Comic Sans MS",cursive;font-style:italic}
+  .boot{opacity:0}
+  @media(prefers-reduced-motion:no-preference){
+    .boot{animation:leave .18s 4.8s backwards}
+    .desktop{animation:arrive .22s 4.96s backwards}
+    .line{animation:arrive .14s backwards}
+    @keyframes leave{from{opacity:1}to{opacity:0}}
+    @keyframes arrive{from{opacity:0}to{opacity:1}}
+  }
+</style>
+<rect x="0" y="0" width="1000" height="664" rx="0" fill="#f0f4f7" stroke="none"/>
+<g class="boot"><rect x="0" y="0" width="1000" height="664" rx="0" fill="#fbfcfd" stroke="none"/><g class="line" style="animation-delay:3400ms"><text x="42" y="611" font-size="18" fill="#2c60d6" font-weight="600" class="" text-anchor="start" textLength="205.20000000000002" lengthAdjust="spacingAndGlyphs">BennyPan@studio ~ %</text><text x="258.0" y="611" font-size="18" fill="#192639" font-weight="400" class="" text-anchor="start" textLength="172.8" lengthAdjust="spacingAndGlyphs">open BennyPan.os</text></g><g class="line" style="animation-delay:3600ms"><text x="500.0" y="643" font-size="14" fill="#53657c" font-weight="400" class="" text-anchor="middle">Opening BennyPan OS</text><g transform="translate(589.0 630) scale(0.6667)"><path d="M12 3v17m-7-7 7 7 7-7" fill="none" stroke="#2c60d6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/></g></g></g>
+<g class="desktop"><rect x="151" y="51" width="836" height="530" rx="13" fill="#e5ebf2" stroke="none"/><rect x="151" y="47" width="836" height="530" rx="12" fill="#fff" stroke="#d4dfe9"/><rect x="152" y="48" width="834" height="40" rx="11" fill="#f8fafc" stroke="none"/><rect x="152" y="78" width="834" height="10" rx="0" fill="#f8fafc" stroke="none"/><path d="M151 88H987" fill="none" stroke="#d4dfe9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/><path d="M10 47V577" fill="none" stroke="#c4d1df" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 3"/><rect x="9" y="605" width="982" height="45" rx="9" fill="#f8fafc" stroke="#d4dfe9"/><text x="24" y="633" font-size="16" fill="#168362" font-weight="500" class="" text-anchor="start">bp@studio</text><text x="122" y="633" font-size="16" fill="#192639" font-weight="400" class="" text-anchor="start">~ % open portfolio</text><text x="967" y="633" font-size="14" fill="#168362" font-weight="500" class="" text-anchor="end">SYSTEM READY</text><circle cx="845" cy="628" r="5" fill="#34bc86"/></g>
+</svg>

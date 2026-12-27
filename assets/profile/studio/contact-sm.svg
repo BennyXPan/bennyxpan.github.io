@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="46" viewBox="0 387 60 46" role="img">
+<title>联系方式</title>
+<style>
+  text{font-family:Menlo,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei",monospace}
+  .sans{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+  .pen{font-family:"Bradley Hand","Segoe Print","Comic Sans MS",cursive;font-style:italic}
+  .boot{opacity:0}
+  @media(prefers-reduced-motion:no-preference){
+    .boot{animation:leave .18s 4.8s backwards}
+    .desktop{animation:arrive .22s 4.96s backwards}
+    .line{animation:arrive .14s backwards}
+    @keyframes leave{from{opacity:1}to{opacity:0}}
+    @keyframes arrive{from{opacity:0}to{opacity:1}}
+  }
+</style>
+<rect x="0" y="0" width="400" height="758" rx="0" fill="#f0f4f7" stroke="none"/>
+<g class="boot"><rect x="0" y="0" width="400" height="758" rx="0" fill="#fbfcfd" stroke="none"/><g class="line" style="animation-delay:1770ms"><text x="12" y="409" font-size="16" fill="#192639" font-weight="400" class="" text-anchor="start">潘新宙 · AI Product Manager</text></g></g>
+<g class="desktop"><rect x="61" y="43" width="332" height="658" rx="13" fill="#e5ebf2" stroke="none"/><rect x="61" y="39" width="332" height="658" rx="12" fill="#fff" stroke="#d4dfe9"/><rect x="62" y="40" width="330" height="36" rx="11" fill="#f8fafc" stroke="none"/><rect x="62" y="66" width="330" height="10" rx="0" fill="#f8fafc" stroke="none"/><path d="M61 76H393" fill="none" stroke="#d4dfe9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/><path d="M10 39V430" fill="none" stroke="#c4d1df" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 3"/><g transform="translate(21 397) scale(1.0000)"><path d="M3 5h18v14H3ZM3 6l9 7 9-7" fill="none" stroke="#192639" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/></g><path d="M79 323H375" fill="none" stroke="#d4dfe9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/><rect x="79" y="333" width="168" height="48" rx="8" fill="#2c60d6" stroke="none"/><text x="94" y="364" font-size="18" fill="#fff" font-weight="600" class="sans" text-anchor="start">查看全部项目</text><g transform="translate(213 345) scale(0.9583)"><path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/></g><text x="79" y="415" font-size="16" fill="#2c60d6" font-weight="500" class="" text-anchor="start">Ask Benny</text><g transform="translate(169 399) scale(0.7917)"><path d="M5 19 19 5M6 5h13v13" fill="none" stroke="#2c60d6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/></g><text x="296" y="415" font-size="16" fill="#2c60d6" font-weight="600" class="sans" text-anchor="middle">查看开稿</text><g transform="translate(338 399) scale(0.8333)"><path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="#2c60d6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/></g></g>
+</svg>

@@ -6,11 +6,36 @@
   <meta name="description" content="潘新宙 BennyPan 的项目作品。打开六个可交互的 AI 产品与设计工具，阅读关于产品取舍的笔记。">
   <title>BennyPan OS · 潘新宙</title>
   <link rel="icon" href="computer.svg">
-  <link rel="stylesheet" href="os.css?v=lines">
-  <script defer src="os.js?v=lines"></script>
+  <link rel="stylesheet" href="os.css?v=studio2">
+  <script defer src="os.js?v=studio2"></script>
 </head>
 <body>
   <noscript><p><a href="../projects.html">浏览六个项目</a></p></noscript>
+  <section id="boot" aria-label="BennyPan OS 启动终端" hidden>
+    <div class="titlebar"><i class="lights"></i>BennyPan@studio — zsh — 100×30</div>
+    <div class="log">
+      <strong>BennyPan OS v2.0.0 — Clear Light</strong>
+      <p style="--at:120ms">加载作品集 portfolio.app</p>
+      <p style="--at:270ms">挂载 /research （用户研究）</p>
+      <p style="--at:420ms">挂载 /design （交互设计）</p>
+      <p style="--at:570ms">挂载 /prototype （原型验证）</p>
+      <p style="--at:720ms">载入产品　云帆 · 拾忆 · 游稿</p>
+      <p style="--at:870ms">载入工具　定稿 · 开稿 · 商品图翻译</p>
+      <p style="--at:1020ms">连接公众号 Ask Benny</p>
+      <p style="--at:1170ms">启动 BennyPan OS</p>
+      <div class="prompt" style="--at:1350ms">login: BennyPan</div>
+      <div style="--at:1560ms"><span class="prompt">BennyPan@studio ~ %</span> whoami</div>
+      <div style="--at:1770ms">潘新宙 · AI Product Manager</div>
+      <div class="command-line" style="--at:2020ms"><span class="prompt">BennyPan@studio ~ %</span> cat about.md</div>
+      <div style="--at:2240ms">我从 UI 设计转向 AI 产品。</div>
+      <div style="--at:2430ms">现在，我用原型和团队一起验证想法。</div>
+      <div style="--at:2620ms">暨南大学 · 视觉传达设计</div>
+      <div class="command-line" style="--at:2870ms"><span class="prompt">BennyPan@studio ~ %</span> echo <span class="focus-text">"AI 智能体 × 创作工具 × 人机交互"</span></div>
+      <div style="--at:3100ms"><mark>AI 智能体 × 创作工具 × 人机交互</mark></div>
+      <div class="command-line" style="--at:3400ms"><span class="prompt">BennyPan@studio ~ %</span> open BennyPan.os</div>
+    </div>
+    <button id="launch" type="button" aria-label="跳过启动，直接查看个人桌面">Press Enter to Launch <i data-icon="down"></i></button>
+  </section>
   <div id="desktop" hidden>
     <header class="top">
       <a href="#boot" class="brand" aria-label="返回启动终端">BennyPan OS<i class="caret"></i></a>
@@ -18,7 +43,7 @@
     </header>
     <div class="desk">
       <nav aria-label="作品导航">
-        <a href="#projects" aria-label="全部项目 Projects"><i data-icon="grid"></i>Projects</a>
+        <a href="#about" aria-label="个人介绍 About"><i data-icon="user"></i>About</a>
         <a href="#product" aria-label="产品 Product"><i data-icon="folder"></i>Product</a>
         <a href="#tool" aria-label="工具 Tool"><i data-icon="tools"></i>Tool</a>
         <a href="#notes" aria-label="笔记 Notes"><i data-icon="pen"></i>Notes</a>
@@ -27,37 +52,23 @@
       <main class="window" aria-label="个人作品集">
         <div class="titlebar"><i class="lights" aria-hidden="true"></i><span id="path" aria-live="polite"></span></div>
         <div id="pane" tabindex="-1">
-          <section id="boot" aria-label="BennyPan OS 启动终端" hidden>
-            <strong>BennyPan OS v1.0.0 — Clear Light</strong>
-            <p style="--at:125ms"><b>挂载 /research</b>用户研究</p>
-            <p style="--at:285ms"><b>挂载 /design</b>交互设计</p>
-            <p style="--at:445ms"><b>挂载 /prototype</b>原型验证</p>
-            <p style="--at:605ms"><b>载入产品</b>云帆、拾忆、游稿</p>
-            <p style="--at:765ms"><b>载入工具</b>开稿、定稿、商品图翻译</p>
-            <p style="--at:925ms"><b>载入公众号</b>Ask Benny</p>
-            <p style="--at:1110ms" class="prompt">login: BennyPan</p>
-            <p style="--at:1340ms"><span class="prompt">BennyPan@studio ~ %</span> whoami</p>
-            <strong style="--at:1650ms">潘新宙 · AI Product Manager</strong>
-            <p style="--at:1970ms" class="command-line"><span class="prompt">BennyPan@studio ~ %</span> echo $FOCUS</p>
-            <p style="--at:2330ms">AI 智能体 × 创作工具 × 人机交互</p>
-            <p style="--at:2680ms" class="command-line"><span class="prompt">BennyPan@studio ~ %</span> ls ~/projects</p>
-          </section>
           <section id="projects" class="page" aria-labelledby="projects-title" hidden>
             <h1 id="projects-title" aria-label="项目列表"><span class="prompt">BennyPan@studio ~ %</span> ls ~/projects</h1>
             <ol class="project-list" role="list"></ol>
           </section>
           <section id="about" class="page" hidden aria-labelledby="name">
             <div class="bio">
-              <figure><img alt="" src="computer.svg" width="120" height="106"><figcaption>BP · AI PM</figcaption></figure>
+              <figure><img alt="潘新宙" src="bennypan.jpg" width="192" height="192"><figcaption>BP · AI PM</figcaption></figure>
               <div class="eyebrow">Hello, I'm BennyPan</div>
               <h1 id="name">潘新宙</h1>
               <p class="role">AI Product Manager</p>
-              <h2>把产品里的分歧，<br>做成可以试的原型。</h2>
-              <p class="experience">暨南大学 · 视觉传达设计</p>
-              <div class="bio-links"><a class="primary" href="#product">查看产品 <i data-icon="right"></i></a><a class="sub" href="../wx/">Ask Benny <i data-icon="external"></i></a></div>
+              <h2>让团队亲手试一遍，<br>再决定产品怎么做。</h2>
+              <p class="experience"><i data-icon="tick"></i>暨南大学 · 视觉传达设计</p>
+              <p class="signature" lang="en">Now is the only reality.</p>
+              <div class="bio-links"><a class="primary" href="#projects">查看全部项目 <i data-icon="right"></i></a><a class="sub" href="../wx/">Ask Benny <i data-icon="external"></i></a></div>
             </div>
             <div class="approach">
-              <h2 class="divider" lang="en">Product decisions</h2>
+              <h2 class="divider" lang="en">Product decision system</h2>
               <div class="flow">
                 <div class="center"><i data-icon="target"></i><strong>原型验证</strong><small>Try &amp; compare</small></div>
                 <button class="route" data-demo="draftline" aria-pressed="false">
@@ -106,13 +117,13 @@
     <footer>
       <form id="terminal" autocomplete="off">
         <label for="command">bp@studio <span>~ %</span></label>
-        <input id="command" placeholder="open projects" aria-label="输入导航命令，例如 open notes" autocapitalize="off" spellcheck="false" enterkeyhint="go" maxlength="50">
+        <input id="command" placeholder="open portfolio" aria-label="输入导航命令，例如 open notes" autocapitalize="off" spellcheck="false" enterkeyhint="go" maxlength="50">
         <button id="help" type="button" aria-label="查看快捷命令" aria-expanded="false" aria-controls="commands" title="快捷命令"><i data-icon="terminal"></i></button>
         <span class="ready">System ready</span>
       </form>
       <aside id="commands" hidden aria-label="快捷命令">
         <p id="hint" aria-live="polite"></p>
-        <a href="#projects">projects</a><a href="#product">product</a><a href="#tool">tool</a><a href="#notes">notes</a><a href="#contact">contact</a><a href="#boot">boot</a>
+        <a href="#about">about</a><a href="#projects">projects</a><a href="#product">product</a><a href="#tool">tool</a><a href="#notes">notes</a><a href="#contact">contact</a><a href="#boot">boot</a>
       </aside>
     </footer>
   </div>

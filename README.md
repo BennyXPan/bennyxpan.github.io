@@ -24,6 +24,8 @@
 
 ## BennyPan OS
 
-[启动终端](https://bennyxpan.github.io/os/)播放完毕会在原窗口自动切换到[项目选择页](https://bennyxpan.github.io/os/#projects)，也可按 Enter 跳过动画。GitHub 主页和这里的终端都会原位切换为六行项目列表，点击任意一行即可打开对应项目。在产品或工具页，用左右方向键切换卡片，或按 `/` 输入 `open notes` 等导航命令。底栏只识别站内导航，不运行系统命令。
+[启动终端](https://bennyxpan.github.io/os/)逐行显示介绍，随后自动进入[个人桌面](https://bennyxpan.github.io/os/#about)。按 Enter 可提前进入。桌面的「查看全部项目」打开[六个项目的直达列表](https://bennyxpan.github.io/os/#projects)。在产品或工具页，用左右方向键切换案例，或按 `/` 输入 `open notes` 等导航命令。底栏只识别站内导航。
+
+GitHub 个人主页通过带有原生链接的 SVG 显示同一段启动与桌面动画。在仓库根目录运行 `python3 tools/render-profile.py` 可重新生成图形，标准输出是个人主页仓库的 README。上线时先发布本站的资源，再更新个人主页。
 
 终端入口与侧栏布局参考 [HiWhaleW](https://hiwhalew.github.io/)。页面、图标和交互使用本站代码实现，项目演示与个人网站共用。

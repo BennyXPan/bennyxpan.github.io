@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="63" viewBox="0 324 60 63" role="img">
+<title>产品笔记</title>
+<style>
+  text{font-family:Menlo,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei",monospace}
+  .sans{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+  .pen{font-family:"Bradley Hand","Segoe Print","Comic Sans MS",cursive;font-style:italic}
+  .boot{opacity:0}
+  @media(prefers-reduced-motion:no-preference){
+    .boot{animation:leave .18s 4.8s backwards}
+    .desktop{animation:arrive .22s 4.96s backwards}
+    .line{animation:arrive .14s backwards}
+    @keyframes leave{from{opacity:1}to{opacity:0}}
+    @keyframes arrive{from{opacity:0}to{opacity:1}}
+  }
+</style>
+<rect x="0" y="0" width="400" height="758" rx="0" fill="#f0f4f7" stroke="none"/>
+<g class="boot"><rect x="0" y="0" width="400" height="758" rx="0" fill="#fbfcfd" stroke="none"/><g class="line" style="animation-delay:1350ms"><text x="12" y="345" font-size="16" fill="#2c60d6" font-weight="600" class="" text-anchor="start" textLength="144.0" lengthAdjust="spacingAndGlyphs">login: BennyPan</text></g><g class="line" style="animation-delay:1560ms"><text x="12" y="377" font-size="16" fill="#2c60d6" font-weight="600" class="" text-anchor="start" textLength="182.4" lengthAdjust="spacingAndGlyphs">BennyPan@studio ~ %</text><text x="204.0" y="377" font-size="16" fill="#192639" font-weight="400" class="" text-anchor="start" textLength="57.599999999999994" lengthAdjust="spacingAndGlyphs">whoami</text></g></g>
+<g class="desktop"><rect x="61" y="43" width="332" height="658" rx="13" fill="#e5ebf2" stroke="none"/><rect x="61" y="39" width="332" height="658" rx="12" fill="#fff" stroke="#d4dfe9"/><rect x="62" y="40" width="330" height="36" rx="11" fill="#f8fafc" stroke="none"/><rect x="62" y="66" width="330" height="10" rx="0" fill="#f8fafc" stroke="none"/><path d="M61 76H393" fill="none" stroke="#d4dfe9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/><path d="M10 39V430" fill="none" stroke="#c4d1df" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 3"/><g transform="translate(21 337) scale(1.0000)"><path d="M12 4H5q-2 0-2 2v13q0 2 2 2h13q2 0 2-2v-7M17 3l4 4-10 10-5 1 1-5Z M15 5l4 4" fill="none" stroke="#192639" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/></g><path d="M79 323H375" fill="none" stroke="#d4dfe9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/><rect x="79" y="333" width="168" height="48" rx="8" fill="#2c60d6" stroke="none"/><text x="94" y="364" font-size="18" fill="#fff" font-weight="600" class="sans" text-anchor="start">查看全部项目</text><g transform="translate(213 345) scale(0.9583)"><path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/></g></g>
+</svg>

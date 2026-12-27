@@ -2,7 +2,7 @@
 const $ = s => document.querySelector(s)
 const $$ = s => [...document.querySelectorAll(s)]
 const symbols = {
-  grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
+  down:'M12 3v17m-7-7 7 7 7-7',
   user:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M16 10a4 4 0 1 1-8 0 4 4 0 1 1 8 0M5 19q7-9 14 0',
   folder:'M3 19 2 5h7l3 3h8v3M3 19l3-8h16l-3 8Z',
   tools:'M10 7a6 6 0 0 0 7 7l5-5-1 5-4 4-5-1-5 5a3 3 0 0 1-4-4l5-5-1-5 4-4 5-1Z',
@@ -15,6 +15,7 @@ const symbols = {
   people:'M15 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M3 20q0-6 8-6t8 6M18 5q5 3 0 6m1 3q3 1 3 5',
   split:'M4 12h4c4 0 3-6 7-6h5m-4-4 4 4-4 4M8 12c4 0 3 6 7 6h5m-4-4 4 4-4 4',
   image:'M3 4h18v16H3zM3 17l5-5 4 4 4-5 5 5M11 9a1 1 0 1 1-2 0 1 1 0 1 1 2 0',
+  tick:'M4 12l5 5L20 6',
   check:'M9 3H5v18h14V3h-4M9 2h6v4H9ZM8 13l3 3 5-6',
   right:'M4 12h16m-7-7 7 7-7 7', left:'M20 12H4m7-7-7 7 7 7',
   code:'M7 6l-6 6 6 6m10-12 6 6-6 6M14 3l-4 18',terminal:'M4 6l6 6-6 6m9 0h7'
@@ -36,7 +37,7 @@ const projects = {
 }
 const decisions = {
   draftline:'「支持导出」还缺哪些验收条件？',
-  kaigao:'医生约满时，优先换医生还是换时间？',
+  kaigao:'用同一份排班，比较两种预约流程。',
   localize:'商品图多了一个零，在哪一步能发现？'
 }
 const notes = [
@@ -141,6 +142,7 @@ document.addEventListener('pointerdown',e=>{if(!e.target.closest('footer'))help(
 $('#terminal').onsubmit = e=>{
   e.preventDefault()
   const cmd=input.value.toLowerCase().trim().replace(/^open\s+/,'')
+  if(cmd==='portfolio'){input.value='';input.blur();help(false);location.hash='about';return}
   const target=$$('nav a, #commands a').find(a=>a.hash==='#'+cmd||a.getAttribute('aria-label')?.split(' ')[0]===cmd)
   if(target){input.value='';input.blur();help(false);location.hash=target.hash;return}
   help(true, (!cmd||cmd==='help')?'选择要打开的页面':'没有这个命令，请从下面选择')
@@ -150,9 +152,10 @@ const boot = $('#boot')
 let bootTimer
 function finishBoot() {
   if (page) return
-  history.replaceState(history.state,'','#projects')
+  history.replaceState(history.state,'','#about')
   render(true)
 }
+$('#launch').addEventListener('click',finishBoot)
 window.addEventListener('keydown', e=>{
   if(e.ctrlKey||e.altKey||e.metaKey||e.isComposing)return
   if(e.key==='Escape'){
@@ -177,24 +180,17 @@ function render(auto = false) {
   const prev=page
   page=Object.hasOwn(names,key)?key:''
   boot.hidden=!!page
-  $('#desktop').hidden=false
+  $('#desktop').hidden=!page
   document.title=page?names[page]+' · BennyPan OS':'BennyPan OS · 潘新宙'
   help(false)
   if(!page){
     if(matchMedia('(prefers-reduced-motion: reduce)').matches){finishBoot();return}
-    buildPicker()
-    $$('.page').forEach(el=>el.hidden=el.id!=='projects')
-    $$('nav a').forEach(a=>a.removeAttribute('aria-current'))
-    $('#path').textContent='BennyPan@studio — zsh'
-    input.placeholder='ls ~/projects'
-    pane.scrollTop=0
-    boot.scrollTop=0
     window.scrollTo(0,0)
-    bootTimer=setTimeout(finishBoot,3820)
+    bootTimer=setTimeout(finishBoot,5000)
     return
   }
   $('#path').textContent='~/portfolio/'+page
-  input.placeholder='open '+page
+  input.placeholder='open '+(page==='about'?'portfolio':page)
   $$('nav a').forEach(a=>a.setAttribute('aria-current',a.hash==='#'+page?'page':'false'))
   $$('.page').forEach(el=>el.hidden=el.id!==(projects[page]?'deck':page))
   if(page==='projects')buildPicker()
@@ -204,6 +200,7 @@ function render(auto = false) {
   }
   if(page==='notes')readNote(slug)
   pane.scrollTop=0
+  if(auto)window.scrollTo(0,0)
   if(!auto && prev!==page){
     window.scrollTo(0,0)
     if(!prev || document.activeElement===document.body)pane.focus({preventScroll:true})

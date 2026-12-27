@@ -2,6 +2,7 @@
 const $ = s => document.querySelector(s)
 const $$ = s => [...document.querySelectorAll(s)]
 const symbols = {
+  grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
   user:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M16 10a4 4 0 1 1-8 0 4 4 0 1 1 8 0M5 19q7-9 14 0',
   folder:'M3 19 2 5h7l3 3h8v3M3 19l3-8h16l-3 8Z',
   tools:'M10 7a6 6 0 0 0 7 7l5-5-1 5-4 4-5-1-5 5a3 3 0 0 1-4-4l5-5-1-5 4-4 5-1Z',
@@ -46,7 +47,7 @@ const notes = [
   ['ux','云帆','查一次报销进度，真正想知道什么？','「审批中」只告诉我还没结束。下一步找谁，还要在聊天记录里翻。','我把申请内容、已完成的节点和当前处理人放在同一张单据里。先给出现在停在哪一步，再按需展开全过程。','验收时，我会让第一次用产品的人回答两个问题。钱报到哪了？如果今天要跟进，应该联系谁？','yunfan'],
   ['product','拾忆','收藏之后，还能找到原来的依据吗？','搜「水杯规格」，我想知道准确的数字，也想知道这个数字从哪里来。','拾忆把命中词附近的原文直接放进搜索结果。点进去能回到完整笔记，确认容量对应的是哪一款水杯。','我把收藏和待办分开。值得重读的片段加星，需要跟进的事情单独打勾。','shiyi']
 ]
-const names = {about:'关于我',product:'产品',tool:'工具',notes:'产品笔记',contact:'联系我'}
+const names = {projects:'选择项目',about:'关于我',product:'产品',tool:'工具',notes:'产品笔记',contact:'联系我'}
 const pane = $('#pane')
 let page = '',current = 0
 const num = n => String(n+1).padStart(2,'0')
@@ -60,6 +61,22 @@ function selectDecision(route) {
 }
 $$('.route').forEach(button => button.onclick = ()=>selectDecision(button))
 selectDecision($('.route[aria-pressed=true]'))
+
+function buildPicker() {
+  const grid = $('.picker-grid')
+  if (grid.childElementCount) return
+  const items = [...projects.product, ...projects.tool]
+  $('.picker-title span').textContent = String(items.length).padStart(2,'0')+' / PROJECTS'
+  grid.innerHTML = items.map(([slug, name, type]) => `
+    <a class="project-link" href="../work/${slug}/">
+      <span class="project-cover"><img src="../assets/previews/${slug}.jpg" alt="" width="1460" height="920"></span>
+      <span class="project-label">
+        <img src="../assets/folders/${slug}.svg" alt="" width="40" height="40">
+        <span><strong>${name}</strong><span>${type}</span></span>
+        ${icon('external')}
+      </span>
+    </a>`).join('')
+}
 
 function makeDeck() {
   $('#cards').innerHTML = projects[page].map(([slug,name,type,body,scope],i)=>`
@@ -148,7 +165,7 @@ window.addEventListener('keydown', e=>{
   }
   if(e.target===input)return
   if(!page){
-    if(e.key==='Enter'&&!e.target.closest('a,button')){e.preventDefault();location.hash='about'}
+    if(e.key==='Enter'&&!e.target.closest('a,button')){e.preventDefault();location.hash='projects'}
     return
   }
   if(e.key==='/'){e.preventDefault();input.focus();help(true)}
@@ -169,6 +186,7 @@ function render() {
   input.placeholder='open '+page
   $$('nav a').forEach(a=>a.setAttribute('aria-current',a.hash==='#'+page?'page':'false'))
   $$('.page').forEach(el=>el.hidden=el.id!==(projects[page]?'deck':page))
+  if(page==='projects')buildPicker()
   if(projects[page]){
     if(prev!==page)makeDeck()
     showCard(slug)

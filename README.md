@@ -24,6 +24,6 @@
 
 ## BennyPan OS
 
-[启动终端](https://bennyxpan.github.io/os/) 支持直接按 Enter 进入。[工作台](https://bennyxpan.github.io/os/#about) 可以切换产品、工具、笔记和联系方式。用左右方向键翻项目，或按 `/` 输入 `open notes` 等导航命令。底栏只识别站内导航，不运行系统命令。
+点击[启动终端](https://bennyxpan.github.io/os/)中的任意位置或按 Enter 打开[项目选择页](https://bennyxpan.github.io/os/#projects)。从 GitHub 主页点击终端可直接选项目。在产品或工具页，用左右方向键切换卡片，或按 `/` 输入 `open notes` 等导航命令。底栏只识别站内导航，不运行系统命令。
 
-工作台的终端入口与侧栏布局参考 [HiWhaleW](https://hiwhalew.github.io/)。页面、图标和交互使用本站代码实现，项目演示与个人网站共用。
+终端入口与侧栏布局参考 [HiWhaleW](https://hiwhalew.github.io/)。页面、图标和交互使用本站代码实现，项目演示与个人网站共用。

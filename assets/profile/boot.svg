@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="709" viewBox="0 0 960 709" role="img" aria-labelledby="title description">
+  <title id="title">BennyPan · 潘新宙 · AI Product Manager</title>
+  <desc id="description">加载云帆、拾忆、游稿、开稿、定稿和商品图翻译。用原型比较预约方案，关注 AI 智能体、创作工具和人机交互。</desc>
+  <style>
+    text { font-family: "SFMono-Regular", Menlo, Consolas, "Liberation Mono", "PingFang SC", "Microsoft YaHei", monospace; fill:#364456; }
+    .title { fill:#637184; text-anchor:middle; letter-spacing:.2px }
+    .version { fill:#354458; font-weight:600 }
+    .log { fill:#5b697c }
+    .ok { fill:#167458; font-weight:700 }
+    .field { fill:#4c5c6f }
+    .prompt { fill:#2d5dc7; font-weight:600 }
+    .command { fill:#1e293b }
+    .identity { fill:#233149; font-weight:600 }
+    @media (prefers-reduced-motion: no-preference) {
+      .line { animation: print-line 150ms ease-out 1 backwards }
+      @keyframes print-line { from { opacity:0 } to { opacity:1 } }
+    }
+  </style>
+  <defs><clipPath id="window"><rect width="960" height="709" rx="16"/></clipPath></defs>
+  <g clip-path="url(#window)">
+    <rect width="960" height="709" fill="#fafbfc"/>
+    <rect width="960" height="48" fill="#f2f5f7"/>
+    <path d="M0 48H960" stroke="#d6dfe6"/>
+    <circle cx="26" cy="24" r="7" fill="#fa6a62"/><circle cx="48" cy="24" r="7" fill="#f6ba46"/><circle cx="70" cy="24" r="7" fill="#43c168"/>
+    <text x="480" y="30" font-size="16" class="title">BennyPan@studio — zsh — 100×30</text>
+  </g>
+  <g class="line" style="animation-delay:-150ms"><text x="42" y="89" font-size="21" class="version">BennyPan OS v1.0.0 — Clear Light</text></g>
+  <g class="line" style="animation-delay:125ms"><text x="42" y="122" font-size="20" class="log">[</text><text x="63" y="122" font-size="20" class="ok">OK</text><text x="97" y="122" font-size="20" class="log">]</text><text x="121" y="122" font-size="20" class="log">挂载 /research</text><text x="402" y="122" font-size="20" class="field">用户研究</text></g>
+  <g class="line" style="animation-delay:279ms"><text x="42" y="152" font-size="20" class="log">[</text><text x="63" y="152" font-size="20" class="ok">OK</text><text x="97" y="152" font-size="20" class="log">]</text><text x="121" y="152" font-size="20" class="log">挂载 /design</text><text x="402" y="152" font-size="20" class="field">交互设计</text></g>
+  <g class="line" style="animation-delay:433ms"><text x="42" y="182" font-size="20" class="log">[</text><text x="63" y="182" font-size="20" class="ok">OK</text><text x="97" y="182" font-size="20" class="log">]</text><text x="121" y="182" font-size="20" class="log">挂载 /prototype</text><text x="402" y="182" font-size="20" class="field">原型验证</text></g>
+  <g class="line" style="animation-delay:587ms"><text x="42" y="212" font-size="20" class="log">[</text><text x="63" y="212" font-size="20" class="ok">OK</text><text x="97" y="212" font-size="20" class="log">]</text><text x="121" y="212" font-size="20" class="log">载入产品</text><text x="402" y="212" font-size="20" class="field">云帆 · 拾忆 · 游稿</text></g>
+  <g class="line" style="animation-delay:741ms"><text x="42" y="242" font-size="20" class="log">[</text><text x="63" y="242" font-size="20" class="ok">OK</text><text x="97" y="242" font-size="20" class="log">]</text><text x="121" y="242" font-size="20" class="log">载入工具</text><text x="402" y="242" font-size="20" class="field">开稿 · 定稿 · 商品图翻译</text></g>
+  <g class="line" style="animation-delay:895ms"><text x="42" y="272" font-size="20" class="log">[</text><text x="63" y="272" font-size="20" class="ok">OK</text><text x="97" y="272" font-size="20" class="log">]</text><text x="121" y="272" font-size="20" class="log">载入公众号</text><text x="402" y="272" font-size="20" class="field">Ask Benny</text></g>
+  <g class="line" style="animation-delay:1080ms"><text x="42" y="312" font-size="20" class="prompt">login: BennyPan</text></g>
+  <g class="line" style="animation-delay:1340ms"><text x="42" y="345" font-size="22" class="prompt">BennyPan@studio ~ %</text><g class="line" style="animation-delay:1385ms"><text x="310.0" y="345" font-size="22" class="command">w</text></g><g class="line" style="animation-delay:1406ms"><text x="323.5" y="345" font-size="22" class="command">h</text></g><g class="line" style="animation-delay:1427ms"><text x="337.0" y="345" font-size="22" class="command">o</text></g><g class="line" style="animation-delay:1448ms"><text x="350.5" y="345" font-size="22" class="command">a</text></g><g class="line" style="animation-delay:1469ms"><text x="364.0" y="345" font-size="22" class="command">m</text></g><g class="line" style="animation-delay:1490ms"><text x="377.5" y="345" font-size="22" class="command">i</text></g></g>
+  <g class="line" style="animation-delay:1630ms"><text x="42" y="380" font-size="25" class="identity">潘新宙 · AI Product Manager</text></g>
+  <g class="line" style="animation-delay:2060ms"><text x="42" y="436" font-size="22" class="prompt">BennyPan@studio ~ %</text><g class="line" style="animation-delay:2105ms"><text x="310.0" y="436" font-size="22" class="command">c</text></g><g class="line" style="animation-delay:2126ms"><text x="323.5" y="436" font-size="22" class="command">a</text></g><g class="line" style="animation-delay:2147ms"><text x="337.0" y="436" font-size="22" class="command">t</text></g><g class="line" style="animation-delay:2189ms"><text x="364.0" y="436" font-size="22" class="command">d</text></g><g class="line" style="animation-delay:2210ms"><text x="377.5" y="436" font-size="22" class="command">e</text></g><g class="line" style="animation-delay:2231ms"><text x="391.0" y="436" font-size="22" class="command">s</text></g><g class="line" style="animation-delay:2252ms"><text x="404.5" y="436" font-size="22" class="command">i</text></g><g class="line" style="animation-delay:2273ms"><text x="418.0" y="436" font-size="22" class="command">g</text></g><g class="line" style="animation-delay:2294ms"><text x="431.5" y="436" font-size="22" class="command">n</text></g><g class="line" style="animation-delay:2315ms"><text x="445.0" y="436" font-size="22" class="command">.</text></g><g class="line" style="animation-delay:2336ms"><text x="458.5" y="436" font-size="22" class="command">m</text></g><g class="line" style="animation-delay:2357ms"><text x="472.0" y="436" font-size="22" class="command">d</text></g></g>
+  <g class="line" style="animation-delay:2460ms"><text x="42" y="471" font-size="22" class="copy">我喜欢把产品里的分歧，做成可以亲手试的原型。</text></g>
+  <g class="line" style="animation-delay:2765ms"><text x="42" y="504" font-size="22" class="copy">比如医生约满了，先换医生，还是先换时间？</text></g>
+  <g class="line" style="animation-delay:3070ms"><text x="42" y="537" font-size="22" class="copy">在「开稿」里，两种流程都能试。</text></g>
+  <g class="line" style="animation-delay:3380ms"><text x="42" y="584" font-size="22" class="prompt">BennyPan@studio ~ %</text><g class="line" style="animation-delay:3425ms"><text x="310.0" y="584" font-size="22" class="command">e</text></g><g class="line" style="animation-delay:3446ms"><text x="323.5" y="584" font-size="22" class="command">c</text></g><g class="line" style="animation-delay:3467ms"><text x="337.0" y="584" font-size="22" class="command">h</text></g><g class="line" style="animation-delay:3488ms"><text x="350.5" y="584" font-size="22" class="command">o</text></g><g class="line" style="animation-delay:3530ms"><text x="377.5" y="584" font-size="22" class="command">$</text></g><g class="line" style="animation-delay:3551ms"><text x="391.0" y="584" font-size="22" class="command">F</text></g><g class="line" style="animation-delay:3572ms"><text x="404.5" y="584" font-size="22" class="command">O</text></g><g class="line" style="animation-delay:3593ms"><text x="418.0" y="584" font-size="22" class="command">C</text></g><g class="line" style="animation-delay:3614ms"><text x="431.5" y="584" font-size="22" class="command">U</text></g><g class="line" style="animation-delay:3635ms"><text x="445.0" y="584" font-size="22" class="command">S</text></g></g>
+  <g class="line" style="animation-delay:3780ms"><text x="42" y="619" font-size="22" class="copy">AI 智能体 × 创作工具 × 人机交互</text></g>
+  <g class="line" style="animation-delay:4210ms"><text x="42" y="670" font-size="22" class="prompt">BennyPan@studio ~ %</text><rect x="310" y="651" width="12" height="22" rx="1" fill="#3265d0"/></g>
+  <rect x="1" y="1" width="958" height="707" rx="15" fill="none" stroke="#d3dde5" stroke-width="1.65"/>
+</svg>

@@ -61,19 +61,20 @@ $$('.route').forEach(button => button.onclick = ()=>selectDecision(button))
 selectDecision($('.route[aria-pressed=true]'))
 
 function buildPicker() {
-  const grid = $('.picker-grid')
-  if (grid.childElementCount) return
-  const items = [...projects.product, ...projects.tool]
-  $('.picker-title span').textContent = String(items.length).padStart(2,'0')+' / PROJECTS'
-  grid.innerHTML = items.map(([slug, name, type]) => `
-    <a class="project-link" href="../work/${slug}/">
-      <span class="project-cover"><img src="../assets/previews/${slug}.jpg" alt="" width="1460" height="920"></span>
-      <span class="project-label">
-        <img src="../assets/folders/${slug}.svg" alt="" width="40" height="40">
-        <span><strong>${name}</strong><span>${type}</span></span>
-        ${icon('external')}
-      </span>
-    </a>`).join('')
+  const list = $('.project-list')
+  if (list.childElementCount) return
+  const actions = {
+    yunfan:'查看报销进度和审批记录', shiyi:'检索笔记，回到原文', playdraft:'修改游戏规则，直接试玩',
+    localize:'核对译文与商品规格', draftline:'整理需求文档和验收清单', kaigao:'比较两种预约流程'
+  }
+  list.innerHTML = [...projects.product, ...projects.tool].map(([slug,name,type],i) => `
+    <li><a class="project-link" href="../work/${slug}/">
+      <span class="index" aria-hidden="true">${num(i)}</span>
+      <strong>${name}</strong>
+      <span class="description">${actions[slug]}</span>
+      <span class="category">${type}</span>
+      ${icon('external')}
+    </a></li>`).join('')
 }
 
 function makeDeck() {

@@ -6,8 +6,8 @@
   <meta name="description" content="潘新宙 BennyPan 的项目作品。打开六个可交互的 AI 产品与设计工具，阅读关于产品取舍的笔记。">
   <title>BennyPan OS · 潘新宙</title>
   <link rel="icon" href="computer.svg">
-  <link rel="stylesheet" href="os.css?v=autostart">
-  <script defer src="os.js?v=autostart"></script>
+  <link rel="stylesheet" href="os.css?v=lines">
+  <script defer src="os.js?v=lines"></script>
 </head>
 <body>
   <noscript><p><a href="../projects.html">浏览六个项目</a></p></noscript>
@@ -43,11 +43,8 @@
             <p style="--at:2680ms" class="command-line"><span class="prompt">BennyPan@studio ~ %</span> ls ~/projects</p>
           </section>
           <section id="projects" class="page" aria-labelledby="projects-title" hidden>
-            <div class="picker-title">
-              <h1 id="projects-title">选择项目</h1>
-              <span></span>
-            </div>
-            <div class="picker-grid"></div>
+            <h1 id="projects-title" aria-label="项目列表"><span class="prompt">BennyPan@studio ~ %</span> ls ~/projects</h1>
+            <ol class="project-list" role="list"></ol>
           </section>
           <section id="about" class="page" hidden aria-labelledby="name">
             <div class="bio">

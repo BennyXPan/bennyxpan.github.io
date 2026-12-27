@@ -219,58 +219,45 @@ footer{margin-top:14px;position:relative}
  *,*:before,*:after{animation:none!important;transition:none!important}
 }
 
-/* The project picker shares the terminal's desktop and keyboard navigation. */
+/* Project list in the same terminal frame as the startup log. */
 #projects{
-  --pad:clamp(18px,3.1vh,44px);
-  padding:var(--pad) clamp(24px,3vw,56px);
   display:flex;flex-direction:column;justify-content:center;
-  gap:var(--pad);background:var(--paper)
+  padding:clamp(16px,3.4vh,40px) clamp(14px,3vw,56px);
+  background:var(--bar)
 }
-.picker-title,.picker-grid{width:min(100%,1320px);margin:0 auto}
-.picker-title{display:flex;align-items:center;gap:18px}
-.picker-title h1{font-size:clamp(22px,1.9vw,32px);line-height:1.3;letter-spacing:-.035em}
-.picker-title span{font:12px var(--mono);letter-spacing:.12em;color:var(--sub);order:1}
-.picker-title:after{content:"";flex:1;border-top:1px solid var(--line)}
-.picker-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2.6vh,32px) clamp(14px,1.65vw,30px)}
-.project-link{display:flex;flex-direction:column;border-radius:15px;border:1px solid var(--line);overflow:hidden;background:var(--paper);box-shadow:0 4px 14px #283b660b}
-.project-cover{display:block;overflow:hidden;position:relative;background:var(--bar);height:clamp(120px,calc(50svh - 240px),min(14.5vw,245px));border-bottom:1px solid var(--line)}
-.project-cover img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 8%}
-.project-label{display:flex;align-items:center;gap:12px;padding:12px 17px;line-height:1.45;flex:1}
-.project-label>span{display:grid;gap:2px}
-.project-label strong{font-size:clamp(16px,1.25vw,21px)}
-.project-label span span{font-size:13px;color:var(--sub)}
-.project-label>svg{margin-left:auto;color:var(--sub);width:17px;height:17px}
-.project-link:hover,.project-link:focus-visible{border-color:var(--blue);box-shadow:0 7px 24px #1a4fbd17}
-.project-link:is(:hover,:focus-visible) :is(strong,svg){color:var(--blue)}
-@media(min-width:761px) and (max-width:960px){
-  #projects{padding:18px;gap:18px}
-  .project-label{padding:10px;gap:7px}
-  .project-cover{height:clamp(100px,calc(50svh - 244px),17vw)}
+#projects-title{
+  margin-bottom:clamp(12px,2.6vh,32px);
+  font:600 clamp(15px,min(1.42vw,2.35vh),22px)/1.68 var(--mono)
 }
+#projects-title .prompt,.project-link strong{color:var(--blue)}
+.project-list{
+  margin:0;padding:0;list-style:none;
+  display:grid;flex:1;grid-template-rows:repeat(6,minmax(50px,1fr));max-height:640px
+}
+.project-link{
+  display:grid;grid-template-columns:minmax(40px,8%) minmax(160px,32%) 1fr 1.2em;
+  align-items:center;height:100%;border-top:1px solid var(--line);color:var(--sub);
+  font-size:clamp(15px,1.35vw,20px)
+}
+.project-link strong{font-size:1.18em;font-weight:650}
+.project-link .index{color:var(--soft);font:90% var(--mono)}
+.project-link svg{width:1.1em;height:1.1em;color:var(--soft)}
+.project-link .category{display:none}
+.project-link:is(:hover,:focus-visible){background:var(--tint)}
+.project-link:is(:hover,:focus-visible) strong{text-decoration:underline;text-underline-offset:4px}
 @media(max-width:760px){
-  #projects{padding:18px 13px 22px;gap:17px}
-  .picker-title{gap:10px}
-  .picker-title h1{font-size:21px}
-  .picker-title span{font-size:10px}
-  .picker-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 10px}
-  .project-link{border-radius:11px}
-  .project-cover{height:auto;aspect-ratio:1.8}
-  .project-label{padding:10px 8px;gap:6px}
-  .project-label img{width:28px;height:28px}
-  .project-label strong{font-size:15px}
-  .project-label span span{font-size:12px}
-  .project-label>svg{display:none}
+  .window:has(#projects:not([hidden])){display:flex;flex:auto;background:var(--bar)}
+  #pane:has(#projects:not([hidden])){display:flex;flex-direction:column}
+  #projects{flex:auto;min-height:clamp(450px,64svh,620px);padding:18px 14px}
+  #projects-title{font-size:clamp(13px,3.7vw,17px);margin-bottom:16px}
+  .project-link{grid-template-columns:11% 42% 1fr 1.2em;font-size:clamp(14px,3.6vw,17px)}
+  .project-link .category{display:inline}
+  .project-link .description{display:none}
 }
 @media(max-width:365px){
-  #projects{padding:12px 9px;gap:12px}
-  .picker-grid{gap:9px}
-  .project-cover{aspect-ratio:2.05}
-  .project-label{padding-inline:6px;gap:4px}
-  .project-label strong{font-size:14px}
-  .project-label img{width:23px;height:23px}
+  #projects{padding:14px 10px;min-height:420px}
+  #projects-title{font-size:12.5px}
 }
-
-
 /* The picker sets the dimensions from the first frame. The log just covers it. */
 #pane{position:relative}
 #pane:has(#boot:not([hidden])){background:var(--bar)}

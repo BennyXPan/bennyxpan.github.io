@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="72" viewBox="0 0 960 72" role="img">
+<title>开稿 · 比较两种预约流程</title>
+<style>
+  text{font-family:Menlo,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei",monospace;fill:#35445a}
+  .top{fill:#56677d;text-anchor:middle}
+  .ok{fill:#167458;font-weight:700}
+  .log{fill:#526176}
+  .index{fill:#64748b}
+  .strong{font-weight:600;fill:#263751}
+  .prompt,.name{fill:#2557b8;font-weight:600}
+  .name{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+  .boot{opacity:0}
+  @media(prefers-reduced-motion:no-preference){
+    .boot{animation:leave .17s 3.65s backwards}
+    .item{animation:arrive .2s 3.79s backwards}
+    .line{animation:arrive .14s backwards}
+    @keyframes leave{from{opacity:1}to{opacity:0}}
+    @keyframes arrive{from{opacity:0}to{opacity:1}}
+  }
+</style>
+<path d="M1 0V58Q1 71 14 71H946Q959 71 959 58V0" fill="#fafbfc" stroke="#d1dae5" stroke-width="2"/><g class="boot"><g class="line" style="animation-delay:2330ms"><text x="40" y="24" font-size="22" class="log">AI 智能体 × 创作工具 × 人机交互</text></g><g class="line" style="animation-delay:2680ms"><text x="40" y="57" font-size="22" class="prompt">BennyPan@studio ~ %</text></g><g class="line" style="animation-delay:2710ms"><text x="313.0" y="57" font-size="22" class="strong">l</text></g><g class="line" style="animation-delay:2733ms"><text x="326.4" y="57" font-size="22" class="strong">s</text></g><g class="line" style="animation-delay:2779ms"><text x="353.2" y="57" font-size="22" class="strong">~</text></g><g class="line" style="animation-delay:2802ms"><text x="366.6" y="57" font-size="22" class="strong">/</text></g><g class="line" style="animation-delay:2825ms"><text x="380.0" y="57" font-size="22" class="strong">p</text></g><g class="line" style="animation-delay:2848ms"><text x="393.4" y="57" font-size="22" class="strong">r</text></g><g class="line" style="animation-delay:2871ms"><text x="406.8" y="57" font-size="22" class="strong">o</text></g><g class="line" style="animation-delay:2894ms"><text x="420.2" y="57" font-size="22" class="strong">j</text></g><g class="line" style="animation-delay:2917ms"><text x="433.6" y="57" font-size="22" class="strong">e</text></g><g class="line" style="animation-delay:2940ms"><text x="447.0" y="57" font-size="22" class="strong">c</text></g><g class="line" style="animation-delay:2963ms"><text x="460.4" y="57" font-size="22" class="strong">t</text></g><g class="line" style="animation-delay:2986ms"><text x="473.8" y="57" font-size="22" class="strong">s</text></g></g>
+<g class="item"><path d="M40 0.5H920" stroke="#dce3ec"/><text x="40" y="42" font-size="18" class="index">06</text><text x="116" y="43" font-size="24" class="name">开稿</text><text x="409" y="42" font-size="20" class="log">比较两种预约流程</text><path d="M0 14 14 0M2 0H14V12" fill="none" stroke="#657894" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(903 29)"/></g>
+</svg>

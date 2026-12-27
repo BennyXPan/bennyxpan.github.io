@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="80" viewBox="0 650 400 80" role="img">
+<title>System ready</title>
+<style>
+  text{font-family:Menlo,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei",monospace}
+  .sans{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+</style>
+<rect x="0" y="650" width="400" height="80" rx="0" fill="#f0f4f7" stroke="none"/>
+<rect x="7" y="669.0" width="386" height="48" rx="9" fill="#f9fbfd" stroke="#d4dfe9"/><text x="20" y="698.0" font-size="15" fill="#168362" font-weight="500" class="" text-anchor="start">bp@studio</text><text x="107" y="698.0" font-size="15" fill="#192639" font-weight="400" class="" text-anchor="start">~ % open portfolio</text><circle cx="372" cy="693.0" r="5" fill="#34bc86"/>
+</svg>

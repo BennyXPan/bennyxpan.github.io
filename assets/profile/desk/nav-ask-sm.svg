@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="110" viewBox="0 430 72 110" role="img">
+<title>Ask Benny</title>
+<style>
+  text{font-family:Menlo,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei",monospace}
+  .sans{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+</style>
+<rect x="0" y="430" width="72" height="110" rx="0" fill="#f0f4f7" stroke="none"/>
+<path d="M6 430v110" fill="none" stroke="#ccdae6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 3"/><g transform="translate(24 461.0) scale(1.0000)"><path d="M4 4h16q1 0 1 2v10q0 2-2 2H9l-6 4V6q0-2 1-2ZM8 9h8m-8 4h5" fill="none" stroke="#42566e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/></g><text x="36" y="515.0" font-size="16" fill="#42566e" font-weight="400" class="sans" text-anchor="middle">公众号</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="100" viewBox="180 100 820 100" role="img">
+<title>微信公众号 Ask Benny</title>
+<style>
+  text{font-family:Menlo,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei",monospace}
+  .sans{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+</style>
+<rect x="180" y="100" width="820" height="100" rx="0" fill="#f0f4f7" stroke="none"/>
+<rect x="181" y="54" width="807" height="545" rx="13" fill="#e4ebf2" stroke="none"/><rect x="181" y="53" width="807" height="546" rx="13" fill="#fff" stroke="#d4dfe9"/><rect x="182" y="54" width="805" height="46" rx="12" fill="#f8fafc" stroke="none"/><rect x="182" y="87" width="805" height="13" rx="0" fill="#f8fafc" stroke="none"/><path d="M181 99H988" fill="none" stroke="#d4dfe9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/><text x="230" y="158.0" font-size="32" fill="#192639" font-weight="680" class="sans" text-anchor="start">Ask Benny</text><text x="939" y="156.0" font-size="19" fill="#53657c" font-weight="450" class="sans" text-anchor="end">微信公众号 · 潘新宙</text>
+</svg>

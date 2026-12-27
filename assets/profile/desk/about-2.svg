@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="100" viewBox="180 200 820 100" role="img">
+<title>我做 AI 智能体和创作工具，关注人机交互。 Ask Benny · 公众号精选</title>
+<style>
+  text{font-family:Menlo,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei",monospace}
+  .sans{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+  .boot{opacity:0}
+  @media(prefers-reduced-motion:no-preference){
+    .boot{animation:leave .18s 4.55s backwards}
+    .desktop{animation:arrive .22s 4.7s backwards}
+    .line{animation:arrive .17s backwards}
+    @keyframes leave{from{opacity:1}to{opacity:0}}
+    @keyframes arrive{from{opacity:0}to{opacity:1}}
+  }
+</style>
+<rect x="180" y="200" width="820" height="100" rx="0" fill="#f0f4f7" stroke="none"/>
+<g class="boot"><rect x="0" y="200" width="1000" height="100" rx="0" fill="#fbfcfd" stroke="none"/><g class="line" style="animation-delay:790ms"><text x="44" y="231.0" font-size="21" fill="#53657c" font-weight="400" class="" text-anchor="start">[</text><text x="62.9" y="231.0" font-size="21" fill="#168362" font-weight="700" class="" text-anchor="start">OK</text><text x="94.4" y="231.0" font-size="21" fill="#53657c" font-weight="400" class="" text-anchor="start">]</text><text x="119.6" y="231.0" font-size="21" fill="#53657c" font-weight="400" class="" text-anchor="start">载入工具　定稿 · 开稿 · 商品图翻译</text></g><g class="line" style="animation-delay:1095ms"><text x="44" y="277.0" font-size="21" fill="#53657c" font-weight="400" class="" text-anchor="start">[</text><text x="62.9" y="277.0" font-size="21" fill="#168362" font-weight="700" class="" text-anchor="start">OK</text><text x="94.4" y="277.0" font-size="21" fill="#53657c" font-weight="400" class="" text-anchor="start">]</text><text x="119.6" y="277.0" font-size="21" fill="#53657c" font-weight="400" class="" text-anchor="start">连接公众号 Ask Benny</text></g></g><g class="desktop"><rect x="181" y="54" width="807" height="545" rx="13" fill="#e4ebf2" stroke="none"/><rect x="181" y="53" width="807" height="546" rx="13" fill="#fff" stroke="#d4dfe9"/><rect x="182" y="54" width="805" height="46" rx="12" fill="#f8fafc" stroke="none"/><rect x="182" y="87" width="805" height="13" rx="0" fill="#f8fafc" stroke="none"/><path d="M181 99H988" fill="none" stroke="#d4dfe9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/><text x="230" y="235.7" font-size="22" fill="#40556f" font-weight="400" class="sans" text-anchor="start">我做 AI 智能体和创作工具，关注人机交互。</text><text x="230" y="283.0" font-size="23" fill="#192639" font-weight="650" class="sans" text-anchor="start">Ask Benny</text><text x="374" y="283.0" font-size="18" fill="#2c60d6" font-weight="540" class="sans" text-anchor="start">公众号精选</text></g>
+</svg>

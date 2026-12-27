@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="110" viewBox="0 210 72 110" role="img">
+<title>产品</title>
+<style>
+  text{font-family:Menlo,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei",monospace}
+  .sans{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+</style>
+<rect x="0" y="210" width="72" height="110" rx="0" fill="#f0f4f7" stroke="none"/>
+<path d="M6 210v110" fill="none" stroke="#ccdae6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 3"/><g transform="translate(24 241.0) scale(1.0000)"><path d="M3 19 2 5h7l3 3h8v3M3 19l3-8h16l-3 8Z" fill="none" stroke="#42566e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/></g><text x="36" y="295.0" font-size="16" fill="#42566e" font-weight="400" class="sans" text-anchor="middle">产品</text>
+</svg>

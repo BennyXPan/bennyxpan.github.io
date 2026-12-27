@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="100" viewBox="180 300 820 100" role="img">
+<title>你把资料交给AI，问它：“这次能报多少？”</title>
+<style>
+  text{font-family:Menlo,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei",monospace}
+  .sans{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+</style>
+<rect x="180" y="300" width="820" height="100" rx="0" fill="#f0f4f7" stroke="none"/>
+<rect x="181" y="54" width="807" height="545" rx="13" fill="#e4ebf2" stroke="none"/><rect x="181" y="53" width="807" height="546" rx="13" fill="#fff" stroke="#d4dfe9"/><rect x="182" y="54" width="805" height="46" rx="12" fill="#f8fafc" stroke="none"/><rect x="182" y="87" width="805" height="13" rx="0" fill="#f8fafc" stroke="none"/><path d="M181 99H988" fill="none" stroke="#d4dfe9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/><text x="230" y="357.0" font-size="20" fill="#304258" font-weight="400" class="sans" text-anchor="start">你把资料交给AI，问它：“这次能报多少？”</text>
+</svg>

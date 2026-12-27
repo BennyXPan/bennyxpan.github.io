@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="328" height="110" viewBox="72 320 328 110" role="img">
+<title>比如，同一个“苹果”，为什么有时指水果，有时指手机？</title>
+<style>
+  text{font-family:Menlo,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei",monospace}
+  .sans{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+</style>
+<rect x="72" y="320" width="328" height="110" rx="0" fill="#f0f4f7" stroke="none"/>
+<rect x="73" y="54" width="320" height="595" rx="13" fill="#e4ebf2" stroke="none"/><rect x="73" y="53" width="320" height="596" rx="13" fill="#fff" stroke="#d4dfe9"/><rect x="74" y="54" width="318" height="46" rx="12" fill="#f8fafc" stroke="none"/><rect x="74" y="87" width="318" height="13" rx="0" fill="#f8fafc" stroke="none"/><path d="M73 99H393" fill="none" stroke="#d4dfe9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/><text x="90" y="365.45" font-size="17" fill="#53657c" font-weight="400" class="sans" text-anchor="start">比如，同一个“苹果”，</text><text x="90" y="396.45" font-size="17" fill="#53657c" font-weight="400" class="sans" text-anchor="start">为什么有时指水果，有时指手机？</text>
+</svg>

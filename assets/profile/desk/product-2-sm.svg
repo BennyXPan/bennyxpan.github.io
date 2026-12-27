@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="328" height="110" viewBox="72 210 328 110" role="img">
+<title>云帆 Work · 办公助手。查一张报销单，看看审批到了哪一步，下一步该找谁。</title>
+<style>
+  text{font-family:Menlo,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei",monospace}
+  .sans{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+</style>
+<rect x="72" y="210" width="328" height="110" rx="0" fill="#f0f4f7" stroke="none"/>
+<rect x="73" y="54" width="320" height="595" rx="13" fill="#e4ebf2" stroke="none"/><rect x="73" y="53" width="320" height="596" rx="13" fill="#fff" stroke="#d4dfe9"/><rect x="74" y="54" width="318" height="46" rx="12" fill="#f8fafc" stroke="none"/><rect x="74" y="87" width="318" height="13" rx="0" fill="#f8fafc" stroke="none"/><path d="M73 99H393" fill="none" stroke="#d4dfe9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/><path d="M90 211H377" fill="none" stroke="#d4dfe9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/><text x="90" y="249.0" font-size="21" fill="#192639" font-weight="650" class="sans" text-anchor="start">云帆 Work</text><text x="377" y="248.0" font-size="16" fill="#53657c" font-weight="450" class="sans" text-anchor="end">办公助手</text><text x="90" y="276.45" font-size="17" fill="#41536a" font-weight="400" class="sans" text-anchor="start">查一张报销单，看看审批到了哪一步，</text><text x="90" y="301.45" font-size="17" fill="#41536a" font-weight="400" class="sans" text-anchor="start">下一步该找谁。</text>
+</svg>

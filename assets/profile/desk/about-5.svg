@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="100" viewBox="180 500 820 100" role="img">
+<title>阅读节选 · AI 味，是从哪一个字开始的</title>
+<style>
+  text{font-family:Menlo,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei",monospace}
+  .sans{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+  .boot{opacity:0}
+  @media(prefers-reduced-motion:no-preference){
+    .boot{animation:leave .18s 4.55s backwards}
+    .desktop{animation:arrive .22s 4.7s backwards}
+    .line{animation:arrive .17s backwards}
+    @keyframes leave{from{opacity:1}to{opacity:0}}
+    @keyframes arrive{from{opacity:0}to{opacity:1}}
+  }
+</style>
+<rect x="180" y="500" width="820" height="100" rx="0" fill="#f0f4f7" stroke="none"/>
+<g class="boot"><rect x="0" y="500" width="1000" height="100" rx="0" fill="#fbfcfd" stroke="none"/><g class="line" style="animation-delay:3300ms"><text x="44" y="538.0" font-size="21" fill="#2c60d6" font-weight="600" class="" text-anchor="start" textLength="239.4" lengthAdjust="spacingAndGlyphs">BennyPan@studio ~ %</text><text x="296.0" y="538.0" font-size="21" fill="#192639" font-weight="400" class="" text-anchor="start">open BennyPan.os</text></g><g class="line" style="animation-delay:3680ms"><text x="44" y="580.0" font-size="22" fill="#192639" font-weight="400" class="" text-anchor="start"></text></g></g><g class="desktop"><rect x="181" y="54" width="807" height="545" rx="13" fill="#e4ebf2" stroke="none"/><rect x="181" y="53" width="807" height="546" rx="13" fill="#fff" stroke="#d4dfe9"/><rect x="182" y="54" width="805" height="46" rx="12" fill="#f8fafc" stroke="none"/><rect x="182" y="87" width="805" height="13" rx="0" fill="#f8fafc" stroke="none"/><path d="M181 99H988" fill="none" stroke="#d4dfe9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/><path d="M230 501H939" fill="none" stroke="#d4dfe9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/><text x="230" y="557.0" font-size="18" fill="#53657c" font-weight="400" class="sans" text-anchor="start">AI 写作</text><text x="397" y="558.0" font-size="22" fill="#192639" font-weight="600" class="sans" text-anchor="start">AI 味，是从哪一个字开始的</text><g transform="translate(917 539.0) scale(0.9167)"><path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="#2c60d6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/></g></g>
+</svg>

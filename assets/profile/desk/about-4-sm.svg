@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="328" height="110" viewBox="72 430 328 110" role="img">
+<title>阅读节选 · AI 怎么知道“苹果”是手机还是水果</title>
+<style>
+  text{font-family:Menlo,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei",monospace}
+  .sans{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+  .boot{opacity:0}
+  @media(prefers-reduced-motion:no-preference){
+    .boot{animation:leave .18s 4.55s backwards}
+    .desktop{animation:arrive .22s 4.7s backwards}
+    .line{animation:arrive .17s backwards}
+    @keyframes leave{from{opacity:1}to{opacity:0}}
+    @keyframes arrive{from{opacity:0}to{opacity:1}}
+  }
+</style>
+<rect x="72" y="430" width="328" height="110" rx="0" fill="#f0f4f7" stroke="none"/>
+<g class="boot"><rect x="0" y="430" width="400" height="110" rx="0" fill="#fbfcfd" stroke="none"/><g class="line" style="animation-delay:2450ms"><text x="15" y="473.0" font-size="16" fill="#2c60d6" font-weight="600" class="" text-anchor="start" textLength="182.4" lengthAdjust="spacingAndGlyphs">BennyPan@studio ~ %</text><text x="207.0" y="473.0" font-size="16" fill="#192639" font-weight="400" class="" text-anchor="start">echo $FOCUS</text></g><g class="line" style="animation-delay:2830ms"><text x="15" y="515.0" font-size="17" fill="#192639" font-weight="400" class="" text-anchor="start">AI 智能体 × 创作工具 × 人机交互</text></g></g><g class="desktop"><rect x="73" y="54" width="320" height="595" rx="13" fill="#e4ebf2" stroke="none"/><rect x="73" y="53" width="320" height="596" rx="13" fill="#fff" stroke="#d4dfe9"/><rect x="74" y="54" width="318" height="46" rx="12" fill="#f8fafc" stroke="none"/><rect x="74" y="87" width="318" height="13" rx="0" fill="#f8fafc" stroke="none"/><path d="M73 99H393" fill="none" stroke="#d4dfe9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/><path d="M90 431H377" fill="none" stroke="#d4dfe9" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/><text x="90" y="456.0" font-size="16" fill="#53657c" font-weight="400" class="sans" text-anchor="start">注意力机制</text><text x="90" y="489.15" font-size="19" fill="#192639" font-weight="600" class="sans" text-anchor="start">AI 怎么知道“苹果”</text><text x="90" y="516.15" font-size="19" fill="#192639" font-weight="600" class="sans" text-anchor="start">是手机还是水果</text><g transform="translate(355 474.0) scale(0.9167)"><path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="#2c60d6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/></g></g>
+</svg>

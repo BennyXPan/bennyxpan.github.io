@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="110" viewBox="0 100 72 110" role="img">
+<title>首页</title>
+<style>
+  text{font-family:Menlo,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei",monospace}
+  .sans{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+  .boot{opacity:0}
+  @media(prefers-reduced-motion:no-preference){
+    .boot{animation:leave .18s 4.55s backwards}
+    .desktop{animation:arrive .22s 4.7s backwards}
+    .line{animation:arrive .17s backwards}
+    @keyframes leave{from{opacity:1}to{opacity:0}}
+    @keyframes arrive{from{opacity:0}to{opacity:1}}
+  }
+</style>
+<rect x="0" y="100" width="72" height="110" rx="0" fill="#f0f4f7" stroke="none"/>
+<g class="boot"><rect x="0" y="100" width="400" height="110" rx="0" fill="#fbfcfd" stroke="none"/><g class="line" style="animation-delay:180ms"><text x="15" y="136.0" font-size="16" fill="#53657c" font-weight="400" class="" text-anchor="start">[</text><text x="29.4" y="136.0" font-size="16" fill="#168362" font-weight="700" class="" text-anchor="start">OK</text><text x="53.4" y="136.0" font-size="16" fill="#53657c" font-weight="400" class="" text-anchor="start">]</text><text x="72.6" y="136.0" font-size="16" fill="#53657c" font-weight="400" class="" text-anchor="start">加载作品集 portfolio.app</text></g><g class="line" style="animation-delay:485ms"><text x="15" y="182.0" font-size="16" fill="#53657c" font-weight="400" class="" text-anchor="start">[</text><text x="29.4" y="182.0" font-size="16" fill="#168362" font-weight="700" class="" text-anchor="start">OK</text><text x="53.4" y="182.0" font-size="16" fill="#53657c" font-weight="400" class="" text-anchor="start">]</text><text x="72.6" y="182.0" font-size="16" fill="#53657c" font-weight="400" class="" text-anchor="start">载入产品　云帆 · 拾忆 · 游稿</text></g></g><g class="desktop"><path d="M6 100v110" fill="none" stroke="#ccdae6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 3"/><rect x="3" y="122.0" width="5" height="42" rx="2" fill="#2c60d6" stroke="none"/><rect x="15" y="122.0" width="42" height="42" rx="12" fill="#e6efff" stroke="#c9dcff"/><g transform="translate(24 131.0) scale(1.0000)"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M16 10a4 4 0 1 1-8 0 4 4 0 1 1 8 0M5 19q7-9 14 0" fill="none" stroke="#2c60d6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/></g><text x="36" y="185.0" font-size="16" fill="#2c60d6" font-weight="600" class="sans" text-anchor="middle">首页</text></g>
+</svg>

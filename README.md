@@ -26,6 +26,6 @@
 
 [启动终端](https://bennyxpan.github.io/os/)逐行显示介绍，随后自动进入[个人桌面](https://bennyxpan.github.io/os/#about)。按 Enter 可提前进入。桌面的「全部项目」打开[六个项目的直达列表](https://bennyxpan.github.io/os/#projects)。「产品」和「工具」保留文字介绍和体验链接。[公众号精选](https://bennyxpan.github.io/os/#notes)收录三篇 Ask Benny 文章的站内阅读版，图文来自作者的公众号原稿，与微信后台独立维护。按 `/` 输入 `open notes` 可打开文章目录。底栏只识别站内导航。
 
-GitHub 个人主页通过带有原生链接的 SVG 显示同一段启动与桌面动画。在仓库根目录运行 `python3 tools/render-profile.py` 可重新生成图形，标准输出是个人主页仓库的 README。上线时先发布本站的资源，再更新个人主页。
+GitHub 个人主页的浅色终端自动切换到个人介绍。产品、工具和三篇公众号文章均使用 GitHub 原生折叠区，正文与配图留在主页内。仅底部的「展开」进入完整桌面。在仓库根目录运行 `python3 tools/render-profile.py` 可重新生成图形，标准输出是个人主页仓库的 README。上线时先发布本站的资源，再更新个人主页。
 
 终端入口与侧栏布局参考 [HiWhaleW](https://hiwhalew.github.io/)。页面、图标和交互使用本站代码实现，项目演示与个人网站共用。

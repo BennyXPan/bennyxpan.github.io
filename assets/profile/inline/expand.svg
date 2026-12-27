@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="44" viewBox="0 0 110 44" role="img">
+<style>
+  text{font-family:Menlo,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei",monospace}
+  .sans{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+  .boot{opacity:0}
+  @media(prefers-reduced-motion:no-preference){
+    .boot{animation:leave .2s 4.55s backwards}
+    .profile{animation:arrive .25s 4.7s backwards}
+    .line{animation:arrive .17s backwards}
+    @keyframes leave{from{opacity:1}to{opacity:0}}
+    @keyframes arrive{from{opacity:0}to{opacity:1}}
+  }
+</style><rect x="1" y="1" width="108" height="42" rx="9" fill="#edf4ff" stroke="#c5d8f9"/><text x="20" y="28" font-size="17" fill="#285ed2" font-weight="600" class="sans" text-anchor="start">展开</text><path d="M72 14h10v10m0-10L68 28M76 30H66V20" fill="none" stroke="#285ed2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

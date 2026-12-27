@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 206 130" fill="none">
+<!-- The clinic mascot, a calico cat and a retriever. -->
+<circle cx="116" cy="94" r="76" fill="#fff0c7"/>
+<g fill="#9cd7bf">
+<path d="M22 130Q-9 84 7 86q12 1 20 30Q13 48 29 69q7 8 5 33l9-15-1 43M183 130q29-33 20-38-5-3-17 12 19-50 3-44-13 5-14 35l-11-21 1 56"/>
+</g>
+<g stroke="#458b78" stroke-width="1.4" stroke-linecap="round">
+<path d="m16 102 15 28-4-43m155-1-9 44 21-25"/>
+</g>
+<g fill="#fffdf5"><circle cx="46" cy="27" r="14"/><circle cx="32" cy="32" r="10"/><rect x="24" y="28" width="48" height="14" rx="7"/></g>
+<g stroke-width="4" stroke-linecap="round"><path d="M179 15v13m-6.5-6.5h13M9 52v9m-4.5-4.5h9" stroke="#459c87"/><path d="M76 7v9m-4.5-4.5h9M197 36v6m-3-3h6" stroke="#e8a34b"/></g>
+<g stroke="#3d382e" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.3">
+<!-- dog -->
+<path d="M168 130q-3-42-44-40t-42 40" fill="#f5b357"/>
+<path d="M103 133q6-32 22-31 20 0 23 31" fill="#fffbf1" stroke="none"/>
+<path d="M96 94q30 17 60-1l-3 12q-30 12-54 0Z" fill="#2b9d89"/>
+<circle cx="129" cy="111" r="6" fill="#ffcf56"/>
+<path d="M81 66q-1-43 42-43 43-1 46 44 10 36-41 38-56 2-47-39Z" fill="#ffbf62"/>
+<path d="M114 34q2-14 13-10c9 2 5 14 8 28 2 14 21 14 20 32-1 24-62 26-59 0 2-14 16-18 17-34Z" fill="#fffbf1" stroke="none"/>
+<path d="M102 32C95 23 80 28 72 44c-9 19-6 42 5 44 15 1 15-33 25-56ZM148 32q11-12 25 9c13 23 11 43 2 45-15 2-19-41-27-54Z" fill="#b76a35"/>
+<path d="M100 36q-8 15-13 33m64-32 10 25" stroke="#915331" stroke-width="2"/>
+<g fill="#332f29" stroke="none"><ellipse cx="105" cy="61" rx="3.4" ry="4.7"/><ellipse cx="144" cy="61" rx="3.4" ry="4.7"/><path d="M117 71q1-6 14-3 7 4-6 10-8-3-8-7Z"/></g>
+<path d="M118 85q1 13 8 11t7-12" fill="#f98877"/><path d="M112 81q6 10 13-3 7 13 14 3"/>
+<path d="M99 47l7-2m36 0 6 2" stroke="#865025" stroke-width="3"/>
+<path d="M97 72h6m45 0h6" stroke="#fa9574" stroke-width="5"/>
+<!-- cat -->
+<path d="M33 133q1-23 28-24 27 0 32 24" fill="#fffdf7"/>
+<path d="M27 82 30 48q1-3 4-1l19 14q8-2 17 0l19-14q4-2 5 3l3 33c11 40-81 43-70-1Z" fill="#fffdf7"/>
+<path d="M32 72l2-19 14 11Z" fill="#ffb2a0" stroke="none"/>
+<path d="M70 63 90 49q2 0 2 3l3 29q-24 3-25-18ZM30 73q8-3 13-3 0 13-15 18Z" fill="#eda55a" stroke="none"/>
+<path d="M88 55 78 64l12 5" fill="#ffb09a" stroke="none"/>
+<path d="M42 86q5-8 10 0m20 0q5-8 10 0M55 94q4 7 7-1 4 8 8 1M18 89l15 3m-13 6 14-2m72-7-14 3m12 6-13-2"/>
+<path d="M59 91h6l-3 2Z" fill="#3d382e"/>
+<path d="M39 94h6m34 0h6" stroke="#ffbdac" stroke-width="4"/>
+<path d="M44 111q18 7 36-1l-2 7q-17 7-32 1Z" fill="#fa8667"/><circle cx="63" cy="122" r="5" fill="#ffdb67"/>
+</g></svg>

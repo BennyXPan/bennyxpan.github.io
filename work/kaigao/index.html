@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>开稿 · AI 原型决策助手</title>
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#brief">跳到需求输入</a>
+<header class="top">
+  <div class="brand"><img src="mark.svg" width="34" height="34" alt="">开稿<span>AI 原型决策助手</span></div>
+  <nav aria-label="工具">
+    <span id="availability" class="availability">公开示例 · 规则分析</span>
+    <button id="metrics"><i data-icon="chart-no-axes-column"></i>模型评测</button>
+    <button id="guide"><i data-icon="book-open"></i>使用指南</button>
+  </nav>
+</header>
+<main>
+  <aside aria-label="需求与决策">
+    <section>
+      <div class="row section-title">
+        <h2><span class="step">01</span><label for="brief">输入需求</label></h2>
+        <button id="samples" class="link" aria-haspopup="dialog"><i data-icon="layers"></i><span id="exampleName">需求样例</span><i data-icon="chevron-down"></i></button>
+      </div>
+      <form id="input" novalidate>
+        <textarea id="brief" maxlength="300" rows="3" placeholder="描述宠主如何在宠物医院预约门诊…" aria-describedby="inputError" spellcheck="false"></textarea>
+        <div class="row">
+          <small id="counter">0 / 300</small>
+          <button type="submit" id="analyze" class="primary"><i data-icon="sparkles"></i>规则分析</button>
+        </div>
+      </form>
+      <p id="inputError" class="error" role="alert"></p>
+    </section>
+    <section class="evidence">
+      <div class="row section-title">
+        <h2><span class="step">02</span>决策依据</h2>
+        <button id="correct" class="link" hidden><i data-icon="pencil-line"></i>校正判断</button>
+      </div>
+      <div id="findings" aria-live="polite"></div>
+    </section>
+    <section id="pick" hidden>
+      <div class="row section-title"><h2><span class="step">03</span>选择方案</h2><button id="revise" class="link" hidden>编辑理由</button><a class="jump" href="#workspace">试用原型<i data-icon="arrow-down"></i></a></div>
+      <p class="question">林医生今天约满了，宠主更愿意怎么做？</p>
+      <div class="options" role="group" aria-label="确定预约优先级">
+        <button id="chooseA" class="choice" aria-pressed="false"><span class="letter">A</span>换位医生，今天就诊<span class="radio"></span></button>
+        <button id="chooseB" class="choice b" aria-pressed="false"><span class="letter">B</span>保留林医生，改天就诊<span class="radio"></span></button>
+      </div>
+      <div id="decisionNote" hidden>
+        <label for="note" class="sr">选择理由</label>
+        <p id="conflict" class="warning"></p>
+        <p id="noteRead"></p><textarea id="note" rows="2" maxlength="300" hidden></textarea>
+      </div>
+    </section>
+    <div class="delivery" id="delivery" hidden>
+      <button class="primary" id="review"><i data-icon="file-text"></i>查看设计说明<i data-icon="arrow-right"></i></button>
+      <p id="selectionHint" role="status"></p>
+    </div>
+  </aside>
+  <section class="workspace" id="workspace" aria-labelledby="project">
+    <div id="canvas" hidden>
+      <div class="toolbar">
+        <h1 id="project">宠物医院预约页</h1>
+        <div class="tools">
+          <div class="segment" role="group" aria-label="对比方式">
+            <button id="try" aria-pressed="true"><i data-icon="columns-2"></i>交互原型</button>
+            <button id="compare" aria-pressed="false"><i data-icon="table-2"></i>取舍对比</button>
+          </div>
+          <button id="reset"><i data-icon="rotate-ccw"></i>重置试用</button>
+        </div>
+      </div>
+      <div id="playground">
+        <div class="mobile-switch segment" role="group" aria-label="要试用的原型">
+          <button id="showA" aria-pressed="true">A　时间优先</button><button id="showB" aria-pressed="false">B　医生优先</button>
+        </div>
+        <div class="pair">
+          <article id="A" aria-label="A 时间优先">
+            <div class="cap"><span class="letter">A</span><h2>时间优先</h2><span class="adopted"><i data-icon="check"></i>已选择</span></div>
+            <p class="trade">先看可约时段，尽快就诊，可能需要换医生。</p>
+            <div class="phone"></div>
+          </article>
+          <article id="B" class="b" aria-label="B 医生优先">
+            <div class="cap"><span class="letter">B</span><h2>医生优先</h2><span class="adopted"><i data-icon="check"></i>已选择</span></div>
+            <p class="trade">先找熟悉的医生，复诊更连贯，可能要等。</p>
+            <div class="phone"></div>
+          </article>
+        </div>
+        <div class="tip"><button id="scenario" class="link"><i data-icon="mouse-pointer-click"></i>试试医生约满</button>
+          <span id="tipText">两版共用虚构排班，试约不会产生订单。</span></div>
+      </div>
+      <div id="matrix" hidden></div>
+      <a class="jump back" href="#pick"><i data-icon="arrow-right"></i>返回选择方案</a>
+    </div>
+    <div id="placeholder"></div>
+    <p id="announce" role="status" class="sr"></p>
+  </section>
+</main>
+<dialog id="dialog" aria-labelledby="title">
+  <div class="dialog-title row"><h2 id="title"></h2><button id="close" aria-label="关闭"><i data-icon="x"></i></button></div>
+  <div id="body"></div>
+</dialog>
+</body>
+</html>

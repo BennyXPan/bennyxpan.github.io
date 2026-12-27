@@ -1,19 +1,22 @@
-# 潘新宙 · AI 产品经理
+# 潘新宙 · BennyPan
 
-[个人网站](https://bennyxpan.github.io/) · [项目作品](https://bennyxpan.github.io/projects.html) · [关于我](https://bennyxpan.github.io/about.html)
+[个人网站](https://bennyxpan.github.io/) · [作品目录](https://bennyxpan.github.io/projects.html) · [关于我](https://bennyxpan.github.io/about.html)
 
-[映物](https://github.com/BennyXPan/yingwu-product-agent) 是我的商品图创作工具。[拾证](trace/) 基于 PM Agent Team 的报告组件二次开发。另外四个交互原型按下表中的方向独立实现。这五个工具和原型在浏览器内运行，不连接模型或采集服务。
+这里收录了六个可在浏览器中操作的公开示例。无需登录或启动本地服务。请使用示例材料，避免在共用设备上保存私人信息。
 
-| 工具与原型 | 上游或方向参考 |
-| --- | --- |
-| [拾证 · 需求评审台](https://bennyxpan.github.io/projects.html?id=trace) | [PLA-yi/PM_Agent_Team](https://github.com/PLA-yi/PM_Agent_Team) |
-| [回声 · 评论洞察](https://bennyxpan.github.io/projects.html?id=echo) | [PLA-yi/social-media-scraper](https://github.com/PLA-yi/social-media-scraper) |
-| [织序 · 调研任务编排](https://bennyxpan.github.io/projects.html?id=relay) | [PLA-yi/Social-Media-Scraper-Skills](https://github.com/PLA-yi/Social-Media-Scraper-Skills) |
-| [听潮 · 直播问答台](https://bennyxpan.github.io/projects.html?id=pulse) | [PLA-yi/LiveScope](https://github.com/PLA-yi/LiveScope) |
-| [造境 · 关卡草图](https://bennyxpan.github.io/projects.html?id=tiles) | [Innate-Labs/Noobi.ai](https://github.com/Innate-Labs/Noobi.ai) |
+| 项目 | 可以试什么 | 公开版范围 |
+| --- | --- | --- |
+| [云帆 Work](https://bennyxpan.github.io/work/yunfan/) | 查审批进度、看单据、体验图片编辑 | 模拟办公数据，不访问企业账号 |
+| [商品图翻译](https://bennyxpan.github.io/work/localize/) | 切换站点、发现错规格、换图并导出报告 | 合成素材与预先保存的翻译和 OCR 记录 |
+| [拾忆](https://bennyxpan.github.io/work/shiyi/) | 从问题检索原文、加星、完成行动 | 12 条示例资料，关键词匹配，进度保存在浏览器 |
+| [游稿](https://bennyxpan.github.io/work/playdraft/) | 调整改编规则、试玩和撤销 | 复用五个游戏草稿和 Canvas 引擎，不生成新游戏 |
+| [定稿](https://bennyxpan.github.io/work/draftline/) | 提取需求、复核 PRD、检查验收项、导出 Markdown | 浏览器规则版，不连接个人模型和飞书 |
+| [开稿](https://bennyxpan.github.io/work/kaigao/) | 对比两套宠物医院预约流程、导出设计说明 | 20 条构造需求的模型历史回放，新输入使用规则分析 |
 
-## 本地预览
+## 维护
 
-直接打开 `index.html`，或在仓库根目录运行 `python3 -m http.server 8000 --bind 127.0.0.1`。无需安装项目依赖。
+在仓库根目录运行 `python3 -m http.server 8000 --bind 127.0.0.1`，打开 [本地作品目录](http://127.0.0.1:8000/projects.html)。GitHub Pages 从 main 根目录发布。目录和介绍使用静态 HTML，作品截图位于 `assets/previews/`。每个 `work/` 子目录是独立的网页发布版本。部分脚本和样式是构建产物。旧分享地址保留兼容入口。
 
-项目内容和顺序由 `projects.js` 管理，拾证的构建说明位于 [trace](trace/)，其他交互逻辑位于 `js/studio.js`。Manrope 字体使用 [SIL Open Font License](assets/Manrope-OFL.txt)。
+## 来源
+
+定稿的组件决策逻辑移植自 [Agent Workshop](https://github.com/hubooooooo/agent-workshop)，工作流程参考 [Idea to Launch Kit](https://github.com/hubooooooo/idea-to-launch-kit)。许可随 [定稿](work/draftline/THIRD_PARTY.txt)、[云帆](work/yunfan/)、[开稿](work/kaigao/LUCIDE-LICENSE.txt) 和 [游稿](work/playdraft/ACORN-LICENSE.txt) 一并保留。网站的 Manrope 字体使用 [SIL Open Font License](assets/Manrope-OFL.txt)。

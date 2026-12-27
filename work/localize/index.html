@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>跨境商品图翻译工作台 · 交付检查</title><link rel="stylesheet" href="style.css"><script type="module" src="review.js"></script></head>
+<body>
+<header><div><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect fill="#166657" width="32" height="32" rx="8"/><path d="M7 7h13v5H12v9H7z" fill="#a4ebcd"/><path d="M13 25v-5h7v-9h5v14z" fill="#fff"/></svg><b>商品图翻译</b><span>交付检查</span><a href="../../projects.html">全部作品 ↗</a></div></header>
+<main>
+<div class="intro"><div><small>跨境商品图翻译工作台　/　公开示例</small><h1>轻便水杯 <span>B350</span></h1><p>切换站点，核对原图、译稿和成图中的商品规格。</p></div>
+<button id="export">下载复核报告 ↓</button></div>
+<section><aside><div class="row"><b>待核对批次</b><small id="counter"></small></div><nav aria-label="选择素材"></nav><p>本批使用合成样图和已保存的翻译、OCR 结果。示例规则仅用于演示，不连接店铺或发布商品。</p></aside>
+<article><div class="row"><div><small id="sku"></small><h2 id="site"></h2></div><b class="tag" id="state"></b></div>
+<div class="pair"><figure><figcaption>中文原图</figcaption><img alt="NORI 轻便水杯 350 mL 原始样图" src="source.png"></figure><figure id="output"><figcaption id="caption"></figcaption><img alt="" id="proof"><p id="draft" hidden></p></figure></div>
+<div class="copy"><small>原始规格</small><b>350 mL</b><small id="lang"></small><span id="translation"></span><small>成图识别</small><span id="detected"></span></div>
+<div role="status" id="note"></div>
+<div class="actions"><button id="action"></button><button id="reset">重置本条</button><a id="save" hidden download="B350-sample.png">下载示例图 ↓</a></div>
+</article></section>
+</main></body></html>

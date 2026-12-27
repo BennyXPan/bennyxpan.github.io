@@ -10,9 +10,8 @@
   <link rel="stylesheet" href="css/site.css">
   <link rel="stylesheet" href="css/studio.css">
   <script defer src="js/site.js"></script>
-  <script defer src="projects.js"></script>
-  <script defer src="js/studio.js"></script>
-  <script defer src="js/projects-view.js"></script>
+  <link rel="stylesheet" href="css/showcase.css">
+  <script defer src="js/deep-links.js"></script>
 </head>
 <body id="top" class="subpage projects-page">
   <header class="site-head">
@@ -28,11 +27,44 @@
   </header>
   <main class="wrap projects-main" id="projects">
     <h1 class="page-title">项目作品</h1>
-    <div class="project-cover">
-      <div class="waiting">
-        <a class="text-link" href="https://bennyxpan.github.io/yingwu-product-agent/">映物 · 商品图 Agent ↗</a>
-        <noscript><p>请开启 JavaScript 体验需求评审台和四个交互原型。</p></noscript>
-      </div>
+    <p class="showcase-intro">六个可以直接操作的网页示例。选择一件作品，试着做一次决定。</p>
+    <div class="work-list showcase">
+      <a class="work-item" href="work/yunfan/" id="yunfan">
+        <div class="work-art"><img src="assets/previews/yunfan.jpg" width="1460" height="920" alt="云帆 Work 的办公任务入口和审批进度"></div>
+        <small>01　/　办公助手</small>
+        <h2>云帆 Work<i class="arrow" aria-hidden="true"></i></h2>
+        <p>把「我的报销到哪了」变成一条可追溯的审批记录。打开审批进度，查看当前处理人和已完成的步骤。</p>
+      </a>
+      <a class="work-item" href="work/localize/" id="localize">
+        <div class="work-art"><img src="assets/previews/localize.jpg" width="1460" height="920" alt="水杯原图与译后规格对照"></div>
+        <small>02　/　跨境电商</small>
+        <h2>商品图翻译<i class="arrow" aria-hidden="true"></i></h2>
+        <p>350 mL 的水杯，译完怎么变成了 3500 mL？切换站点，对照原图和成图，纠正规格后下载复核报告。</p>
+      </a>
+      <a class="work-item" href="work/shiyi/" id="shiyi">
+        <div class="work-art"><img src="assets/previews/shiyi.jpg" width="1460" height="920" loading="lazy" alt="拾忆的原文检索和收藏卡片"></div>
+        <small>03　/　个人知识库</small>
+        <h2>拾忆<i class="arrow" aria-hidden="true"></i></h2>
+        <p>输入「水杯规格」，从命中的片段回到完整笔记。给值得重读的内容加星，或勾选一件读完就能做的事。</p>
+      </a>
+      <a class="work-item" href="work/playdraft/" id="playdraft">
+        <div class="work-art"><img src="assets/previews/playdraft.jpg" width="1460" height="920" loading="lazy" alt="游稿的游戏画面与规则编辑器"></div>
+        <small>04　/　游戏创作</small>
+        <h2>游稿<i class="arrow" aria-hidden="true"></i></h2>
+        <p>打开《珊瑚巡游》，改变需要收集的珍珠数量，再试玩一局。可以随时撤销改动，比较两版的节奏。</p>
+      </a>
+      <a class="work-item" href="work/draftline/" id="draftline">
+        <div class="work-art"><img src="assets/previews/draftline.jpg" width="1460" height="920" loading="lazy" alt="定稿的需求输入区和项目列表"></div>
+        <small>05　/　产品工作台</small>
+        <h2>定稿<i class="arrow" aria-hidden="true"></i></h2>
+        <p>从一个想法开始，把需求整理成可以逐条确认的 PRD。修改功能范围，再核对技术方案和验收清单。</p>
+      </a>
+      <a class="work-item" href="work/kaigao/" id="kaigao">
+        <div class="work-art"><img src="assets/previews/kaigao.jpg" width="1460" height="920" loading="lazy" alt="开稿的决策依据与两种预约流程"></div>
+        <small>06　/　原型决策</small>
+        <h2>开稿<i class="arrow" aria-hidden="true"></i></h2>
+        <p>林医生今天约满，换个医生，还是改天再来？亲手试用两套预约流程，对照判断依据，再写下你的选择。</p>
+      </a>
     </div>
   </main>
   <footer class="site-foot wrap">

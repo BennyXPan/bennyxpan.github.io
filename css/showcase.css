@@ -1,0 +1,11 @@
+.projects-main>.page-title{margin-bottom:12px}
+.showcase-intro{font-size:var(--body);color:var(--muted);margin-bottom:clamp(32px,5vh,68px);line-height:1.8}
+.showcase .work-art{border-radius:14px;aspect-ratio:1.64;background:linear-gradient(125deg,var(--a),var(--b));padding:6% 7% 0;align-items:end;position:relative}
+.showcase .work-art img{height:auto;object-fit:contain;border-radius:8px 8px 0 0;box-shadow:0 10px 28px #0004;align-self:end}
+.showcase .work-item:focus-visible{outline:2px solid #eee;outline-offset:8px}
+#yunfan{--a:#8395b0;--b:#d3dce8}#localize{--a:#b7d8cf;--b:#5c918b}#shiyi{--a:#c9bbab;--b:#f0dca2}
+#playdraft{--a:#7864a0;--b:#b8a7e7}#draftline{--a:#5a9684;--b:#bbe6dc}#kaigao{--a:#d8decc;--b:#a9b6a9}
+.showcase small{display:block;font-size:14px;color:#d1bfa9;letter-spacing:.03em;margin-top:24px}
+.showcase .work-item h2{margin-top:6px}
+.showcase .work-item p{max-width:36em;line-height:1.8}
+@media(max-width:600px){.showcase .work-art{border-radius:10px}.showcase small{margin-top:16px;font-size:13px}}

@@ -3,6 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <script>
+    (() => {
+      const cases = {product:'leo', ux:'yunfan', prototype:'draftline', aigc:'traceeval'};
+      const old = location.hash.slice(1);
+      location.replace(Object.hasOwn(cases, old) ? '/#projects/' + cases[old] : '/#about');
+    })();
+  </script>
   <title>关于我 · 潘新宙</title>
   <meta name="description" content="潘新宙 BennyPan，AI 产品经理。专注于生成式 AI 与智能体的产品化，探索人机协作如何提升创作效率与决策质量。">
   <meta name="theme-color" content="#050505">

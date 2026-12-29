@@ -1,6 +1,6 @@
 # 潘新宙 · BennyPan
 
-[个人网站](https://bennyxpan.github.io/) · [项目作品](https://bennyxpan.github.io/projects.html) · [关于我](https://bennyxpan.github.io/about.html) · [Ask Benny](https://bennyxpan.github.io/BennyXPan/#notes)
+[个人网站](https://bennyxpan.github.io/) · [项目作品](https://bennyxpan.github.io/#projects) · [关于我](https://bennyxpan.github.io/#about) · [Ask Benny](https://bennyxpan.github.io/#articles)
 
 | 项目 | 可以看什么 | 公开版范围 |
 | --- | --- | --- |
@@ -13,7 +13,7 @@
 
 ## 维护
 
-GitHub Pages 从 main 分支根目录发布。个人站目录和介绍使用静态 HTML。项目截图来自站内 `assets/previews/` 和[作品集仓库](https://github.com/BennyXPan/BennyXPan/tree/main/docs/images)，理稿和循迹的公开内容也由该仓库发布。旧版分享入口保留跳转。请使用示例材料，避免在共用设备上保存私人信息。
+GitHub Pages 从 main 分支根目录发布。从首页探索光门和[项目书架](https://bennyxpan.github.io/#homeProjects)，或直接访问[项目库](https://bennyxpan.github.io/#projects)、[文章](https://bennyxpan.github.io/#articles)和[工具包](https://bennyxpan.github.io/#skills)。书架与项目详情共用 `js/content.js`，案例配图在 `assets/cases/`。改动脚本或样式后同步更新首页引用的内容版本。旧版分享入口保留跳转。请使用示例材料，避免在共用设备上保存私人信息。
 
 ## 来源与许可
 

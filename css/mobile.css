@@ -1,0 +1,277 @@
+@media (max-width: 1060px) {
+  .caseTop {
+    gap: 4vw;
+    grid-template-columns: 42% minmax(0, 1fr);
+  }
+  .caseCopy .btn {
+    padding: 0 20px;
+  }
+  .caseCopy .actions {
+    gap: 16px;
+  }
+}
+@media (max-width: 850px) {
+  .sectionHead .link {
+    font-size: 14px;
+  }
+  .caseTop {
+    grid-template-columns: 100%;
+    gap: 30px;
+  }
+  .caseCopy {
+    padding: 0;
+  }
+  .case h1 {
+    margin: 0.35em 0;
+  }
+  .caseCopy p {
+    margin-top: 10px;
+  }
+  .caseCopy .actions {
+    gap: 26px;
+    margin-top: 24px;
+  }
+  .steps {
+    margin-top: 30px;
+    gap: 16px;
+  }
+  .steps strong {
+    font-size: 19px;
+  }
+  .steps button {
+    font-size: 15px;
+  }
+  .bio {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .bioCopy {
+    z-index: 2;
+    position: relative;
+  }
+  .bioCopy p {
+    max-width: none;
+  }
+  .planet {
+    width: 74%;
+    margin: auto;
+  }
+  .qrblock {
+    gap: 24px;
+  }
+  .contact dd .link {
+    font-size: 21px;
+  }
+  .contact dl > div {
+    gap: 20px;
+  }
+}
+@media (max-width: 620px) {
+  #view {
+    padding-top: calc(var(--header) + 30px);
+  }
+  .heading :is(h1, h2) {
+    font-size: 41px;
+  }
+  .heading sup {
+    font-size: 13px;
+  }
+  .label {
+    font-size: 11px;
+    gap: 9px;
+    letter-spacing: 0.08em;
+  }
+  .label:before {
+    width: 19px;
+  }
+  .sectionHead .link {
+    font-size: 13px;
+    gap: 6px;
+  }
+  .sectionHead {
+    gap: 10px;
+  }
+  .btn {
+    font-size: 14px;
+    min-height: 46px;
+    gap: 12px;
+    padding: 0 21px;
+  }
+  .back {
+    font-size: 14px;
+  }
+  .stageCtl {
+    justify-content: space-between;
+  }
+  .steps {
+    display: block;
+  }
+  .steps button {
+    display: grid;
+    grid-template-columns: 28px 1fr;
+    column-gap: 10px;
+    row-gap: 8px;
+    align-items: center;
+    margin-top: 22px;
+  }
+  .steps strong {
+    margin: 0;
+  }
+  .steps button span:last-child {
+    grid-column: 2;
+  }
+  .scope {
+    margin-top: 42px;
+    align-items: start;
+    flex-direction: column;
+    padding: 28px 0;
+  }
+  .next {
+    gap: 15px;
+    font-size: 18px;
+  }
+  .noteList {
+    margin-top: 26px;
+  }
+  .qrblock {
+    align-items: start;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 45px;
+  }
+  .qrblock img {
+    width: 145px;
+  }
+  .qrblock .actions {
+    gap: 20px;
+  }
+  .qrblock .link {
+    font-size: 14px;
+  }
+  .endLinks {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 24px;
+    margin-top: 68px;
+  }
+  .endLinks a {
+    font-size: 24px;
+  }
+  .reading .lead {
+    font-size: 20px;
+  }
+  .reading h1 {
+    font-size: 34px;
+  }
+  .reading h2 {
+    font-size: 23px;
+  }
+  .reading p {
+    font-size: 16px;
+  }
+  .related {
+    gap: 18px;
+  }
+  .related .link {
+    font-size: 14px;
+  }
+  .toolArt i {
+    border-width: 0.7px;
+  }
+  .pageLead {
+    font-size: 15px;
+  }
+  .bio h1 {
+    font-size: 44px;
+  }
+  .bio h2 {
+    font-size: 21px;
+  }
+  .bioCopy p {
+    font-size: 16px;
+  }
+  .bio .planet {
+    width: 97%;
+    margin: 16px 0 0;
+    overflow: hidden;
+  }
+  .bio .planet:before {
+    transform: none;
+  }
+  .contact {
+    margin-top: 0;
+  }
+  .contact h1 {
+    font-size: 60px;
+  }
+  .contact dl {
+    margin-top: 42px;
+  }
+  .contact dl > div {
+    position: relative;
+    display: block;
+    padding: 21px 0 15px;
+    min-height: 84px;
+  }
+  .contact dt {
+    font-size: 13px;
+  }
+  .contact dd .link,
+  .contact dd > button:not(.circle) {
+    font-size: clamp(17px, 4.8vw, 25px);
+    letter-spacing: -0.045em;
+    gap: 7px;
+    min-height: 44px;
+  }
+  .contact dd {
+    gap: 8px;
+  }
+  .contact dd .circle {
+    position: absolute;
+    right: 0;
+    top: 32px;
+  }
+}
+@media (max-width: 379px) {
+  .contact dd .link {
+    font-size: 16px;
+  }
+}
+@media (max-height: 649px) and (min-width: 620px) and (max-aspect-ratio: 6/5) {
+  .intro {
+    top: 105px;
+  }
+  .intro h1 {
+    font-size: 9.4svh;
+  }
+  .intro .actions {
+    margin-top: 3svh;
+    gap: 12px;
+  }
+  .intro p {
+    margin: 16px 0;
+  }
+  .intro .btn {
+    min-height: 44px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .toolArt i {
+    animation: none;
+  }
+}
+
+#venus {
+  touch-action: pan-y;
+  cursor: grab;
+}
+#venus:active {
+  cursor: grabbing;
+}
+#venus.fallback {
+  background: radial-gradient(circle at 62% 36%, #ffe3a4, #b36a2a 24%, #271905 56%, #050505 67%);
+  border-radius: 50%;
+  width: 70%;
+  height: auto;
+}

@@ -1,92 +1,161 @@
 <!doctype html>
 <html lang="zh-CN">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>潘新宙 · AI 产品经理</title>
-  <meta name="description" content="潘新宙 BennyPan，AI 产品经理。专注于智能体与创作工具，探索 AI 在产品调研和内容创作中的应用。">
-  <meta name="theme-color" content="#050505">
-  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/site.css">
-  <link rel="stylesheet" href="css/portrait.css">
-  <script defer src="js/site.js"></script>
-</head>
-<body id="top">
-  <main>
-    <section class="hero" aria-labelledby="headline">
-      <div class="scene" aria-hidden="true">
-        <video class="door" muted loop playsinline preload="metadata" poster="assets/doorway.jpg" disablepictureinpicture>
-          <source src="assets/doorway.mp4" type="video/mp4">
-        </video>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#070706" />
+    <meta
+      name="description"
+      content="潘新宙 BennyPan，AI 产品经理。体验智能体、创作工具及工作流原型，阅读 Ask Benny 的公众号文章，下载 AI 产品评审工具包。"
+    />
+    <title>BennyPan · 潘新宙 | AI 产品经理</title>
+    <link rel="icon" href="assets/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/main.css?v=57c57de35f" />
+    <link rel="stylesheet" href="css/pages.css?v=530240a702" />
+    <link rel="stylesheet" href="css/mobile.css?v=79ad331aa8" />
+    <link rel="stylesheet" href="css/motion.css?v=7864748019" />
+    <script defer src="js/content.js?v=cb58305eab"></script>
+    <script defer src="js/articles.js?v=23e418f384"></script>
+    <script defer src="js/field.js?v=1d3ca144ae"></script>
+    <script defer src="js/planet.js?v=db3623b819"></script>
+    <script defer src="js/figures.js?v=cbb9d84481"></script>
+    <script defer src="js/covers.js?v=ab3e4d0269"></script>
+    <script defer src="js/gallery.js?v=5b89b71112"></script>
+    <script defer src="js/main.js?v=288f107130"></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#content">跳到正文</a>
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      style="position: absolute; width: 0; height: 0; overflow: hidden"
+      aria-hidden="true"
+    >
+      <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14" /></symbol>
+      <symbol id="right" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8" /></symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19m-7-7 7 7 7-7" /></symbol>
+      <symbol id="copy" viewBox="0 0 24 24">
+        <rect x="8" y="8" width="12" height="13" rx="2" />
+        <path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1" />
+      </symbol>
+      <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5" /></symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="M5 5 19 19M19 5 5 19" /></symbol>
+      <symbol id="play" viewBox="0 0 24 24">
+        <path fill="currentColor" stroke="none" d="M6 3 21 12 6 21Z" />
+      </symbol>
+        <symbol id="grid" viewBox="0 0 24 24">
+        <path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z" />
+      </symbol>
+    </svg>
+    <header id="header">
+      <a class="brand" href="#home" aria-label="BennyPan 首页">
+        <img src="assets/mark.svg" width="23" height="35" alt="" />
+        BennyPan
+      </a>
+      <nav id="nav" aria-label="主导航">
+        <a href="#projects">项目</a>
+        <a href="#articles">文章</a>
+        <a href="#tools" lang="en">Skills</a>
+        <a href="#about">关于我</a>
+        <a class="mobileOnly" href="contact.html">联系我</a>
+      </nav>
+      <div class="rightHead">
+        <a class="mobileSkills" href="#tools" lang="en">Skills</a>
+        <a class="headCta" href="contact.html">
+          联系我
+          <svg><use href="#out" /></svg>
+        </a>
+        <button type="button" id="menu" aria-label="打开导航" aria-expanded="false" aria-controls="nav">
+          <i></i>
+          <i></i>
+        </button>
       </div>
-      <header class="site-head">
-        <a class="brand" href="index.html" aria-label="BennyPan 潘新宙 · 首页"><img src="assets/mark.svg" width="32" height="49" alt=""><span lang="en">BennyPan</span></a>
-        <nav aria-label="主导航" class="nav" id="navigation">
-          <a href="index.html" aria-current="page">首页</a>
-          <a href="projects.html">项目作品</a>
-          <a href="about.html">关于我</a>
-          <a href="contact.html" class="mobile-contact">联系我</a>
-        </nav>
-        <a href="contact.html" class="pill head-cta">联系我 <i class="arrow" aria-hidden="true"></i></a>
-        <button class="menu-toggle" aria-label="打开导航" aria-controls="navigation" aria-expanded="false"><span></span><span></span></button>
-      </header>
-      <div class="intro">
-        <h1 id="headline" lang="en">AI Product<br>Manager</h1>
-        <p><span>你好，我是潘新宙，AI 产品经理。</span><span>专注于智能体与创作工具。</span></p>
-        <div class="actions">
-          <a class="pill" href="projects.html">查看项目</a>
-          <a class="text-link" href="about.html">关于我 <i class="arrow" aria-hidden="true"></i></a>
+    </header>
+    <main id="content" tabindex="-1">
+      <div id="home">
+        <div id="tunnel">
+          <section id="hero" aria-labelledby="role">
+            <div id="scene" aria-hidden="true">
+              <div id="portal">
+                <video
+                  class="door"
+                  muted
+                  playsinline
+                  loop
+                  preload="none"
+                  poster="assets/doorway.jpg"
+                  disablepictureinpicture
+                  src="assets/doorway.mp4"
+                ></video>
+              </div>
+              <canvas id="fibres"></canvas>
+            </div>
+            <a class="portLink" href="#homeProjects" aria-label="探索个人项目"></a>
+            <div class="intro">
+              <h1 lang="en" id="role">
+                AI Product
+                <br />
+                Manager<span>.</span>
+              </h1>
+              <p>
+                你好，我是潘新宙。
+                <br />
+                专注于 AI 智能体与创作工具。
+              </p>
+              <div class="actions">
+                <a class="btn primary" href="#homeProjects">
+                  探索项目
+                  <svg><use href="#right" /></svg>
+                </a>
+                <a class="link" href="#articles">
+                  阅读文章
+                  <svg><use href="#out" /></svg>
+                </a>
+              </div>
+            </div>
+            <div class="base">
+              <button id="discover" aria-label="滚动探索项目">
+                <span>SCROLL TO EXPLORE</span>
+                <svg><use href="#down" /></svg>
+              </button>
+              <a href="https://github.com/BennyXPan" target="_blank" rel="noopener">
+                GitHub
+                <svg><use href="#out" /></svg>
+              </a>
+            </div>
+          </section>
+          <section id="homeProjects" aria-label="选择项目">
+            <canvas class="thread" aria-hidden="true"></canvas>
+            <div class="fly" role="region" aria-roledescription="项目书架" aria-label="全部个人项目"></div>
+          </section>
         </div>
+        <div id="homeNotes" class="wrap"></div>
       </div>
-      <div class="specialties" role="navigation" aria-label="浏览产品案例">
-        <a href="about.html#product" aria-label="助理记忆">
-          <svg viewBox="0 0 30 31" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M2 0h26a2 2 0 0 1 2 2v27a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zm17.5 5.4a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2z"/></svg>
-          Memory
-        </a>
-        <a href="about.html#ux" aria-label="办公工作流">
-          <svg viewBox="0 0 25 30" fill="currentColor" aria-hidden="true"><path d="M0 2a2 2 0 0 1 2-2h3v30H2a2 2 0 0 1-2-2z"/><path fill-rule="evenodd" d="M9 0a15 15 0 0 1 0 30v-9a6 6 0 0 0 0-12z"/></svg>
-          Workflows
-        </a>
-        <a href="about.html#prototype" aria-label="需求文档">
-          <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="3.1" stroke-linecap="round" aria-hidden="true"><circle cx="14" cy="14" r="12.35"/><path d="M7 21 21 7M5.5 15.5 15.5 5.5"/></svg>
-          Requirements
-        </a>
-        <a href="about.html#aigc" aria-label="智能体评测案例">
-          <svg viewBox="0 0 28 26" fill="currentColor" aria-hidden="true"><path d="M3 9c0-5 5-8 11-8s11 3 11 8c-3 1.5-5 1.5-8 0-3 1.5-5 1.5-8 0-3 1.5-5 1.5-6 0z"/><path d="M2 15c4 2 7 2 12 0s8-2 12 0M2 21.5c4 2 7 2 12 0s8-2 12 0" fill="none" stroke="currentColor" stroke-width="3.05" stroke-linecap="round"/></svg>
-          Evaluation
-        </a>
+      <div id="view" class="wrap" hidden></div>
+    </main>
+    <footer id="footer" class="wrap">
+      <div class="footlinks">
+        <a href="#projects">项目</a>
+        <a href="#articles">文章</a>
+        <a href="#tools">Skills</a>
+        <a href="#about">关于我</a>
+        <a href="contact.html">联系我</a>
       </div>
-    </section>
-    <section class="profile-preview wrap" aria-labelledby="home-bio">
-      <div class="section-label">关于我</div>
-      <div>
-        <h2 id="home-bio">潘新宙 <span lang="en">BennyPan</span></h2>
-        <p>我做 AI 产品时，常从一句话开始。比如「先帮我看看」，助手可以查资料、列出选项。要是再往前走一步，替我提交申请呢？我会把这一步留给用户确认。</p>
-        <a class="text-link" href="about.html">更多关于我 <i class="arrow" aria-hidden="true"></i></a>
+      <div class="footline">
+        <span>
+          ©
+          <span id="year"></span>
+          BennyPan · 潘新宙
+        </span>
+        <button id="backTop">
+          回到顶部
+          <svg class="up"><use href="#down" /></svg>
+        </button>
       </div>
-    </section>
-    <section class="wrap home-work" aria-labelledby="home-case">
-      <figure><a href="work/playdraft/"><img src="assets/previews/playdraft.jpg" width="1460" height="920" loading="lazy" alt="进入游稿，改编并试玩珊瑚巡游"></a></figure>
-      <div>
-        <p class="section-label">精选作品　/　游戏创作</p>
-        <h2 id="home-case">游稿 <span>Playdraft</span></h2>
-        <p>收集两颗珍珠和收集六颗珍珠，玩起来差多少？我把规则编辑器放在游戏旁边，让创作者改完就能试玩，随时回到上一版。</p>
-        <div class="actions"><a class="pill" href="work/playdraft/">进入试玩</a><a href="projects.html" class="text-link">全部六个项目 <i class="arrow" aria-hidden="true"></i></a></div>
-      </div>
-    </section>
-    <section id="skills" class="wrap" aria-labelledby="skills-title" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 40px;border-top:1px solid var(--line);padding-block:clamp(40px,5vw,80px)">
-      <div style="flex:1 1 32em">
-        <div class="section-label" lang="en">Skills</div>
-        <h2 id="skills-title" style="font-size:clamp(25px,2.6vw,42px);font-weight:450;margin:12px 0">AI 产品评审工具包</h2>
-        <p style="max-width:36em;color:#c3c2c0;line-height:1.8;font-size:var(--body)">用 3 个 Skill 评审需求、验收智能体任务、判断试点是否值得扩大。附离线核算表，把人工核对和返工算进总耗时。</p>
-      </div>
-      <a class="pill" style="min-height:46px" href="https://github.com/BennyXPan/ai-pm-skills/releases/download/v1.0.0/ai-pm-skills.zip" aria-label="下载 AI 产品评审工具包（ZIP）" download>下载工具包 <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a>
-    </section>
-  </main>
-  <footer class="site-foot wrap">
-    <span>© <span data-year>2026</span> 潘新宙</span>
-    <a href="contact.html">联系我 <i class="arrow" aria-hidden="true"></i></a>
-    <a href="#top" class="to-top">回到顶部 <i class="arrow up" aria-hidden="true"></i></a>
-  </footer>
-</body>
+    </footer>
+    <div id="toast" role="status"></div>
+    <noscript>
+      <a href="projects.html">查看六个项目的直达链接</a>
+      <a href="contact.html">联系潘新宙</a>
+    </noscript>
+  </body>
 </html>

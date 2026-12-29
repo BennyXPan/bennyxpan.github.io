@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="1024" height="1024">
+  <defs>
+    <linearGradient id="base" x1=".1" y1="0" x2=".82" y2="1">
+      <stop stop-color="#2860EC"/><stop offset=".48" stop-color="#0D307E"/><stop offset="1" stop-color="#09143A"/>
+    </linearGradient>
+    <linearGradient id="rim" x1=".32" y1="0" x2=".7" y2="1">
+      <stop stop-color="#ACD8FF" stop-opacity=".46"/><stop offset=".62" stop-color="#92BCFF" stop-opacity=".13"/><stop offset="1" stop-color="#4859DF" stop-opacity=".26"/>
+    </linearGradient>
+    <linearGradient id="trailing" x1=".16" y1="1" x2=".66" y2=".01">
+      <stop stop-color="#2970D6"/><stop offset=".15" stop-color="#4FBBFF"/><stop offset=".74" stop-color="#F5FFFF"/><stop offset="1" stop-color="#99EAFF"/>
+    </linearGradient>
+    <linearGradient id="leading" x1=".74" y1=".03" x2=".14" y2="1">
+      <stop stop-color="#7DF5FF"/><stop offset=".4" stop-color="#23AAFF"/><stop offset=".8" stop-color="#3A6CFF"/><stop offset="1" stop-color="#4D55F9"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#53E8FF" stop-opacity=".96"/><stop offset=".49" stop-color="#53E8FF" stop-opacity=".38"/><stop offset=".78" stop-color="#50C7FF" stop-opacity=".08"/><stop offset="1" stop-color="#50C7FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="node" cx=".4" cy=".32" r=".7">
+      <stop stop-color="white"/><stop offset=".66" stop-color="#E6FEFF"/><stop offset="1" stop-color="#9BEAFF"/>
+    </radialGradient>
+  </defs>
+  <rect width="48" height="48" rx="12" fill="url(#base)"/>
+  <rect x=".35" y=".35" width="47.3" height="47.3" rx="11.65" fill="none" stroke="url(#rim)" stroke-width=".7"/>
+  <path d="M7.5 32.4 17.3 14a7.1 7.1 0 0 1 6.3-3.8H36v7.2H24.8a1.7 1.7 0 0 0-1.5.9L13 37.8h-2.1a3.65 3.65 0 0 1-3.4-5.4Z" fill="url(#trailing)"/>
+  <path d="M35.9 10.2 39 15.65 29.5 34a7.1 7.1 0 0 1-6.35 3.8H10.8a3.65 3.65 0 0 1-3.3-5.4L9.3 29a3.4 3.4 0 0 0 3.14 1.63h9.3a1.8 1.8 0 0 0 1.6-.97l9.28-17.56Z" fill="url(#leading)"/>
+  <path d="M9.3 29a3.4 3.4 0 0 0 3.14 1.63h4.4L15 34l-4.1-1.85C9.55 31.5 9 30.6 9.3 29Z" fill="#2631B2" opacity=".35"/>
+  <circle cx="35.4" cy="13.8" r="12" fill="url(#light)"/>
+  <circle cx="35.4" cy="13.8" r="5.2" fill="url(#node)"/>
+</svg>

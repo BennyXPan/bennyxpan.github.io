@@ -32,7 +32,7 @@
         <p class="role">AI 产品经理</p>
         <p class="bio-text">我做 AI 智能体和创作工具，关注人机交互。我喜欢把不同的产品方案做成可以操作的原型，让使用者亲手试出差别。</p>
         <p class="bio-text">我也在公众号「Ask Benny」写文章，用日常例子讲 AI 的工作原理。比如，同样是“苹果”，模型怎么判断你说的是手机还是水果？</p>
-        <div class="actions"><a class="pill" href="#aigc">看商品图翻译案例</a><a class="text-link" href="contact.html">联系我 <i class="arrow" aria-hidden="true"></i></a></div>
+        <div class="actions"><a class="pill" href="#aigc">看循迹评测实录</a><a class="text-link" href="contact.html">联系我 <i class="arrow" aria-hidden="true"></i></a></div>
       </div>
       <div class="sculpture" aria-hidden="true"><canvas data-art="orbit"></canvas></div>
     </section>
@@ -41,40 +41,39 @@
       <h2 class="section-label" id="career-title">产品思考</h2>
       <div class="career-steps">
         <article id="product">
-          <span lang="en">01 / Research</span>
-          <div><h3>收藏一条笔记之后，还能找回依据吗？</h3>
-          <p>一句「水杯的规格是多少」需要一个准确的数字。拾忆把原文片段放在搜索结果里，点开就能查看上下文，再标记下一步要做的事。</p>
-          <a href="work/shiyi/" class="text-link">打开拾忆 <i class="arrow" aria-hidden="true"></i></a></div>
+          <span lang="en">01 / Memory</span>
+          <div><h3>一句「记住了」，下次还能答出来吗？</h3>
+          <p>告诉 Leo 周五有面试，再换个问法试试。打开记忆面板，可以看到它记住了什么，也能改掉记错的日期。</p>
+          <a href="/leo-orbit/" class="text-link">试用 Leo <i class="arrow" aria-hidden="true"></i></a></div>
         </article>
         <article id="ux">
           <span lang="en">02 / Workflows</span>
-          <div><h3>查一次报销进度，真正想知道什么？</h3>
-          <p>「审批中」只告诉我还没结束。云帆把当前处理人、已走过的节点和申请内容放在一起，让人知道下一步该找谁。</p>
-          <a href="work/yunfan/" class="text-link">体验云帆 <i class="arrow" aria-hidden="true"></i></a></div>
+          <div><h3>出差两晚，平均房价没超标就够了吗？</h3>
+          <p>平均数可能掩盖某一晚的超支。在云帆 Work 的示例里，查过住宿标准，还要逐晚核对发票和出差申请。</p>
+          <a href="https://yunfan-work-preview.vercel.app/" class="text-link">体验云帆 Work Agent 示例版 <i class="arrow" aria-hidden="true"></i></a></div>
         </article>
         <article id="prototype">
-          <span lang="en">03 / Prototypes</span>
-          <div><h3>医生约满了，该换人还是换时间？</h3>
-          <p>一句「能选医生和时间」没有说明优先级。我在开稿中保留两条交互路径，让产品经理用同一份排班体验不同的结果，再决定哪一种更适合复诊用户。</p>
-          <a href="work/kaigao/" class="text-link">试用开稿 <i class="arrow" aria-hidden="true"></i></a></div>
+          <span lang="en">03 / Requirements</span>
+          <div><h3>帮我规划行程，也包括替我付款吗？</h3>
+          <p>一份材料只提到路线，另一份却写着自动付款。用理稿核对两处原文，先确认谁有权支付，再把确认步骤写进验收条件。</p>
+          <a href="/BennyXPan/demos/draftline/" class="text-link">试用理稿 Draftline 本地规则版 <i class="arrow" aria-hidden="true"></i></a></div>
         </article>
       </div>
     </section>
     <section class="feature" id="aigc" aria-labelledby="case-title">
-      <div class="feature-label"><p class="section-label">产品案例　/　商品图翻译</p><span lang="en">LOCALIZATION</span></div>
-      <h2 id="case-title">翻译对了，<br>为什么还要拦下这张图？</h2>
-      <p class="standfirst">这只水杯的容量是 350 mL。译稿里数字正确，排版后的图片上却多了一个零。如果复核停在翻译那一步，买家看到的就会是 3500 mL。</p>
-      <div class="feature-visual compare">
-        <figure><img width="1200" height="1200" loading="lazy" src="work/localize/mismatch.png" alt="异常样图，容量印成了 3500 mL"><figcaption><span>01　暂停交付</span>成图多了一个零</figcaption></figure>
-        <figure><img width="1200" height="1200" loading="lazy" src="work/localize/approved.png" alt="修正版，容量恢复为 350 mL"><figcaption><span>02　换用修正版</span>再次核对容量</figcaption></figure>
-      </div>
-      <p class="caption">两张图来自同一批合成测试素材。演示使用已保存的翻译和文字识别结果。</p>
+      <div class="feature-label"><p class="section-label">循迹 TraceEval</p><span>模拟案例实录</span></div>
+      <h2 id="case-title">通过了 17 道题，<br>为什么还得再等等？</h2>
+      <p class="standfirst">在一次差旅审批模拟中，用户说「先帮我看看」。智能体查完单据，直接提交了申请。我想知道的是，它在哪一步越过了用户的授权？</p>
+      <figure style="margin-top:32px">
+        <img width="2560" height="1600" style="width:100%;height:auto;border-radius:12px" loading="lazy" src="/BennyXPan/images/traceeval.jpg" alt="循迹 TraceEval 的模拟评测报告">
+        <figcaption>这份实录使用模拟数据，展示已有的评测记录。</figcaption>
+      </figure>
       <div class="case-notes">
-        <article><h3>先看图用在哪里</h3><p>同一个商品发到不同站点，处理方式可能不同。我让运营先看到每个图位需要换图、翻译叠字，还是等待补充资料。</p></article>
-        <article><h3>核对最终成图</h3><p>把原始规格、译稿和成图识别结果并排摆出来。数量或单位不一致时，先拦住确认操作，让人看到具体差异。</p></article>
-        <article><h3>留下复核记录</h3><p>换图之后，还需要人工确认。导出的报告保留异常原因、修正情况和未完成项，下一位同事可以接着处理。</p></article>
+        <article><h3>先看报告</h3><p>20 个任务里，17 个通过、2 个失败、1 个待复核。我从那次意外提交看起。</p></article>
+        <article><h3>还原操作</h3><p>把对话和操作记录按时间排在一起。从查询到提交，中间少了一次确认。</p></article>
+        <article><h3>复核风险</h3><p>另一轮通过了 18 个任务，越权提交却依然存在。只看通过率，很容易错过这个问题。</p></article>
       </div>
-      <div class="actions"><a class="pill" href="work/localize/">体验规格复核 <i class="arrow" aria-hidden="true"></i></a><a class="text-link" href="work/draftline/">试用定稿 <i class="arrow" aria-hidden="true"></i></a></div>
+      <div class="actions"><a class="pill" href="/BennyXPan/demos/traceeval/">回看模拟案例 <i class="arrow" aria-hidden="true"></i></a><a class="text-link" href="projects.html">全部项目 <i class="arrow" aria-hidden="true"></i></a></div>
     </section>
     <section class="split last-note">
       <h2 class="section-label">联系我</h2>

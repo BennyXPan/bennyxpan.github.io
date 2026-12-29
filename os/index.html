@@ -2,104 +2,33 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="description" content="潘新宙 BennyPan 的项目作品。打开六个可交互的 AI 产品与设计工具，阅读 Ask Benny 的公众号精选文章。">
-  <title>BennyPan OS · 潘新宙</title>
-  <link rel="icon" href="computer.svg">
-  <link rel="stylesheet" href="os.css?v=focus1">
-  <script defer src="articles/articles.js?v=1"></script>
-  <script defer src="os.js?v=focus1"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>潘新宙 · BennyPan 作品集</title>
+  <link rel="canonical" href="https://bennyxpan.github.io/BennyXPan/">
+  <script>
+    const [page, item] = location.hash.slice(1).split('/');
+    const pages = new Map([
+      ['product', 'product'], ['projects', 'product'], ['tool', 'tools'],
+      ['tools', 'tools'], ['skills', 'skills'], ['notes', 'notes'], ['articles', 'notes']
+    ]);
+    let destination = '/BennyXPan/#' + (pages.get(page) || 'about');
+    if (page === 'contact') destination = '/contact.html';
+    if ((page === 'notes' || page === 'articles') && ['rag', 'attention', 'voice'].includes(item)) {
+      destination = '/BennyXPan/#note/' + item;
+    }
+    if ((page === 'product' || page === 'tool') && item) {
+      const project = item === 'shiyi' ? 'leo' : item;
+      if (['leo', 'playdraft', 'yunfan', 'draftline', 'traceeval', 'anshang'].includes(project)) {
+        destination = '/projects.html#' + project;
+      } else {
+        destination = '/projects.html';
+      }
+    }
+    location.replace(destination);
+  </script>
+  <noscript><meta http-equiv="refresh" content="0;url=/projects.html"></noscript>
 </head>
 <body>
-  <noscript><p><a href="../projects.html">浏览六个项目</a></p></noscript>
-  <section id="boot" aria-label="BennyPan OS 启动终端" hidden>
-    <div class="titlebar"><i class="lights"></i>BennyPan@studio — zsh — 100×30</div>
-    <div class="log">
-      <strong>BennyPan OS v2.0.0 — Clear Light</strong>
-      <p style="--at:120ms">加载作品集 portfolio.app</p>
-      <p style="--at:270ms">挂载 /research （用户研究）</p>
-      <p style="--at:420ms">挂载 /design （交互设计）</p>
-      <p style="--at:570ms">挂载 /prototype （原型验证）</p>
-      <p style="--at:720ms">载入产品　云帆 · 拾忆 · 游稿</p>
-      <p style="--at:870ms">载入工具　定稿 · 开稿 · 商品图翻译</p>
-      <p style="--at:1020ms">连接公众号 Ask Benny</p>
-      <p style="--at:1170ms">启动 BennyPan OS</p>
-      <div class="prompt" style="--at:1350ms">login: BennyPan</div>
-      <div style="--at:1560ms"><span class="prompt">BennyPan@studio ~ %</span> whoami</div>
-      <div style="--at:1770ms">潘新宙 · AI Product Manager</div>
-      <div class="command-line" style="--at:2220ms"><span class="prompt">BennyPan@studio ~ %</span> echo <span class="focus-text">"AI 智能体 × 创作工具 × 人机交互"</span></div>
-      <div style="--at:2550ms"><mark>AI 智能体 × 创作工具 × 人机交互</mark></div>
-      <div class="command-line" style="--at:3150ms"><span class="prompt">BennyPan@studio ~ %</span> open BennyPan.os</div>
-    </div>
-    <button id="launch" type="button" aria-label="跳过启动，直接查看个人桌面">Press Enter to Launch <i data-icon="down"></i></button>
-  </section>
-  <div id="desktop" hidden>
-    <header class="top">
-      <a href="#boot" class="brand" aria-label="返回启动终端">BennyPan OS<i class="caret"></i></a>
-      <a class="web" href="../">个人网站 <i data-icon="external"></i></a>
-    </header>
-    <div class="desk">
-      <nav aria-label="作品导航">
-        <a href="#about" aria-label="个人介绍 About"><i data-icon="user"></i>About</a>
-        <a href="#product" aria-label="产品 Product"><i data-icon="folder"></i>Product</a>
-        <a href="#tool" aria-label="工具 Tool"><i data-icon="tools"></i>Tool</a>
-        <a href="#notes" aria-label="公众号文章 Articles"><i data-icon="pen"></i>Articles</a>
-        <a href="#contact" aria-label="联系 Contact"><i data-icon="mail"></i>Contact</a>
-      </nav>
-      <main class="window" aria-label="个人作品集">
-        <div class="titlebar"><i class="lights" aria-hidden="true"></i><span id="path" aria-live="polite"></span></div>
-        <div id="pane" tabindex="-1">
-          <section id="projects" class="page" aria-labelledby="projects-title" hidden>
-            <h1 id="projects-title" aria-label="项目列表"><span class="prompt">BennyPan@studio ~ %</span> ls ~/projects</h1>
-            <ol class="project-list" role="list"></ol>
-          </section>
-          <section id="about" class="page" hidden aria-labelledby="name">
-            <div class="identity">
-              <img src="bennypan.jpg" width="88" height="88" alt="">
-              <div>
-                <h1 id="name">潘新宙 <span>BennyPan</span></h1>
-                <p class="role">AI Product Manager</p>
-              </div>
-              <a class="sub all-projects" href="#projects">全部项目 <i data-icon="right"></i></a>
-            </div>
-            <p class="introduction">我做 AI 智能体和创作工具，关注人机交互。在「Ask Benny」，我用日常例子讲 AI 的工作原理。</p>
-            <div class="features" aria-label="公众号文章"></div>
-          </section>
-          <section id="deck" class="page" hidden aria-labelledby="group-title">
-            <h1 id="group-title"></h1>
-            <div id="work-list"></div>
-          </section>
-          <section id="notes" class="page" hidden aria-label="公众号文章">
-            <div class="features"></div>
-            <article id="reading" hidden></article>
-          </section>
-          <section id="contact" class="page" hidden aria-label="联系我">
-            <div><div class="eyebrow">Contact / BennyPan</div><h1>联系我</h1>
-              <p>想看某个原型的更多细节，或聊聊 AI 产品和设计？欢迎来信。</p>
-              <a class="primary" href="mailto:bennykb0824@gmail.com">发邮件 <i data-icon="mail"></i></a>
-            </div>
-            <div class="address">
-              <a href="mailto:bennykb0824@gmail.com"><i data-icon="mail"></i><span><small>Email</small>bennykb0824@gmail.com</span><i data-icon="external"></i></a>
-              <a href="../wx/"><i data-icon="message"></i><span><small>微信公众号</small>Ask Benny</span><i data-icon="external"></i></a>
-              <a href="https://github.com/BennyXPan"><i data-icon="code"></i><span><small>GitHub</small>BennyXPan</span><i data-icon="external"></i></a>
-              <a href="../contact.html"><i data-icon="user"></i><span><small>更多联系方式</small>微信和电话</span><i data-icon="external"></i></a>
-            </div>
-          </section>
-        </div>
-      </main>
-    </div>
-    <footer>
-      <form id="terminal" autocomplete="off">
-        <label for="command">bp@studio <span>~ %</span></label>
-        <input id="command" placeholder="open portfolio" aria-label="输入导航命令，例如 open notes" autocapitalize="off" spellcheck="false" enterkeyhint="go" maxlength="50">
-        <button id="help" type="button" aria-label="查看快捷命令" aria-expanded="false" aria-controls="commands" title="快捷命令"><i data-icon="terminal"></i></button>
-        <span class="ready">System ready</span>
-      </form>
-      <aside id="commands" hidden aria-label="快捷命令">
-        <p id="hint" aria-live="polite"></p>
-        <a href="#about">about</a><a href="#projects">projects</a><a href="#product">product</a><a href="#tool">tool</a><a href="#notes">notes</a><a href="#contact">contact</a><a href="#boot">boot</a>
-      </aside>
-    </footer>
-  </div>
+  <p>作品集已迁移。<a href="/projects.html">查看全部项目</a> · <a href="/about.html">关于我</a></p>
 </body>
 </html>
